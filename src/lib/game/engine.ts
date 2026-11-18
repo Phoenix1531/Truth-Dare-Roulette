@@ -4,6 +4,7 @@ export interface Player {
   id: string;
   name: string;
   color: string;
+  face: string;
   turns: number;
 }
 
@@ -30,7 +31,9 @@ export interface GameState {
   seenQuestionIds: string[];
 }
 
-export const PLAYER_COLORS = ["#8b5cf6", "#ff6b6b", "#ffd93d", "#ff5fa2", "#4ade80", "#38bdf8", "#fb923c", "#c084fc"];
+export const PLAYER_COLORS = ["#8b5cf6", "#ff4f8b", "#ffc93d", "#3b9cff", "#ff7a59", "#34d399", "#c084fc", "#22d3ee"];
+
+export const PLAYER_FACES = ["😎", "🤪", "😜", "🥳", "🤠", "😇", "🤓", "😏", "🦊", "🐼", "🐸", "🦄", "🐯", "👽", "🤖", "🐵"];
 
 export const DEFAULT_SETTINGS: GameSettings = {
   environment: "GENERAL",
@@ -45,6 +48,7 @@ export function createPlayer(name: string, index: number): Player {
     id: `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 7)}`,
     name: name.trim(),
     color: PLAYER_COLORS[index % PLAYER_COLORS.length],
+    face: PLAYER_FACES[Math.floor(Math.random() * PLAYER_FACES.length)],
     turns: 0,
   };
 }

@@ -5,13 +5,14 @@ import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Wheel } from "@/components/Wheel";
 import { EnvironmentStep, PlayersStep, PreferencesStep } from "@/components/play/SetupSteps";
-import { ChooseScreen, QuestionScreen } from "@/components/play/GameScreens";
+import { ChooseScreen, QuestionScreen, RecapScreen, RevealScreen } from "@/components/play/GameScreens";
+import { Logo } from "@/components/Brand";
 import { DEFAULT_SETTINGS, clearGame, loadGame, saveGame, selectPlayerIndex, type GameState, type Round } from "@/lib/game/engine";
 import { pickQuestion } from "@/lib/questions/engine";
 import { useQuestionPool } from "@/lib/questions/useQuestionPool";
 import { ENVIRONMENT_META, type Question, type QuestionType } from "@/lib/questions/types";
 
-type Step = "players" | "env" | "prefs" | "wheel" | "choose" | "question";
+type Step = "players" | "env" | "prefs" | "wheel" | "reveal" | "choose" | "question" | "recap";
 const SETUP_STEPS: Step[] = ["players", "env", "prefs"];
 
 const EMPTY: GameState = { players: [], settings: DEFAULT_SETTINGS, rounds: [], seenQuestionIds: [] };
@@ -46,6 +47,8 @@ export default function PlayPage() {
 
   const player = game.players[current.playerIdx];
   const lastPlayerId = game.rounds.at(-1)?.playerId;
+  const lastPlayer = game.players.find((p) => p.id === lastPlayerId);
+  const roundNo = game.rounds.filter((r) => r.outcome === "DONE").length + 1;
 
   const drawQuestion = (type: QuestionType, seen = game.seenQuestionIds) => {
     const result = pickQuestion(
@@ -81,13 +84,12 @@ export default function PlayPage() {
       rounds: [...g.rounds, round],
       players: outcome === "DONE" ? g.players.map((p) => (p.id === player.id ? { ...p, turns: p.turns + 1 } : p)) : g.players,
     }));
-    if (outcome === "SKIPPED") {
-      // Skipped questions stay in seenQuestionIds; draw a replacement of the same type.
-      drawQuestion(current.question.type, [...game.seenQuestionIds]);
-      return;
-    }
-    setCurrent({ playerIdx: -1 });
-    setStep("wheel");
+    setStep("recap");
+  };
+
+  /** Swap for a different question; the rejected one stays in history so it won't come back. */
+  const another = () => {
+    if (current.question) drawQuestion(current.question.type);
   };
 
   const newGame = () => {
@@ -100,7 +102,7 @@ export default function PlayPage() {
   const setupIndex = SETUP_STEPS.indexOf(step);
   const back = () => {
     if (setupIndex > 0) setStep(SETUP_STEPS[setupIndex - 1]);
-    else if (step === "choose" || step === "question") setStep("wheel");
+    else if (step === "reveal" || step === "choose" || step === "question" || step === "recap") setStep("wheel");
     else if (step === "wheel") setStep("prefs");
   };
 
@@ -108,32 +110,38 @@ export default function PlayPage() {
 
   return (
     <main className="screen">
-      <header className="topbar">
-        {step === "players" ? (
-          <Link href="/" className="btn btn--ghost btn--icon" aria-label="Home">
-            ←
-          </Link>
-        ) : (
-          <button className="btn btn--ghost btn--icon" onClick={back} aria-label="Back">
-            ←
-          </button>
-        )}
-        {setupIndex >= 0 ? (
+      {setupIndex >= 0 ? (
+        <header className="topbar">
+          {step === "players" ? (
+            <Link href="/" className="icon-btn" aria-label="Home">
+              ←
+            </Link>
+          ) : (
+            <button className="icon-btn" onClick={back} aria-label="Back">
+              ←
+            </button>
+          )}
           <div className="progress">
             <span style={{ width: `${((setupIndex + 1) / SETUP_STEPS.length) * 100}%` }} />
           </div>
-        ) : (
-          <>
-            <span className="chip" style={{ display: "inline-flex", alignItems: "center", fontSize: "0.85rem" }}>
-              {ENVIRONMENT_META[game.settings.environment].emoji} Round {game.rounds.filter((r) => r.outcome === "DONE").length + 1}
-            </span>
-            <div className="spacer" />
-            <button className="btn btn--ghost" style={{ minHeight: 44, fontSize: "0.9rem" }} onClick={newGame}>
-              New game
-            </button>
-          </>
-        )}
-      </header>
+        </header>
+      ) : (
+        <header className="game-header">
+          <button className="icon-btn" onClick={back} aria-label="Back">
+            ←
+          </button>
+          <Logo size="sm" />
+          <button
+            className="icon-btn"
+            onClick={() => {
+              if (confirm("Start a new game? Players and history will be cleared.")) newGame();
+            }}
+            aria-label="New game"
+          >
+            ⋯
+          </button>
+        </header>
+      )}
 
       <AnimatePresence mode="wait">
         <motion.section
@@ -150,30 +158,52 @@ export default function PlayPage() {
           {step === "prefs" && <PreferencesStep settings={game.settings} onChange={(settings) => setGame((g) => ({ ...g, settings }))} onStart={() => setStep("wheel")} />}
 
           {step === "wheel" && (
-            <div className="stack screen--center" style={{ flex: 1, gap: 32 }}>
-              <div className="stack" style={{ gap: 6 }}>
-                <p className="eyebrow">{lastPlayerId ? "Next victim" : "First victim"}</p>
-                <h2 className="title">Tap to spin</h2>
+            <div className="stack" style={{ flex: 1, gap: 28, alignItems: "center" }}>
+              <span className="pill">
+                {ENVIRONMENT_META[game.settings.environment].emoji} Round {roundNo} of ∞
+              </span>
+              <div style={{ flex: 1, display: "grid", placeItems: "center", width: "100%" }}>
+                <Wheel
+                  players={game.players}
+                  onSpinRequest={() => {
+                    const idx = selectPlayerIndex(game.players, lastPlayerId, game.settings.fairTurns);
+                    setCurrent({ playerIdx: idx });
+                    return idx;
+                  }}
+                  onLanded={() => setTimeout(() => setStep("reveal"), 600)}
+                />
               </div>
-              <Wheel
-                players={game.players}
-                onSpinRequest={() => {
-                  const idx = selectPlayerIndex(game.players, lastPlayerId, game.settings.fairTurns);
-                  setCurrent({ playerIdx: idx });
-                  return idx;
-                }}
-                onLanded={() => setTimeout(() => setStep("choose"), 700)}
-              />
-              <p className="muted" style={{ fontSize: "0.85rem" }}>
-                {game.players.length} players · {game.rounds.length} turns played
-              </p>
+              <div className="status-bar" style={{ width: "100%" }}>
+                <span>{lastPlayer ? <>✅ Played: {lastPlayer.name}</> : "🎡 Tap SPIN to start"}</span>
+                <span style={{ color: "var(--text-dim)" }}>Next: ?</span>
+              </div>
             </div>
           )}
+
+          {step === "reveal" && player && <RevealScreen player={player} onNext={() => setStep("choose")} />}
 
           {step === "choose" && player && <ChooseScreen player={player} onChoose={(t) => drawQuestion(t)} />}
 
           {step === "question" && player && current.question && (
-            <QuestionScreen player={player} question={current.question} onDone={() => finishRound("DONE")} onSkip={() => finishRound("SKIPPED")} />
+            <QuestionScreen
+              player={player}
+              question={current.question}
+              onDone={() => finishRound("DONE")}
+              onSkip={() => finishRound("SKIPPED")}
+              onAnother={another}
+            />
+          )}
+
+          {step === "recap" && (
+            <RecapScreen
+              players={game.players}
+              rounds={game.rounds}
+              lastPlayerId={lastPlayerId}
+              onNext={() => {
+                setCurrent({ playerIdx: -1 });
+                setStep("wheel");
+              }}
+            />
           )}
         </motion.section>
       </AnimatePresence>

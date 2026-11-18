@@ -29,6 +29,7 @@ export function Wheel({ players, onSpinRequest, onLanded, disabled }: WheelProps
   const pointer = useRef<SVGSVGElement>(null);
   const rotation = useRef(0);
   const spinning = useRef(false);
+  const chase = useRef<gsap.core.Tween | null>(null);
   const n = players.length;
   const seg = 360 / n;
 
@@ -36,6 +37,8 @@ export function Wheel({ players, onSpinRequest, onLanded, disabled }: WheelProps
   const { contextSafe } = useGSAP(
     () => {
       gsap.fromTo(rotor.current, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.9, ease: "back.out(1.6)" });
+      chase.current = gsap.to(".bulb", { opacity: 0.25, duration: 0.35, stagger: { each: 0.06, repeat: -1, yoyo: true } });
+      gsap.to(".sparkle", { scale: 1.4, opacity: 0.4, rotate: 45, duration: 1.1, stagger: 0.3, repeat: -1, yoyo: true, ease: "sine.inOut" });
     },
     { scope, dependencies: [n] },
   );
@@ -54,8 +57,13 @@ export function Wheel({ players, onSpinRequest, onLanded, disabled }: WheelProps
     let lastSeg = Math.floor(current / seg);
     const proxy = { r: current };
 
+    chase.current?.timeScale(4);
+    gsap.to(".wheel-hub", { scale: 0.88, duration: 0.15, yoyo: true, repeat: 1 });
+
     const tl = gsap.timeline({
       onComplete: () => {
+        chase.current?.timeScale(1);
+        gsap.fromTo(".wheel-glow", { opacity: 1, scale: 1 }, { opacity: 0, scale: 1.25, duration: 0.9, ease: "power2.out" });
         rotation.current = final;
         spinning.current = false;
         gsap.fromTo(pointer.current, { scale: 1.4 }, { scale: 1, duration: 0.6, ease: "elastic.out(1, 0.4)" });
@@ -85,42 +93,69 @@ export function Wheel({ players, onSpinRequest, onLanded, disabled }: WheelProps
     });
   });
 
+  const bulbs = 24;
+
   return (
     <div className="wheel-wrap" ref={scope}>
-      <svg ref={pointer} className="wheel-pointer" viewBox="0 0 36 44" aria-hidden>
-        <path d="M18 44 L2 8 Q18 -4 34 8 Z" fill="#ffd93d" stroke="#170a35" strokeWidth="3" />
+      <div className="wheel-glow" aria-hidden />
+      {[
+        [-6, 8, "✦", 22],
+        [92, 4, "✦", 16],
+        [-4, 88, "✦", 14],
+        [96, 82, "✦", 22],
+      ].map(([x, y, ch, size], i) => (
+        <span key={i} className="sparkle" style={{ left: `${x}%`, top: `${y}%`, fontSize: size as number, color: i % 2 ? "#ffd93d" : "#ff5fa2" }} aria-hidden>
+          {ch}
+        </span>
+      ))}
+
+      <svg ref={pointer} className="wheel-pointer" viewBox="0 0 40 48" aria-hidden>
+        <path d="M20 46 L4 10 Q20 -4 36 10 Z" fill="#ff4f8b" stroke="#fff" strokeWidth="4" strokeLinejoin="round" />
+        <circle cx="20" cy="14" r="4" fill="#fff" />
       </svg>
 
       <svg className="wheel-frame" viewBox="-110 -110 220 220" aria-hidden>
-        <circle r="108" fill="#170a35" stroke="#8b5cf6" strokeWidth="2" />
-        {Array.from({ length: 24 }, (_, i) => {
-          const a = (i / 24) * Math.PI * 2;
-          return <circle key={i} cx={104 * Math.sin(a)} cy={-104 * Math.cos(a)} r="2.2" fill={i % 2 ? "#ffd93d" : "#ff5fa2"} />;
+        <defs>
+          <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#ffb36b" />
+            <stop offset="50%" stopColor="#ff4f8b" />
+            <stop offset="100%" stopColor="#a855f7" />
+          </linearGradient>
+        </defs>
+        <circle r="109" fill="url(#rim)" />
+        <circle r="101" fill="#2a1150" />
+        {Array.from({ length: bulbs }, (_, i) => {
+          const a = (i / bulbs) * Math.PI * 2;
+          return <circle key={i} className="bulb" cx={105 * Math.sin(a)} cy={-105 * Math.cos(a)} r="2.6" fill="#fff6c2" />;
         })}
       </svg>
 
       <div className="wheel-rotor" ref={rotor}>
         <svg viewBox="-100 -100 200 200" role="img" aria-label="Player roulette wheel">
           <defs>
-            <radialGradient id="shine" cx="50%" cy="30%" r="70%">
-              <stop offset="0%" stopColor="#fff" stopOpacity="0.25" />
-              <stop offset="100%" stopColor="#fff" stopOpacity="0" />
+            <radialGradient id="shine" cx="50%" cy="25%" r="75%">
+              <stop offset="0%" stopColor="#fff" stopOpacity="0.28" />
+              <stop offset="60%" stopColor="#fff" stopOpacity="0" />
             </radialGradient>
           </defs>
           {players.map((p, i) => {
             const mid = ((i + 0.5) / n) * 360;
+            const label = p.name.length > 9 ? `${p.name.slice(0, 8)}…` : p.name;
             return (
               <g key={p.id}>
-                <path d={segmentPath(i, n)} fill={p.color} stroke="#170a35" strokeWidth="1.5" />
+                <path d={segmentPath(i, n)} fill={p.color} stroke="#2a1150" strokeWidth="1.2" />
                 <text
-                  transform={`rotate(${mid}) translate(0 ${-R * 0.62}) rotate(${n > 2 ? 90 : 0})`}
+                  transform={`rotate(${mid}) translate(0 ${-R * 0.64}) rotate(${n > 2 ? 90 : 0})`}
                   textAnchor="middle"
                   dominantBaseline="middle"
-                  fill="#170a35"
-                  fontWeight="700"
-                  fontSize={n > 8 ? 8 : n > 5 ? 10 : 12}
+                  fill="#fff"
+                  stroke="rgba(42,17,80,0.55)"
+                  strokeWidth="3"
+                  paintOrder="stroke"
+                  style={{ fontFamily: "var(--font-display)" }}
+                  fontSize={n > 8 ? 10 : n > 5 ? 13 : 17}
                 >
-                  {p.name.length > 10 ? `${p.name.slice(0, 9)}…` : p.name}
+                  {label}
                 </text>
               </g>
             );

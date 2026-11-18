@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
+import { Face } from "@/components/Brand";
 import { createPlayer, type GameSettings, type Player } from "@/lib/game/engine";
 import { DIFFICULTIES, ENVIRONMENTS, ENVIRONMENT_META, type Difficulty } from "@/lib/questions/types";
 
@@ -17,35 +18,29 @@ export function PlayersStep({ players, onChange, onNext }: { players: Player[]; 
 
   return (
     <>
-      <div className="stack">
-        <p className="eyebrow">Step 1</p>
-        <h2 className="title">Who&apos;s playing?</h2>
-        <p className="muted">Add at least 2 players.</p>
+      <div className="stack" style={{ textAlign: "center", gap: 4 }}>
+        <h2 className="title">Who&apos;s Playing? 🎉</h2>
+        <p className="muted">Add your crew to the game</p>
       </div>
 
       <form
-        className="row"
+        className="name-input"
         onSubmit={(e) => {
           e.preventDefault();
           add();
         }}
       >
-        <input
-          className="field"
-          placeholder="Player name"
-          value={name}
-          maxLength={20}
-          onChange={(e) => setName(e.target.value)}
-          autoFocus
-          enterKeyHint="done"
-        />
-        <button className="btn btn--yellow btn--icon" style={{ minHeight: 52, width: 52 }} disabled={!name.trim() || duplicate} aria-label="Add player">
+        <span aria-hidden style={{ marginRight: 8, opacity: 0.7 }}>
+          👤
+        </span>
+        <input placeholder="Enter a name…" value={name} maxLength={20} onChange={(e) => setName(e.target.value)} autoFocus enterKeyHint="done" aria-label="Player name" />
+        <motion.button whileTap={{ scale: 0.85, rotate: 90 }} disabled={!name.trim() || duplicate} aria-label="Add player">
           +
-        </button>
+        </motion.button>
       </form>
-      {duplicate && <p className="muted" style={{ color: "var(--coral)", marginTop: -12 }}>That name is already in.</p>}
+      {duplicate && <p className="muted" style={{ color: "var(--coral)", marginTop: -12, paddingLeft: 18 }}>That name is already in.</p>}
 
-      <motion.ul className="stack" style={{ listStyle: "none", padding: 0, margin: 0 }} layout>
+      <motion.ul className="stack" style={{ listStyle: "none", padding: 0, margin: 0, gap: 10 }} layout>
         <AnimatePresence initial={false}>
           {players.map((p) => (
             <motion.li
@@ -55,27 +50,42 @@ export function PlayersStep({ players, onChange, onNext }: { players: Player[]; 
               animate={{ opacity: 1, x: 0, scale: 1 }}
               exit={{ opacity: 0, x: 60, scale: 0.8 }}
               transition={{ type: "spring", stiffness: 420, damping: 28 }}
-              className="player-pill"
+              className="player-row"
+              style={{ "--pc": p.color } as React.CSSProperties}
             >
-              <span className="avatar" style={{ background: p.color }}>
-                {p.name[0]?.toUpperCase()}
-              </span>
-              <strong style={{ flex: 1 }}>{p.name}</strong>
-              <button
-                className="btn btn--ghost btn--icon"
+              <Face player={p} />
+              <strong>{p.name}</strong>
+              <motion.button
+                whileTap={{ scale: 0.8 }}
+                className="icon-btn"
+                style={{ width: 38, height: 38, border: 0, fontSize: "1rem" }}
                 onClick={() => onChange(players.filter((x) => x.id !== p.id))}
                 aria-label={`Remove ${p.name}`}
               >
-                ×
-              </button>
+                🗑️
+              </motion.button>
             </motion.li>
           ))}
         </AnimatePresence>
       </motion.ul>
 
+      {players.length === 0 && (
+        <div className="stack screen--center" style={{ flex: 1, opacity: 0.8, gap: 6 }}>
+          <span style={{ fontSize: "4rem" }}>🙌🥳🤪</span>
+          <p className="muted">Add at least 2 players to start.</p>
+        </div>
+      )}
+
       <div className="spacer" />
+      <AnimatePresence>
+        {players.length > 0 && (
+          <motion.span key={players.length} className="pill count-badge" initial={{ scale: 1.4 }} animate={{ scale: 1 }} transition={{ type: "spring", stiffness: 500, damping: 15 }}>
+            👥 {players.length} Player{players.length === 1 ? "" : "s"}
+          </motion.span>
+        )}
+      </AnimatePresence>
       <button className="btn btn--primary btn--block" disabled={players.length < 2} onClick={onNext}>
-        Next
+        Next →
       </button>
     </>
   );
@@ -84,9 +94,8 @@ export function PlayersStep({ players, onChange, onNext }: { players: Player[]; 
 export function EnvironmentStep({ settings, onChange, onNext }: { settings: GameSettings; onChange: (s: GameSettings) => void; onNext: () => void }) {
   return (
     <>
-      <div className="stack">
-        <p className="eyebrow">Step 2</p>
-        <h2 className="title">Where are you?</h2>
+      <div className="stack" style={{ textAlign: "center", gap: 4 }}>
+        <h2 className="title">Where are you? 📍</h2>
         <p className="muted">Dares will fit your surroundings.</p>
       </div>
       <div className="env-grid">
@@ -113,7 +122,7 @@ export function EnvironmentStep({ settings, onChange, onNext }: { settings: Game
       </div>
       <div className="spacer" />
       <button className="btn btn--primary btn--block" onClick={onNext}>
-        Next
+        Next →
       </button>
     </>
   );
@@ -142,9 +151,8 @@ export function PreferencesStep({ settings, onChange, onStart }: { settings: Gam
 
   return (
     <>
-      <div className="stack">
-        <p className="eyebrow">Step 3</p>
-        <h2 className="title">House rules</h2>
+      <div className="stack" style={{ textAlign: "center", gap: 4 }}>
+        <h2 className="title">House Rules 📜</h2>
       </div>
 
       <div className="card stack">
@@ -180,8 +188,8 @@ export function PreferencesStep({ settings, onChange, onStart }: { settings: Gam
       </div>
 
       <div className="spacer" />
-      <button className="btn btn--yellow btn--block" onClick={onStart}>
-        Let&apos;s Spin 🎡
+      <button className="btn btn--primary btn--block" onClick={onStart}>
+        Let&apos;s Spin! →
       </button>
     </>
   );

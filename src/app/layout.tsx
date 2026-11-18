@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/fredoka";
+import "@fontsource/lilita-one";
 import { Floaters } from "@/components/Floaters";
 import "@/styles/globals.css";
 
@@ -21,6 +22,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         <Floaters />
+        <div className="hills" aria-hidden />
         {children}
       </body>
     </html>
