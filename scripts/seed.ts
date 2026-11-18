@@ -2,11 +2,12 @@ import { config } from "dotenv";
 config({ path: ".env.local" });
 
 import { SEED_QUESTIONS } from "../src/data/seed-questions";
-import { upsertSeed } from "../src/lib/db/questions";
+import { setupQuestionCollection, upsertSeed } from "../src/lib/db/questions";
 
-upsertSeed(SEED_QUESTIONS)
-  .then((n) => {
-    console.log(`Seeded ${SEED_QUESTIONS.length} questions (${n} inserted/updated).`);
+setupQuestionCollection()
+  .then(() => upsertSeed(SEED_QUESTIONS))
+  .then(({ upserted, modified }) => {
+    console.log(`Seeded ${SEED_QUESTIONS.length} questions (${upserted} new, ${modified} updated).`);
     process.exit(0);
   })
   .catch((err) => {

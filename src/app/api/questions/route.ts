@@ -24,9 +24,10 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: parsed.error.issues[0]?.message ?? "Invalid submission" }, { status: 400 });
   }
   try {
-    const id = await createSubmission(parsed.data);
-    if (!id) return NextResponse.json({ error: "Submissions are offline right now." }, { status: 503 });
-    return NextResponse.json({ id, status: "PENDING" }, { status: 201 });
+    const result = await createSubmission(parsed.data);
+    if (result.kind === "offline") return NextResponse.json({ error: "Submissions are offline right now." }, { status: 503 });
+    if (result.kind === "duplicate") return NextResponse.json({ error: "We already have that question!" }, { status: 409 });
+    return NextResponse.json({ id: result.id, status: "PENDING" }, { status: 201 });
   } catch (err) {
     console.error("[questions] submission failed", err);
     return NextResponse.json({ error: "Couldn't save your question. Try again." }, { status: 500 });

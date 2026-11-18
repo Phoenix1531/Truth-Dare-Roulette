@@ -20,7 +20,7 @@ Full product spec: [Truth or Dare Roulette.md](Truth%20or%20Dare%20Roulette.md) 
 
 - `src/lib/game/` — **Game engine** (client): players, weighted fair selection, turn + question history.
 - `src/lib/questions/` — **Question engine**: filtering by type/environment/difficulty/rating, exclusion of seen/skipped, exhaustion fallback. Pure functions, shared by client and API.
-- `src/lib/db/` — Mongo client singleton + question repository.
+- `src/lib/db/` — Mongo client singleton, question repository, and `schema.ts` (the `$jsonSchema` validator + indexes — the source of truth for the stored shape; keep it in sync with `src/lib/questions/types.ts`).
 - `src/data/seed-questions.ts` — curated seed library. Also the offline fallback when Mongo is unreachable.
 - `src/app/api/questions` — GET approved questions (filtered), POST community submission (status `pending`).
 - `src/app/play/` — the game flow (setup → environment → prefs → wheel → reveal → choice → question).
@@ -43,5 +43,6 @@ One-day MVP. Priority: P0 gameplay (Phase 1) → Mongo question API (Phase 2) �
 ```bash
 pnpm dev        # dev server on :3000
 pnpm build      # production build (also type-checks)
-pnpm seed       # load src/data/seed-questions.ts into MongoDB
+pnpm db:setup   # apply validator + indexes to the collection (idempotent)
+pnpm seed       # db:setup + upsert src/data/seed-questions.ts (idempotent, keyed by seedId)
 ```

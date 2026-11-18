@@ -4,6 +4,7 @@ export interface QuestionFilters {
   environment: Environment;
   difficulties: Difficulty[];
   allowMature: boolean;
+  playerCount: number;
 }
 
 /** Truths are shared across environments; dares must fit where the group is. */
@@ -11,6 +12,7 @@ export function matchesFilters(q: Question, type: QuestionType, f: QuestionFilte
   if (q.type !== type) return false;
   if (!f.difficulties.includes(q.difficulty)) return false;
   if (!f.allowMature && q.rating === ("MATURE" satisfies Rating)) return false;
+  if (q.minPlayers > f.playerCount) return false;
   if (type === "DARE") {
     return q.environments.includes(f.environment) || q.environments.includes("GENERAL");
   }

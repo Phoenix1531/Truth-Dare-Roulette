@@ -51,7 +51,7 @@ export default function PlayPage() {
     const result = pickQuestion(
       pool,
       type,
-      { environment: game.settings.environment, difficulties: game.settings.difficulties, allowMature: game.settings.allowMature },
+      { environment: game.settings.environment, difficulties: game.settings.difficulties, allowMature: game.settings.allowMature, playerCount: game.players.length },
       new Set(seen),
       game.settings.uniqueQuestions,
     );

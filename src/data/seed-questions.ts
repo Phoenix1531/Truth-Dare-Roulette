@@ -1,4 +1,4 @@
-import type { Category, Difficulty, Environment, Question, QuestionType, Rating } from "@/lib/questions/types";
+import type { Category, DareRequirements, Difficulty, Environment, Question, QuestionType, Rating, Target } from "@/lib/questions/types";
 
 type Row = [content: string, category: Category, difficulty: Difficulty, environments: Environment[], rating?: Rating];
 
@@ -98,20 +98,46 @@ const DARES: Row[] = [
   ["Hum a song — the group gets three guesses.", "FUNNY", "EASY", ["GENERAL"]],
 ];
 
+// Seed rows stay terse; the richer schema fields are derived from the wording.
+// Anything these rules get wrong can be corrected per-question in the database.
+function inferTarget(content: string): Target {
+  if (/\b(group|everyone|every player|each player|all players)\b/i.test(content)) return "GROUP";
+  if (/\b(person|someone|left|right|opposite|best friend|in this group|here)\b/i.test(content)) return "PLAYER";
+  return "SELF";
+}
+
+function inferDare(content: string, category: Category): DareRequirements {
+  const secs = content.match(/(\d+)[\s-]*(second|minute)/i);
+  return {
+    durationSec: secs ? Number(secs[1]) * (secs[2].toLowerCase() === "minute" ? 60 : 1) : null,
+    physical: category === "PHYSICAL" || /\b(dance|walk|carry|push-ups|plank|stretch)/i.test(content),
+    loud: /\b(shout|sing|beatbox|loud|speech)/i.test(content),
+    needsPhone: /\b(text|photo|gallery|story|contacts|search|message|emoji)/i.test(content),
+    needsProps: /\b(napkin|tower|draw|write)\b/i.test(content),
+  };
+}
+
 function build(type: QuestionType, rows: Row[]): Question[] {
-  return rows.map(([content, category, difficulty, environments, rating = "GENERAL"], i) => ({
-    id: `seed-${type.toLowerCase()}-${String(i + 1).padStart(3, "0")}`,
-    content,
-    type,
-    category,
-    difficulty,
-    environments,
-    rating,
-    language: "en",
-    status: "APPROVED",
-    source: "ADMIN",
-    createdAt: "2026-11-19T00:00:00.000Z",
-  }));
+  return rows.map(([content, category, difficulty, environments, rating = "GENERAL"], i) => {
+    const target = inferTarget(content);
+    return {
+      id: `seed-${type.toLowerCase()}-${String(i + 1).padStart(3, "0")}`,
+      content,
+      type,
+      category,
+      tags: [category.toLowerCase()],
+      difficulty,
+      environments,
+      rating,
+      language: "en",
+      target,
+      minPlayers: target === "GROUP" ? 3 : 2,
+      ...(type === "DARE" ? { dare: inferDare(content, category) } : {}),
+      status: "APPROVED",
+      source: "ADMIN",
+      createdAt: "2026-11-19T00:00:00.000Z",
+    };
+  });
 }
 
 export const SEED_QUESTIONS: Question[] = [...build("TRUTH", TRUTHS), ...build("DARE", DARES)];
