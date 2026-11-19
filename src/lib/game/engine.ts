@@ -29,6 +29,8 @@ export interface GameState {
   settings: GameSettings;
   rounds: Round[];
   seenQuestionIds: string[];
+  /** Players removed mid-game who already took turns — kept so the end-game stats still count them. */
+  formerPlayers?: Player[];
 }
 
 export const PLAYER_COLORS = ["#8b5cf6", "#ff4f8b", "#ffc93d", "#3b9cff", "#ff7a59", "#34d399", "#c084fc", "#22d3ee"];

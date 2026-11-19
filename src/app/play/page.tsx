@@ -5,16 +5,18 @@ import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Wheel } from "@/components/Wheel";
 import { EnvironmentStep, PlayersStep, PreferencesStep } from "@/components/play/SetupSteps";
-import { QuestionScreen, RecapScreen, TurnScreen } from "@/components/play/GameScreens";
+import { EndGameScreen, QuestionScreen, RecapScreen, TurnScreen, type FinalScores } from "@/components/play/GameScreens";
+import { GameMenu } from "@/components/play/GameMenu";
+import { ArrowLeft, Menu, Trophy, Volume2, VolumeX } from "lucide-react";
 import { isMuted, setMuted } from "@/lib/sfx";
 import { Logo } from "@/components/Brand";
 import { EnvironmentArt, StringLights } from "@/components/art";
-import { DEFAULT_SETTINGS, clearGame, loadGame, saveGame, selectPlayerIndex, type GameState, type Round } from "@/lib/game/engine";
+import { DEFAULT_SETTINGS, clearGame, loadGame, saveGame, selectPlayerIndex, type GameState, type Player, type Round } from "@/lib/game/engine";
 import { pickQuestion } from "@/lib/questions/engine";
 import { useQuestionPool } from "@/lib/questions/useQuestionPool";
 import { ENVIRONMENT_META, type Question, type QuestionType } from "@/lib/questions/types";
 
-type Step = "players" | "env" | "prefs" | "wheel" | "turn" | "question" | "recap";
+type Step = "players" | "env" | "prefs" | "wheel" | "turn" | "question" | "recap" | "end";
 const SETUP_STEPS: Step[] = ["players", "env", "prefs"];
 
 const EMPTY: GameState = { players: [], settings: DEFAULT_SETTINGS, rounds: [], seenQuestionIds: [] };
@@ -24,7 +26,10 @@ export default function PlayPage() {
   const [game, setGame] = useState<GameState>(EMPTY);
   const [step, setStep] = useState<Step>("players");
   const [hydrated, setHydrated] = useState(false);
-  const [current, setCurrent] = useState<{ playerIdx: number; question?: Question }>({ playerIdx: -1 });
+  // Track the player by id, not list position, so mid-game roster edits can't hand the turn to someone else.
+  const [current, setCurrent] = useState<{ playerId?: string; question?: Question }>({});
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [finalScores, setFinalScores] = useState<FinalScores | null>(null);
   const [toast, setToast] = useState<{ text: string; action?: { label: string; run: () => void } } | null>(null);
   const toastTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
   const [muted, setMutedState] = useState(false);
@@ -40,7 +45,9 @@ export default function PlayPage() {
   }, []);
 
   useEffect(() => {
-    if (hydrated) saveGame(game);
+    if (!hydrated) return;
+    if (game.players.length === 0) clearGame();
+    else saveGame(game);
   }, [game, hydrated]);
 
   const showToast = (text: string, action?: { label: string; run: () => void }) => {
@@ -49,7 +56,7 @@ export default function PlayPage() {
     toastTimer.current = setTimeout(() => setToast(null), action ? 6000 : 2800);
   };
 
-  const player = game.players[current.playerIdx];
+  const player = game.players.find((p) => p.id === current.playerId);
   const lastPlayerId = game.rounds.at(-1)?.playerId;
   const lastPlayer = game.players.find((p) => p.id === lastPlayerId);
   const roundNo = game.rounds.filter((r) => r.outcome === "DONE").length + 1;
@@ -89,7 +96,7 @@ export default function PlayPage() {
       players: outcome === "DONE" ? g.players.map((p) => (p.id === player.id ? { ...p, turns: p.turns + 1 } : p)) : g.players,
     }));
     // Straight back to the wheel — the round recap is one tap away in the header.
-    setCurrent({ playerIdx: -1 });
+    setCurrent({});
     setStep("wheel");
     showToast(outcome === "DONE" ? `${player.face ?? "🎉"} Nice one, ${player.name}!` : `⤼ ${player.name} passed`);
   };
@@ -102,8 +109,33 @@ export default function PlayPage() {
   const newGame = () => {
     clearGame();
     setGame(EMPTY);
-    setCurrent({ playerIdx: -1 });
+    setCurrent({});
+    setFinalScores(null);
     setStep("players");
+  };
+
+  /** Snapshot the scores for the end card, then wipe the saved game right away. */
+  const endGame = () => {
+    const played = new Set(game.rounds.map((r) => r.playerId));
+    setFinalScores({ players: [...game.players, ...(game.formerPlayers ?? []).filter((p) => played.has(p.id))], rounds: game.rounds });
+    clearGame();
+    setGame(EMPTY);
+    setCurrent({});
+    setMenuOpen(false);
+    setStep("end");
+  };
+
+  const updatePlayers = (players: Player[]) => {
+    setGame((g) => {
+      const removed = g.players.filter((p) => !players.some((q) => q.id === p.id));
+      const formerPlayers = [...(g.formerPlayers ?? []).filter((p) => !players.some((q) => q.id === p.id)), ...removed];
+      return { ...g, players, formerPlayers };
+    });
+    // The player whose turn it is was removed: abandon that turn.
+    if (current.playerId && !players.some((p) => p.id === current.playerId)) {
+      setCurrent({});
+      if (step === "turn" || step === "question") setStep("wheel");
+    }
   };
 
   const setupIndex = SETUP_STEPS.indexOf(step);
@@ -127,11 +159,11 @@ export default function PlayPage() {
         <header className="topbar">
           {step === "players" ? (
             <Link href="/" className="icon-btn" aria-label="Home">
-              ←
+              <ArrowLeft size={20} strokeWidth={2.6} aria-hidden />
             </Link>
           ) : (
             <button className="icon-btn" onClick={back} aria-label="Back">
-              ←
+              <ArrowLeft size={20} strokeWidth={2.6} aria-hidden />
             </button>
           )}
           <div
@@ -154,9 +186,15 @@ export default function PlayPage() {
       ) : (
         <header className="game-header game-header--wide">
           <div className="header-actions" style={{ justifyContent: "flex-start" }}>
-            <button className="icon-btn" onClick={back} aria-label="Back">
-              ←
-            </button>
+            {step === "end" ? (
+              <Link href="/" className="icon-btn" aria-label="Home">
+                <ArrowLeft size={20} strokeWidth={2.6} aria-hidden />
+              </Link>
+            ) : (
+              <button className="icon-btn" onClick={() => setMenuOpen(true)} aria-label="Game menu: players, place, rules, end game" aria-haspopup="dialog">
+                <Menu size={22} strokeWidth={2.6} aria-hidden />
+              </button>
+            )}
           </div>
           <Logo size="sm" />
           <div className="header-actions">
@@ -168,11 +206,13 @@ export default function PlayPage() {
               }}
               aria-label={muted ? "Unmute sounds" : "Mute sounds"}
             >
-              {muted ? "🔇" : "🔊"}
+              {muted ? <VolumeX size={20} strokeWidth={2.4} aria-hidden /> : <Volume2 size={20} strokeWidth={2.4} aria-hidden />}
             </button>
-            <button className="icon-btn" onClick={() => setStep(step === "recap" ? "wheel" : "recap")} aria-label="Scoreboard">
-              🏆
-            </button>
+            {step !== "end" && (
+              <button className="icon-btn" onClick={() => setStep(step === "recap" ? "wheel" : "recap")} aria-label="Scoreboard" aria-pressed={step === "recap"}>
+                <Trophy size={20} strokeWidth={2.4} aria-hidden />
+              </button>
+            )}
           </div>
         </header>
       )}
@@ -201,7 +241,7 @@ export default function PlayPage() {
                   players={game.players}
                   onSpinRequest={() => {
                     const idx = selectPlayerIndex(game.players, lastPlayerId, game.settings.fairTurns);
-                    setCurrent({ playerIdx: idx });
+                    setCurrent({ playerId: game.players[idx].id });
                     return idx;
                   }}
                   onLanded={() => setTimeout(() => setStep("turn"), 700)}
@@ -232,16 +272,26 @@ export default function PlayPage() {
               rounds={game.rounds}
               lastPlayerId={lastPlayerId}
               onNext={() => {
-                setCurrent({ playerIdx: -1 });
+                setCurrent({});
                 setStep("wheel");
               }}
-              onNewGame={() => {
-                if (confirm("Start a new game? Players and history will be cleared.")) newGame();
-              }}
+              onNewGame={() => setMenuOpen(true)}
             />
           )}
+
+          {step === "end" && finalScores && <EndGameScreen scores={finalScores} onNewGame={newGame} />}
         </motion.section>
       </AnimatePresence>
+
+      <GameMenu
+        open={menuOpen}
+        onClose={() => setMenuOpen(false)}
+        players={game.players}
+        settings={game.settings}
+        onPlayersChange={updatePlayers}
+        onSettingsChange={(settings) => setGame((g) => ({ ...g, settings }))}
+        onEndGame={endGame}
+      />
 
       <AnimatePresence>
         {toast && (

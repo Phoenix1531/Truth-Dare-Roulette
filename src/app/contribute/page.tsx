@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { ArrowLeft } from "lucide-react";
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { DareArt, EnvironmentArt, TruthArt } from "@/components/art";
@@ -47,7 +48,7 @@ export default function ContributePage() {
     <main className="screen">
       <header className="topbar">
         <Link href="/" className="icon-btn" aria-label="Home">
-          ←
+          <ArrowLeft size={20} strokeWidth={2.6} aria-hidden />
         </Link>
       </header>
 

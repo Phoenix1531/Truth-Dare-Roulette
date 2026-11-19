@@ -2,6 +2,8 @@
 
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { motion } from "framer-motion";
+import { Flag, House, RotateCcw } from "lucide-react";
+import Link from "next/link";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { Face } from "@/components/Brand";
@@ -98,9 +100,9 @@ export function TurnScreen({ player, onChoose }: { player: Player; onChoose: (t:
       <div className="td-cards">
         <motion.button
           className="td-card td-card--truth"
-          initial={{ x: -180, rotate: -30 }}
-          animate={{ x: 0, rotate: -5 }}
-          transition={{ type: "spring", stiffness: 180, damping: 16, delay: 0.35 }}
+          initial={{ y: 40, scale: 0.86, rotate: 0, opacity: 0 }}
+          animate={{ y: 0, scale: 1, rotate: -5, opacity: 1 }}
+          transition={{ type: "spring", stiffness: 260, damping: 20, delay: 0.25 }}
           whileTap={{ scale: 0.92, rotate: 0 }}
           onClick={() => choose("TRUTH")}
         >
@@ -112,9 +114,9 @@ export function TurnScreen({ player, onChoose }: { player: Player; onChoose: (t:
         </motion.button>
         <motion.button
           className="td-card td-card--dare"
-          initial={{ x: 180, rotate: 30 }}
-          animate={{ x: 0, rotate: 5, y: 10 }}
-          transition={{ type: "spring", stiffness: 180, damping: 16, delay: 0.45 }}
+          initial={{ y: 40, scale: 0.86, rotate: 0, opacity: 0 }}
+          animate={{ y: 10, scale: 1, rotate: 5, opacity: 1 }}
+          transition={{ type: "spring", stiffness: 260, damping: 20, delay: 0.33 }}
           whileTap={{ scale: 0.92, rotate: 0 }}
           onClick={() => choose("DARE")}
         >
@@ -368,9 +370,109 @@ export function RecapScreen({
       <button className="btn btn--primary btn--block" onClick={onNext}>
         Back to the Wheel →
       </button>
-      <button className="btn btn--outline btn--block" onClick={onNewGame}>
-        ↺ New game
+      <button className="btn btn--outline btn--danger-outline btn--block" onClick={onNewGame}>
+        <Flag size={18} aria-hidden /> End game
       </button>
+    </div>
+  );
+}
+
+export interface FinalScores {
+  players: Player[];
+  rounds: Round[];
+}
+
+/** Final card shown after End game. The saved game is already cleared; this renders a snapshot. */
+export function EndGameScreen({ scores, onNewGame }: { scores: FinalScores; onNewGame: () => void }) {
+  const rows = scores.players
+    .map((p) => {
+      const mine = scores.rounds.filter((r) => r.playerId === p.id);
+      const truths = mine.filter((r) => r.outcome === "DONE" && r.type === "TRUTH").length;
+      const dares = mine.filter((r) => r.outcome === "DONE" && r.type === "DARE").length;
+      const skips = mine.filter((r) => r.outcome === "SKIPPED").length;
+      return { p, truths, dares, skips, done: truths + dares };
+    })
+    .sort((a, b) => b.done - a.done || b.dares - a.dares || a.skips - b.skips);
+
+  const top = (key: "done" | "dares" | "truths" | "skips") => {
+    const best = Math.max(0, ...rows.map((r) => r[key]));
+    return best > 0 ? rows.filter((r) => r[key] === best).map((r) => r.p.name).join(" & ") : null;
+  };
+  const awards = [
+    { icon: "👑", title: "MVP", who: top("done") },
+    { icon: "🔥", title: "Daredevil", who: top("dares") },
+    { icon: "🤫", title: "Open book", who: top("truths") },
+    { icon: "🐔", title: "Chicken", who: top("skips") },
+  ].filter((a) => a.who);
+  const totalRounds = scores.rounds.filter((r) => r.outcome === "DONE").length;
+
+  return (
+    <div className="stack" style={{ flex: 1, gap: 18, position: "relative" }}>
+      <Confetti count={40} />
+      <motion.div
+        className="end-card"
+        initial={{ y: 30, scale: 0.92, opacity: 0 }}
+        animate={{ y: 0, scale: 1, opacity: 1 }}
+        transition={{ type: "spring", stiffness: 220, damping: 20 }}
+      >
+        <span className="end-tab">GAME OVER</span>
+        <p className="end-sub">
+          {totalRounds} round{totalRounds === 1 ? "" : "s"} · {scores.players.length} players
+        </p>
+
+        {awards.length > 0 && (
+          <div className="awards">
+            {awards.map((a) => (
+              <div key={a.title} className="award">
+                <span aria-hidden>{a.icon}</span>
+                <small>{a.title}</small>
+                <strong>{a.who}</strong>
+              </div>
+            ))}
+          </div>
+        )}
+
+        <table className="end-table">
+          <thead>
+            <tr>
+              <th scope="col">Player</th>
+              <th scope="col" title="Truths">
+                Truths
+              </th>
+              <th scope="col" title="Dares">
+                Dares
+              </th>
+              <th scope="col" title="Skipped">
+                Skips
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map(({ p, truths, dares, skips }, i) => (
+              <motion.tr key={p.id} initial={{ opacity: 0, x: -16 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.25 + i * 0.06 }}>
+                <th scope="row">
+                  <span className="end-player">
+                    <span className="end-rank">{i + 1}</span>
+                    <Face player={p} size={28} />
+                    {p.name}
+                  </span>
+                </th>
+                <td>{truths}</td>
+                <td>{dares}</td>
+                <td className={skips ? "end-skip" : undefined}>{skips}</td>
+              </motion.tr>
+            ))}
+          </tbody>
+        </table>
+      </motion.div>
+
+      <div className="spacer" />
+      <button className="btn btn--primary btn--block" onClick={onNewGame}>
+        <RotateCcw size={20} strokeWidth={2.6} aria-hidden /> New game
+      </button>
+      <Link href="/" className="btn btn--outline btn--block">
+        <House size={18} aria-hidden /> Home
+      </Link>
     </div>
   );
 }

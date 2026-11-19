@@ -1,7 +1,8 @@
 "use client";
 
-import { useState, type CSSProperties } from "react";
+import { useState, type CSSProperties, type ReactNode } from "react";
 import { AnimatePresence, motion } from "framer-motion";
+import { Flame, Plus, Repeat, Scale, Trash, UserRound } from "lucide-react";
 import { Face } from "@/components/Brand";
 import { EnvironmentArt, PartyCrowd } from "@/components/art";
 import { createPlayer, type GameSettings, type Player } from "@/lib/game/engine";
@@ -24,9 +25,11 @@ const LEVELS: Record<Difficulty, { emoji: string; label: string; hint: string; c
   EXTREME: { emoji: "😈", label: "Extreme", hint: "No mercy", color: "#ff8a6a" },
 };
 
-export function PlayersStep({ players, onChange, onNext }: { players: Player[]; onChange: (p: Player[]) => void; onNext: () => void }) {
+/** Name input + player list. Shared by the setup step and the in-game menu. */
+export function PlayerEditor({ players, onChange, minPlayers = 0 }: { players: Player[]; onChange: (p: Player[]) => void; minPlayers?: number }) {
   const [name, setName] = useState("");
   const duplicate = players.some((p) => p.name.toLowerCase() === name.trim().toLowerCase());
+  const canRemove = players.length > minPlayers;
 
   const add = () => {
     if (!name.trim() || duplicate || players.length >= 16) return;
@@ -36,13 +39,6 @@ export function PlayersStep({ players, onChange, onNext }: { players: Player[]; 
 
   return (
     <>
-      <div className="step-head">
-        <h2 className="title">
-          Who&apos;s <em>Playing?</em>
-        </h2>
-        <p className="muted">Add your crew to the game</p>
-      </div>
-
       <form
         className="name-input"
         onSubmit={(e) => {
@@ -50,22 +46,19 @@ export function PlayersStep({ players, onChange, onNext }: { players: Player[]; 
           add();
         }}
       >
-        <span aria-hidden style={{ marginRight: 8, opacity: 0.7 }}>
-          👤
-        </span>
+        <UserRound size={20} aria-hidden style={{ marginRight: 8, opacity: 0.7, flex: "none" }} />
         <input
           placeholder="Enter a name…"
           value={name}
           maxLength={20}
           onChange={(e) => setName(e.target.value)}
-          autoFocus
           enterKeyHint="done"
           aria-label="Player name"
           aria-invalid={duplicate || undefined}
           aria-describedby={duplicate ? "name-error" : undefined}
         />
         <motion.button whileTap={{ scale: 0.85, rotate: 90 }} disabled={!name.trim() || duplicate} aria-label="Add player">
-          +
+          <Plus size={24} strokeWidth={3} aria-hidden />
         </motion.button>
       </form>
       {duplicate && (
@@ -92,16 +85,32 @@ export function PlayersStep({ players, onChange, onNext }: { players: Player[]; 
               <motion.button
                 whileTap={{ scale: 0.8 }}
                 className="icon-btn"
-                style={{ fontSize: "1rem" }}
+                disabled={!canRemove}
                 onClick={() => onChange(players.filter((x) => x.id !== p.id))}
                 aria-label={`Remove ${p.name}`}
               >
-                🗑️
+                <Trash size={18} aria-hidden />
               </motion.button>
             </motion.li>
           ))}
         </AnimatePresence>
       </motion.ul>
+      {!canRemove && minPlayers > 0 && <p className="hint">You need at least {minPlayers} players to keep spinning.</p>}
+    </>
+  );
+}
+
+export function PlayersStep({ players, onChange, onNext }: { players: Player[]; onChange: (p: Player[]) => void; onNext: () => void }) {
+  return (
+    <>
+      <div className="step-head">
+        <h2 className="title">
+          Who&apos;s <em>Playing?</em>
+        </h2>
+        <p className="muted">Add your crew to the game</p>
+      </div>
+
+      <PlayerEditor players={players} onChange={onChange} />
 
       {players.length === 0 && (
         <div className="crowd-empty">
@@ -136,6 +145,37 @@ export function PlayersStep({ players, onChange, onNext }: { players: Player[]; 
   );
 }
 
+export function EnvironmentPicker({ value, onChange }: { value: Environment; onChange: (env: Environment) => void }) {
+  return (
+    <div className="env-grid" role="group" aria-label="Where are you playing?">
+      {ENVIRONMENTS.map((env, i) => {
+        const meta = ENVIRONMENT_META[env];
+        return (
+          <motion.button
+            key={env}
+            className={`env-card ${env === "GENERAL" ? "env-card--wide" : ""}`}
+            aria-pressed={value === env}
+            onClick={() => onChange(env)}
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: i * 0.05, type: "spring", stiffness: 300, damping: 24 }}
+            whileTap={{ scale: 0.95 }}
+            style={{ "--ec": ENV_ACCENT[env] } as CSSProperties}
+          >
+            <span className="env-art" aria-hidden>
+              <EnvironmentArt env={env} size={env === "GENERAL" ? 52 : 48} />
+            </span>
+            <span className="env-text">
+              <strong>{meta.label}</strong>
+              <small>{meta.blurb}</small>
+            </span>
+          </motion.button>
+        );
+      })}
+    </div>
+  );
+}
+
 export function EnvironmentStep({ settings, onChange, onNext }: { settings: GameSettings; onChange: (s: GameSettings) => void; onNext: () => void }) {
   return (
     <>
@@ -145,32 +185,7 @@ export function EnvironmentStep({ settings, onChange, onNext }: { settings: Game
         </h2>
         <p className="muted">Dares will fit your surroundings.</p>
       </div>
-      <div className="env-grid" role="group" aria-label="Where are you playing?">
-        {ENVIRONMENTS.map((env, i) => {
-          const meta = ENVIRONMENT_META[env];
-          return (
-            <motion.button
-              key={env}
-              className={`env-card ${env === "GENERAL" ? "env-card--wide" : ""}`}
-              aria-pressed={settings.environment === env}
-              onClick={() => onChange({ ...settings, environment: env })}
-              initial={{ opacity: 0, y: 24 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: i * 0.05, type: "spring", stiffness: 300, damping: 24 }}
-              whileTap={{ scale: 0.95 }}
-              style={{ "--ec": ENV_ACCENT[env] } as CSSProperties}
-            >
-              <span className="env-art" aria-hidden>
-                <EnvironmentArt env={env} size={env === "GENERAL" ? 52 : 48} />
-              </span>
-              <span className="env-text">
-                <strong>{meta.label}</strong>
-                <small>{meta.blurb}</small>
-              </span>
-            </motion.button>
-          );
-        })}
-      </div>
+      <EnvironmentPicker value={settings.environment} onChange={(environment) => onChange({ ...settings, environment })} />
       <div className="spacer" />
       <div className="step-cta">
         <button className="btn btn--primary btn--block" onClick={onNext}>
@@ -181,7 +196,7 @@ export function EnvironmentStep({ settings, onChange, onNext }: { settings: Game
   );
 }
 
-function Switch({ icon, label, hint, checked, onChange }: { icon: string; label: string; hint: string; checked: boolean; onChange: (v: boolean) => void }) {
+function Switch({ icon, label, hint, checked, onChange }: { icon: ReactNode; label: string; hint: string; checked: boolean; onChange: (v: boolean) => void }) {
   const id = `rule-${label.replace(/\W+/g, "-").toLowerCase()}`;
   return (
     <div className="rule">
@@ -199,7 +214,7 @@ function Switch({ icon, label, hint, checked, onChange }: { icon: string; label:
   );
 }
 
-export function PreferencesStep({ settings, onChange, onStart }: { settings: GameSettings; onChange: (s: GameSettings) => void; onStart: () => void }) {
+export function RulesEditor({ settings, onChange }: { settings: GameSettings; onChange: (s: GameSettings) => void }) {
   const toggleDifficulty = (d: Difficulty) => {
     const has = settings.difficulties.includes(d);
     if (has && settings.difficulties.length === 1) return;
@@ -208,13 +223,6 @@ export function PreferencesStep({ settings, onChange, onStart }: { settings: Gam
 
   return (
     <>
-      <div className="step-head">
-        <h2 className="title">
-          House <em>Rules</em>
-        </h2>
-        <p className="muted">Set the vibe before the first spin.</p>
-      </div>
-
       <div className="card">
         <h3 className="section-label" id="level-label">
           How wild? <span className="hint" style={{ fontFamily: "var(--font-rounded)", fontSize: "0.8rem" }}>pick one or more</span>
@@ -241,27 +249,42 @@ export function PreferencesStep({ settings, onChange, onStart }: { settings: Gam
 
       <div className="card rules-card">
         <Switch
-          icon="🔁"
+          icon={<Repeat size={20} strokeWidth={2.4} />}
           label="No repeats"
           hint="Never show the same question twice this game."
           checked={settings.uniqueQuestions}
           onChange={(v) => onChange({ ...settings, uniqueQuestions: v })}
         />
         <Switch
-          icon="⚖️"
+          icon={<Scale size={20} strokeWidth={2.4} />}
           label="Fair turns"
           hint="Players who haven't gone yet are more likely to land."
           checked={settings.fairTurns}
           onChange={(v) => onChange({ ...settings, fairTurns: v })}
         />
         <Switch
-          icon="🔞"
+          icon={<Flame size={20} strokeWidth={2.4} />}
           label="Mature content"
           hint="Include 18+ questions."
           checked={settings.allowMature}
           onChange={(v) => onChange({ ...settings, allowMature: v })}
         />
       </div>
+    </>
+  );
+}
+
+export function PreferencesStep({ settings, onChange, onStart }: { settings: GameSettings; onChange: (s: GameSettings) => void; onStart: () => void }) {
+  return (
+    <>
+      <div className="step-head">
+        <h2 className="title">
+          House <em>Rules</em>
+        </h2>
+        <p className="muted">Set the vibe before the first spin.</p>
+      </div>
+
+      <RulesEditor settings={settings} onChange={onChange} />
 
       <div className="spacer" />
       <div className="step-cta">

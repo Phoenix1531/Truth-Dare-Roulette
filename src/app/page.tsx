@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { CircleQuestionMark, Crown, Info, PenLine, Play } from "lucide-react";
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Logo } from "@/components/Brand";
@@ -65,11 +66,11 @@ export default function Home() {
       </div>
       <div className="game-header">
         <span className="icon-badge" aria-hidden>
-          👑
+          <Crown size={20} strokeWidth={2.4} />
         </span>
         <span />
         <button className="icon-btn" onClick={() => setHowTo(true)} aria-label="How to play">
-          ?
+          <CircleQuestionMark size={22} strokeWidth={2.4} aria-hidden />
         </button>
       </div>
 
@@ -85,14 +86,14 @@ export default function Home() {
 
       <div className="home-actions">
         <Link href="/play" className="btn btn--primary btn--block btn--xl play-cta">
-          <span aria-hidden>▶</span> Start Playing
+          <Play size={24} strokeWidth={0} fill="currentColor" aria-hidden /> Start Playing
         </Link>
         <div className="row">
           <Link href="/contribute" className="btn btn--outline" style={{ flex: 1 }}>
-            <span aria-hidden>✍️</span> Submit
+            <PenLine size={18} strokeWidth={2.4} aria-hidden /> Submit
           </Link>
           <button className="btn btn--outline" style={{ flex: 1 }} onClick={() => setHowTo(true)}>
-            <span aria-hidden>ⓘ</span> How to Play
+            <Info size={18} strokeWidth={2.4} aria-hidden /> How to Play
           </button>
         </div>
       </div>
