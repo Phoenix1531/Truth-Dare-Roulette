@@ -96,6 +96,21 @@ const DARES: Row[] = [
   ["Talk without closing your mouth for 30 seconds.", "FUNNY", "EASY", ["GENERAL"]],
   ["Let the group read your last three search queries.", "AWKWARD", "EXTREME", ["GENERAL"]],
   ["Hum a song — the group gets three guesses.", "FUNNY", "EASY", ["GENERAL"]],
+  // Added later — appended so existing seed ids stay stable.
+  // Office / Workplace — polite, low-key, nothing that disrupts colleagues
+  ["Describe your job using only emojis — the group guesses what you do.", "CREATIVE", "EASY", ["OFFICE", "GENERAL"]],
+  ["Give a 20-second motivational speech to your coffee mug.", "FUNNY", "EASY", ["OFFICE", "INDOOR"]],
+  ["Narrate the last meeting you had like a sports commentator.", "FUNNY", "MEDIUM", ["OFFICE"]],
+  ["Write a haiku about Mondays on a sticky note and read it out.", "CREATIVE", "EASY", ["OFFICE", "CLASSROOM"]],
+  ["Do your best impression of a boss announcing a surprise deadline.", "FUNNY", "MEDIUM", ["OFFICE"]],
+  ["Pitch the group's lunch order like a startup investor deck in 30 seconds.", "CREATIVE", "MEDIUM", ["OFFICE", "RESTAURANT"]],
+  // Beach / Pool
+  ["Build the best sandcastle you can in 2 minutes.", "CREATIVE", "EASY", ["BEACH"]],
+  ["Do your most dramatic slow-motion run along the shore.", "FUNNY", "MEDIUM", ["BEACH", "OUTDOOR"]],
+  ["Write the group's name in the sand as big as you can.", "SOCIAL", "EASY", ["BEACH"]],
+  ["Strike your best swimsuit-model pose for a group photo.", "FUNNY", "MEDIUM", ["BEACH"]],
+  ["Lead the group in 30 seconds of beach aerobics.", "PHYSICAL", "MEDIUM", ["BEACH", "OUTDOOR"]],
+  ["Do a cannonball (or your best splash) into the pool or the waves.", "PHYSICAL", "EXTREME", ["BEACH"]],
 ];
 
 // Seed rows stay terse; the richer schema fields are derived from the wording.

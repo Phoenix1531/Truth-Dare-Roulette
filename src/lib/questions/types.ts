@@ -9,7 +9,9 @@ export const ENVIRONMENTS = [
   "HOSTEL",
   "OUTDOOR",
   "CLASSROOM",
+  "OFFICE",
   "INDOOR",
+  "BEACH",
   "ROAD_TRIP",
   "GENERAL",
 ] as const;
@@ -67,6 +69,8 @@ export const ENVIRONMENT_META: Record<Environment, { label: string; emoji: strin
   HOSTEL: { label: "Hostel / Bedroom", emoji: "🛏️", blurb: "Funny, embarrassing, personal" },
   OUTDOOR: { label: "Outdoor / Trekking", emoji: "🏕️", blurb: "Physical and adventurous" },
   CLASSROOM: { label: "Classroom / College", emoji: "🎓", blurb: "Creative and harmless" },
+  OFFICE: { label: "Office / Workplace", emoji: "💼", blurb: "Polite and low-key" },
+  BEACH: { label: "Beach / Pool", emoji: "🏖️", blurb: "Sunny, splashy, active" },
   INDOOR: { label: "Hotel / Indoor party", emoji: "🎉", blurb: "Social and expressive" },
   ROAD_TRIP: { label: "Road Trip", emoji: "🚐", blurb: "Verbal and musical" },
   GENERAL: { label: "Anywhere", emoji: "🌍", blurb: "Works everywhere" },

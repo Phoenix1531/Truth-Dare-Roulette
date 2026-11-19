@@ -14,6 +14,8 @@ const ENV_ACCENT: Record<Environment, string> = {
   HOSTEL: "#ff4f8b",
   OUTDOOR: "#34d399",
   CLASSROOM: "#3b9cff",
+  OFFICE: "#8b5cf6",
+  BEACH: "#ffb03b",
   INDOOR: "#a855f7",
   ROAD_TRIP: "#ffc93d",
   GENERAL: "#22d3ee",

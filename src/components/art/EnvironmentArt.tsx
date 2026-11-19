@@ -135,6 +135,42 @@ function General() {
   );
 }
 
+function Office() {
+  return (
+    <>
+      <rect x={8} y={14} width={38} height={26} rx={3} fill={C.violet} {...S} />
+      <rect x={12} y={18} width={30} height={18} rx={1.5} fill={C.sky} stroke={C.ink} strokeWidth={2} />
+      <path d="M16 23H30M16 28H26M16 32H34" stroke={C.white} strokeWidth={2} strokeLinecap="round" opacity={0.85} />
+      <path d="M3 40H51L47 47H7Z" fill={C.violetLight} {...S} />
+      <rect x={44} y={6} width={15} height={14} rx={1.5} fill={C.yellow} {...S} strokeWidth={2} transform="rotate(8 51 13)" />
+      <path d="M47 12H55M47 16H52" stroke={C.ink} strokeWidth={1.5} strokeLinecap="round" transform="rotate(8 51 13)" />
+      <path d="M44 44H58V54Q58 60 51 60Q44 60 44 54Z" fill={C.coral} {...S} />
+      <path d="M58 47Q62 47 62 51Q62 55 58 55" fill="none" stroke={C.ink} strokeWidth={4.5} />
+      <path d="M58 47Q62 47 62 51Q62 55 58 55" fill="none" stroke={C.coral} strokeWidth={1.8} />
+      <path d="M48 40Q46 37 48 34M53 40Q51 37 53 34" fill="none" stroke={C.cream} strokeWidth={1.6} strokeLinecap="round" opacity={0.8} />
+      <path d="M15 20L22 20" {...gloss} />
+    </>
+  );
+}
+
+function Beach() {
+  return (
+    <>
+      <circle cx={50} cy={13} r={8} fill={C.yellow} {...S} />
+      <path d="M50 1V3M62 13H60M58.5 4.5L57 6M41.5 4.5L43 6" stroke={C.yellow} strokeWidth={2.5} strokeLinecap="round" />
+      <path d="M8 30Q24 6 44 28Z" fill={C.pink} {...S} />
+      <path d="M8 30Q16 22 19 13M44 28Q34 20 30 10" fill="none" stroke={C.ink} strokeWidth={2} />
+      <path d="M19 13Q24 24 30 10" fill={C.cream} stroke={C.ink} strokeWidth={2} strokeLinejoin="round" />
+      <path d="M26 23L22 52" stroke={C.ink} strokeWidth={4.5} strokeLinecap="round" />
+      <path d="M26 23L22 52" stroke={C.cream} strokeWidth={1.8} strokeLinecap="round" />
+      <path d="M2 50Q14 44 30 50Q46 56 62 50V62H2Z" fill={C.yellowDeep} {...S} />
+      <path d="M2 56Q10 52 18 56Q26 60 34 56Q42 52 50 56Q56 59 62 56" fill="none" stroke={C.sky} strokeWidth={3} strokeLinecap="round" />
+      <circle cx={46} cy={46} r={4.5} fill={C.blue} {...S} strokeWidth={2} />
+      <path d="M43 44Q46 42 49 44" fill="none" stroke={C.white} strokeWidth={1.5} />
+    </>
+  );
+}
+
 /** One distinct flat-cartoon icon per play environment. */
 export function EnvironmentArt({ env, size = 48 }: { env: Environment; size?: number }) {
   const g = `env-${safeId(useId())}`;
@@ -143,6 +179,8 @@ export function EnvironmentArt({ env, size = 48 }: { env: Environment; size?: nu
     HOSTEL: <Hostel />,
     OUTDOOR: <Outdoor />,
     CLASSROOM: <Classroom />,
+    OFFICE: <Office />,
+    BEACH: <Beach />,
     INDOOR: <Indoor g={g} />,
     ROAD_TRIP: <RoadTrip />,
     GENERAL: <General />,

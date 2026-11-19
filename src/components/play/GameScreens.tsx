@@ -398,11 +398,11 @@ export function EndGameScreen({ scores, onNewGame }: { scores: FinalScores; onNe
     const best = Math.max(0, ...rows.map((r) => r[key]));
     return best > 0 ? rows.filter((r) => r[key] === best).map((r) => r.p.name).join(" & ") : null;
   };
-  const awards = [
-    { icon: "👑", title: "MVP", who: top("done") },
+  const mvp = top("done");
+  const mvpRow = rows.find((r) => r.p.name === mvp?.split(" & ")[0]);
+  const sideAwards = [
     { icon: "🔥", title: "Daredevil", who: top("dares") },
     { icon: "🤫", title: "Open book", who: top("truths") },
-    { icon: "🐔", title: "Chicken", who: top("skips") },
   ].filter((a) => a.who);
   const totalRounds = scores.rounds.filter((r) => r.outcome === "DONE").length;
 
@@ -420,9 +420,26 @@ export function EndGameScreen({ scores, onNewGame }: { scores: FinalScores; onNe
           {totalRounds} round{totalRounds === 1 ? "" : "s"} · {scores.players.length} players
         </p>
 
-        {awards.length > 0 && (
+        {mvp && mvpRow && (
+          <motion.div
+            className="mvp"
+            initial={{ scale: 0.6, opacity: 0 }}
+            animate={{ scale: 1, opacity: 1 }}
+            transition={{ type: "spring", stiffness: 300, damping: 14, delay: 0.25 }}
+          >
+            <span className="mvp-crown" aria-hidden>
+              👑
+            </span>
+            <Face player={mvpRow.p} size={56} />
+            <small>MVP</small>
+            <strong>{mvp}</strong>
+            <span className="mvp-score">{mvpRow.done} completed</span>
+          </motion.div>
+        )}
+
+        {sideAwards.length > 0 && (
           <div className="awards">
-            {awards.map((a) => (
+            {sideAwards.map((a) => (
               <div key={a.title} className="award">
                 <span aria-hidden>{a.icon}</span>
                 <small>{a.title}</small>
