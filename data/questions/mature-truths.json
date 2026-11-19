@@ -1,0 +1,1297 @@
+[
+  {
+    "content": "Who in this room would you most want to be stuck in a lift with for three hours, and what would you hope happens?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "crush"
+    ]
+  },
+  {
+    "content": "Rank everyone here by how good a kisser you think they are. No skipping anyone, including yourself.",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "ranking",
+      "kiss"
+    ]
+  },
+  {
+    "content": "What's the most daring place you've ever kissed someone, and how close did you come to getting caught?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "kiss",
+      "risky"
+    ]
+  },
+  {
+    "content": "Describe the outfit that, if someone here wore it tonight, would make you completely lose your train of thought.",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "attraction"
+    ]
+  },
+  {
+    "content": "Who here have you had a dream about that you'd be embarrassed to describe in daylight? Name them.",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "dream",
+      "crush"
+    ]
+  },
+  {
+    "content": "What's the boldest text you've ever sent after midnight, and did it actually work?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "texting"
+    ]
+  },
+  {
+    "content": "Have you ever hooked up with someone you knew a friend here was into? Tell us who and when.",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "hookup",
+      "betrayal"
+    ]
+  },
+  {
+    "content": "If one person here asked you out tonight and you'd secretly say yes, who would it be?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "crush"
+    ]
+  },
+  {
+    "content": "What's a fantasy you've had but never admitted to a partner? Keep it suggestive, not graphic, but be honest.",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "fantasy"
+    ]
+  },
+  {
+    "content": "What's the smallest, most ordinary thing someone has done that turned you on instantly?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "turn-on"
+    ]
+  },
+  {
+    "content": "Who here is the biggest flirt, and have they ever flirted with you? Make them answer too.",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "flirt"
+    ]
+  },
+  {
+    "content": "Have you ever flirted with someone just to make another person jealous? Who was the show really for?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "jealousy"
+    ]
+  },
+  {
+    "content": "What's the shortest time between meeting someone and kissing them? Set the scene.",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "kiss",
+      "hookup"
+    ]
+  },
+  {
+    "content": "If you had to swap crushes or partners with someone here for one date, whose would you pick?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "swap"
+    ]
+  },
+  {
+    "content": "What's the riskiest situation you've almost been caught in with someone? Locations only, no details.",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "risky"
+    ]
+  },
+  {
+    "content": "Tell us about the hookup you regret the least, even though everyone said you should regret it.",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "hookup",
+      "ex"
+    ]
+  },
+  {
+    "content": "Which ex still crosses your mind after a few drinks, and what exactly do you think about?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "ex"
+    ]
+  },
+  {
+    "content": "Who here would you trust to plan a weekend away with just the two of you, and what would you hope they booked?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "getaway"
+    ]
+  },
+  {
+    "content": "What's the most jealous you've ever been, and was any of it over someone in this room?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "jealousy"
+    ]
+  },
+  {
+    "content": "Rate your own flirting out of ten, then let the group rate it. Explain the gap.",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "flirt",
+      "rating"
+    ]
+  },
+  {
+    "content": "What's something you'd want a new partner to try on the first night that nobody has ever thought to do?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "desire"
+    ]
+  },
+  {
+    "content": "Have you ever had a crush on a friend's partner? Yes or no, and are they in this room right now?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "crush",
+      "secret"
+    ]
+  },
+  {
+    "content": "What's the most effort someone has gone to just to get your attention, and did they get more than attention?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "chase"
+    ]
+  },
+  {
+    "content": "Whose voice in this room would you most like to hear whispering in your ear? Point at them.",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "attraction"
+    ]
+  },
+  {
+    "content": "Have you ever kissed someone in this room? If not, who here is closest to changing that?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "kiss"
+    ]
+  },
+  {
+    "content": "What's the boldest move you've ever made on someone you'd met less than an hour earlier?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "hookup"
+    ]
+  },
+  {
+    "content": "What's a turn-on of yours that you think this group would never guess?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "turn-on"
+    ]
+  },
+  {
+    "content": "Who here do you suspect has the most interesting love life they're keeping quiet about?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "gossip"
+    ]
+  },
+  {
+    "content": "If tonight ended with you kissing someone here, who would the group bet on, and would they be right?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "kiss",
+      "bet"
+    ]
+  },
+  {
+    "content": "What's the longest you've kept texting someone you knew was taken? Did anything happen?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "taken",
+      "secret"
+    ]
+  },
+  {
+    "content": "Tell us about a time you were the other person, or strongly suspected you were.",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "affair",
+      "secret"
+    ]
+  },
+  {
+    "content": "What's the cheesiest line that has genuinely worked on you? Say it in the voice it was delivered in.",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "pickup-line"
+    ]
+  },
+  {
+    "content": "Who's your celebrity free pass, and which person here comes closest to them?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "celebrity"
+    ]
+  },
+  {
+    "content": "Have you ever sent a photo you instantly wished you could unsend? Who received it?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "regret"
+    ]
+  },
+  {
+    "content": "Lights off, slow song on: who here would you pick for a dance, and how close would you stand?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "dance"
+    ]
+  },
+  {
+    "content": "What did a past partner do that made you fall harder than you ever meant to?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "falling"
+    ]
+  },
+  {
+    "content": "What's the wildest thing on your private romance bucket list that you haven't done yet?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "bucket-list"
+    ]
+  },
+  {
+    "content": "Have you ever had real feelings for two people at the same time? How did it end?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "torn"
+    ]
+  },
+  {
+    "content": "Who in this room do you think would be surprisingly intense in a relationship, in the best way?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "spicy",
+      "speculation"
+    ]
+  },
+  {
+    "content": "What's one rule of your own you broke for someone you were completely into?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spicy",
+      "rules"
+    ]
+  },
+  {
+    "content": "What's something you've kept from someone in this room that you know would hurt them if they found out?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "raw",
+      "secret"
+    ]
+  },
+  {
+    "content": "Who here do you think has changed for the worse since you met them? Be kind, but be honest.",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "raw",
+      "honesty"
+    ]
+  },
+  {
+    "content": "What's the cruelest thing you've ever said to someone you loved, and did you mean it at the time?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "cruelty"
+    ]
+  },
+  {
+    "content": "What's the one thing someone did to you that you've never truly forgiven?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "forgiveness"
+    ]
+  },
+  {
+    "content": "Tell us about a time you betrayed a friend's trust. Did they ever find out?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "betrayal"
+    ]
+  },
+  {
+    "content": "What's your biggest fear about the person you're becoming?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "fear"
+    ]
+  },
+  {
+    "content": "What would someone here have to do to end your friendship with them for good?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "raw",
+      "friendship",
+      "dealbreaker"
+    ]
+  },
+  {
+    "content": "Which relationship in your life do you think you ruined, and what exactly did you do?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "regret"
+    ]
+  },
+  {
+    "content": "What's a lie you've told for so long that it almost feels true now?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "lie"
+    ]
+  },
+  {
+    "content": "Who here do you feel you can't fully be yourself around, and why?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "raw",
+      "honesty"
+    ]
+  },
+  {
+    "content": "What's the hardest thing you've never said out loud to one of your parents?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "family"
+    ]
+  },
+  {
+    "content": "What's one apology you owe someone in this room? Give it to them now.",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "raw",
+      "apology"
+    ]
+  },
+  {
+    "content": "When did you last cry, and what was it really about underneath?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "emotion"
+    ]
+  },
+  {
+    "content": "What's the moment you were most ashamed of yourself as an adult?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "shame"
+    ]
+  },
+  {
+    "content": "Who here do you secretly compare yourself to, and where do you feel you fall short?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "raw",
+      "envy"
+    ]
+  },
+  {
+    "content": "What's a decision you made that badly hurt someone, and that you would still make again?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "choice"
+    ]
+  },
+  {
+    "content": "Describe yourself the way your last ex would describe you. Is it fair?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "ex"
+    ]
+  },
+  {
+    "content": "What's the loneliest you've ever felt while surrounded by people?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "loneliness"
+    ]
+  },
+  {
+    "content": "If things got really hard for you, which friend here do you think would drift away first?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "raw",
+      "friendship",
+      "trust"
+    ]
+  },
+  {
+    "content": "What's a part of your personality you work hard to hide from everyone here?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "hidden"
+    ]
+  },
+  {
+    "content": "What's your biggest regret about a relationship that ended, and whose fault was it really?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "regret",
+      "ex"
+    ]
+  },
+  {
+    "content": "Have you ever stayed with someone you knew you didn't love? Why didn't you leave?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "relationship"
+    ]
+  },
+  {
+    "content": "Tell us about a time you were jealous of a friend's success and let it change how you treated them.",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "envy"
+    ]
+  },
+  {
+    "content": "What do you honestly think people here say about you when you leave the room?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "raw",
+      "perception"
+    ]
+  },
+  {
+    "content": "What's one thing about how someone here treats you that you want to change? Say it to them directly.",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "raw",
+      "confrontation"
+    ]
+  },
+  {
+    "content": "What's a promise you broke that still bothers you, and does the person know you remember?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "promise"
+    ]
+  },
+  {
+    "content": "If you could unsend one message from your whole life, what did it say and who got it?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "regret"
+    ]
+  },
+  {
+    "content": "What's the thing about yourself you're most afraid a partner will eventually discover?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "fear",
+      "secret"
+    ]
+  },
+  {
+    "content": "Who's the person you've hurt the most, and do you think they've ever recovered?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "guilt"
+    ]
+  },
+  {
+    "content": "Have you ever ended a friendship over something you now think was petty? Would you reach out now?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "friendship"
+    ]
+  },
+  {
+    "content": "What's one opinion about someone here that you've kept quiet just to avoid a fight?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "raw",
+      "honesty"
+    ]
+  },
+  {
+    "content": "What part of your life are you currently pretending is fine?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "denial"
+    ]
+  },
+  {
+    "content": "What's the most selfish thing you've ever done in a relationship?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "selfish"
+    ]
+  },
+  {
+    "content": "Who in this room do you think understands you the least, and what are they missing?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "raw",
+      "understood"
+    ]
+  },
+  {
+    "content": "What's a secret from your past that would change how this group sees you?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "secret"
+    ]
+  },
+  {
+    "content": "Tell us a story you usually tell as the victim, but this time admit where you were the bad guy.",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "raw",
+      "accountability"
+    ]
+  },
+  {
+    "content": "What's one thing you need from someone here that you've never had the nerve to ask for?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "raw",
+      "needs"
+    ]
+  },
+  {
+    "content": "If this were your last night with this group, what would you want them to say about you, and what are you afraid they'd say?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "raw",
+      "legacy"
+    ]
+  },
+  {
+    "content": "Which of your friendships here feels one-sided, and which side are you on?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "raw",
+      "friendship"
+    ]
+  },
+  {
+    "content": "When did you stay silent while someone here needed you to speak up for them?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "raw",
+      "loyalty"
+    ]
+  }
+]

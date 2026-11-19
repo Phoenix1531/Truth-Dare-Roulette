@@ -1,0 +1,2648 @@
+[
+  {
+    "content": "Text the player across from you the most flirtatious compliment you can think of. They read it silently, then rate it 1-10 using only their fingers.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "text",
+      "compliment",
+      "flirt"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Write your steamiest pickup line on a napkin and slide it under the table to the player of your choice. They have to keep it as a souvenir.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "note",
+      "pickup line",
+      "secret"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Feed a willing player one bite of your food as slowly and seductively as you can, holding eye contact the entire time.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "feeding",
+      "eye contact",
+      "seductive"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Whisper into a willing player's ear exactly what you'd order them on a first date - and make every dish sound dangerously tempting.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "whisper",
+      "date",
+      "food"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Hold hands with a willing player under the table for the next 3 rounds while keeping a perfectly straight face. Get caught smiling and you both owe a confession.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "hand holding",
+      "secret",
+      "poker face"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Send \"I can't stop thinking about last time...\" to a crush or ex of your choice (no family, no work). No explaining until the bill arrives.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "text",
+      "risky",
+      "chaos"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Silently mouth 'you look good tonight' to a willing player, over and over, until one of you blushes or looks away first.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "flirt",
+      "eye contact",
+      "silent"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Let the player on your left read your last 5 sent messages, quietly, without you seeing which chats they open.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "exposure",
+      "messages"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Play footsie under the table with a willing player for 60 seconds without either of you cracking a smile.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "footsie",
+      "secret",
+      "poker face"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Describe your ideal date night to the group using only items on this table as props - as suggestively as you dare, in a whisper.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EXTREME",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "storytelling",
+      "date",
+      "whisper"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Kiss the back of a willing player's hand like royalty, then quietly tell them one thing you find seriously attractive about them.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "hand kiss",
+      "compliment"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Start a group chat with everyone at the table and rate each player's hotness out of 10. No edits, no deleting.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "group chat",
+      "rating",
+      "risky"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Give a willing player a 2-minute shoulder massage while narrating it like the cheesiest romance novel ever written.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "HOSTEL",
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "massage",
+      "narration",
+      "romance"
+    ],
+    "dare": {
+      "durationSec": 120,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Cuddle under one blanket with a willing player for the next 3 rounds, like a couple on movie night. Either of you can call it off anytime.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "cuddle",
+      "blanket",
+      "couple"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Swap a hoodie, jacket, or cap with a willing player and wear each other's for the rest of the night.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "swap",
+      "clothes",
+      "couple"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Climb into a bunk bed in the most seductive way possible - slow, dramatic, maximum eye contact - while the group hums a sexy soundtrack.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "performance",
+      "bunk",
+      "seductive"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Hand the group your dating app or DMs for 60 seconds. They pick one person you must send a bold opener to - and they write it.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "dating app",
+      "risky",
+      "text"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Whisper the steamiest thing anyone has ever said to you into a willing player's ear. They decide whether the group gets to hear it.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "whisper",
+      "secret",
+      "steamy"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Give a willing player a lingering kiss on the neck - or on the cheek if they prefer. Their call, no questions asked.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "HOSTEL",
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "kiss",
+      "neck",
+      "consent"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Let a willing player draw a pen 'tattoo' on your collarbone, shoulder, or lower back. It stays until morning.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "tattoo",
+      "pen",
+      "body art"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Strut a 30-second sultry catwalk down the dorm with a bedsheet as your dramatic cape or gown - clothes stay on underneath.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EXTREME",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "catwalk",
+      "costume",
+      "sultry"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Lie back to back on a bunk with a willing player for 2 minutes while you each confess your biggest turn-on.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "confession",
+      "turn-on",
+      "bunk"
+    ],
+    "dare": {
+      "durationSec": 120,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Read the last flirty message you received out loud in your most dramatic late-night voice. Names stay in.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "messages",
+      "reading",
+      "exposure"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Text your crush 'wish you were in this dorm tonight' and show the group whatever comes back.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "text",
+      "crush",
+      "risky"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Carry a willing player piggyback for 50 steps while they whisper flirty compliments in your ear the whole way.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "piggyback",
+      "compliments",
+      "carry"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Recreate a famous movie kiss scene with a willing player - a real kiss if you both agree, a dramatic air kiss if not.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OUTDOOR",
+      "BEACH"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "movie",
+      "kiss",
+      "reenactment"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Drop to one knee and serenade a willing player with a love song at full volume for 30 seconds.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "serenade",
+      "singing",
+      "love song"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Lie on the grass beside a willing player, look at the sky, and describe your perfect date with them in steamy detail for 1 minute.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "stargazing",
+      "date",
+      "steamy"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Pick a flower, leaf, or pebble and present it to a willing player with a dramatic, over-the-top flirty proposal speech.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "proposal",
+      "speech",
+      "gift"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Give a willing player a princess carry or a fireman's carry for 20 steps - they choose which one.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "carry",
+      "strength",
+      "choice"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Give a willing player a forehead kiss under the nearest tree, streetlight, or star, then tell them why you picked them.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "forehead kiss",
+      "confession"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Do a 30-second sultry music-video dance using the nearest tree or lamp post as your co-star.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "dance",
+      "music video",
+      "sultry"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Yell 'I'm single and ready to mingle!' as loud as you can, then turn to a willing player and give them your best wink.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OUTDOOR",
+      "BEACH"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "shout",
+      "single",
+      "wink"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Hug a willing player for 60 seconds straight while you each whisper one thing you've never told the other.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "hug",
+      "secrets",
+      "whisper"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Do 10 push-ups with a willing player sitting on your back - or a 30-second plank if they'd rather not.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OUTDOOR",
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "push-ups",
+      "strength",
+      "challenge"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "The group picks one of your single friends (no family, no work contacts). Call them and ask them out on a date to the exact spot you're standing on.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "call",
+      "date",
+      "risky"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Pass a willing player a folded note confessing your most scandalous college crush. They can reply - but only in writing.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "note",
+      "crush",
+      "confession"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Text a player of your choice a full date plan written entirely in emojis. They have to decode it to you in a whisper.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EXTREME",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "emoji",
+      "date",
+      "text"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Leave a sticky note that says 'someone in this room has a crush on you' on a willing player's desk. Never explain it.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "CLASSROOM",
+      "OFFICE"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "sticky note",
+      "crush",
+      "mystery"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "For the next 3 minutes, wink every single time a willing player looks at you - and keep a dead-straight face otherwise.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "wink",
+      "flirt",
+      "poker face"
+    ],
+    "dare": {
+      "durationSec": 180,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Message a classmate you secretly find cute: 'Want to study together sometime?' Show the group any reply.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "text",
+      "crush",
+      "study"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Sketch a flattering portrait of a willing player in your notebook and title it with a flirty caption. Hand it over.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EXTREME",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "drawing",
+      "portrait",
+      "flirt"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Hand your unlocked phone to the player on your right for 30 seconds. They can open any one app except banking.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "exposure",
+      "trust"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "In a group text, rate every player's 'lecture-hall crush appeal' out of 10 with one sentence of justification each.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "rating",
+      "group chat",
+      "crush"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Hold a willing player's hand under the desk for 2 minutes without looking at them even once.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "hand holding",
+      "secret",
+      "timed"
+    ],
+    "dare": {
+      "durationSec": 120,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Whisper a nerdy, cheesy pickup line based on today's lecture topic into a willing player's ear.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "pickup line",
+      "nerdy",
+      "whisper"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Write a three-line love poem about a willing player in the margin of your notes and slide it over to them.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EXTREME",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "poem",
+      "note",
+      "romance"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Let the group silently scroll your recent search history. Explain, in a whisper, any entry they point at.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "search history",
+      "exposure",
+      "phone"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Send a willing player a calendar invite titled 'Private meeting' with a flirty agenda in the description.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "calendar",
+      "flirt",
+      "agenda"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Stick a note on a willing player's desk with a cheeky compliment about how they look today. Act like nothing happened.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "sticky note",
+      "compliment",
+      "secret"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Text a willing player your smoothest pickup line, written in formal corporate email language. 'Per my last message' is encouraged.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "pickup line",
+      "corporate",
+      "text"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Show the group the last 5 photos in your camera roll - no skipping, and no explaining until all 5 have been seen.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "camera roll",
+      "exposure",
+      "phone"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Text your crush: 'Can't focus today. Guess whose fault that is.' Show the group whatever they reply.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "text",
+      "crush",
+      "risky"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Slowly fix a willing player's collar, tie, or hair with full eye contact - then walk away without saying a word.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "tension",
+      "eye contact",
+      "silent"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Rename a willing player in your contacts to a flirty nickname the group picks. It stays for a week.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "contacts",
+      "nickname",
+      "flirt"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "In a whisper, give a willing player a 60-second sales pitch on why they should go on a date with you. Close the deal.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "pitch",
+      "date",
+      "whisper"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Secretly write your honest attraction ranking of everyone here, fold it, and let one willing player read it silently.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "ranking",
+      "secret",
+      "attraction"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Send a willing player a voice note reading your most boring work email in a low, sultry whisper.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "voice note",
+      "sultry",
+      "email"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "The player on your left writes a flirty text; you pick who gets it - a crush, an ex or a friend who'll play along (no coworkers, no family). You must hit send.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "text",
+      "risky",
+      "chaos"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Bring a willing player a coffee or water with a flirty message written on the cup. Watch them read it.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "coffee",
+      "message",
+      "flirt"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Perform a fully clothed, hands-free 30-second seductive chair dance for a willing seated player. They score it out of 10.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "dance",
+      "seductive",
+      "performance"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "A willing player holds a candy between their lips. Take it with yours - no hands. Either of you can tap out anytime.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR",
+      "HOSTEL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "candy",
+      "lips",
+      "no hands"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Spend 60 seconds alone in a closet or hallway with a willing player. What happens there - a kiss only if you both agree - stays there.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "closet",
+      "secret",
+      "kiss"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Blindfolded, identify a willing player only by touching their face and hands. Guess wrong and you owe them a cheek kiss.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR",
+      "HOSTEL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "blindfold",
+      "touch",
+      "guess"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Pass an ice cube from your mouth to a willing player's mouth without using your hands. Either of you can call it off anytime.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "ice cube",
+      "lips",
+      "no hands"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Recreate a steamy movie poster pose with a willing player while the group shoots the photo. Best shot gets posted to the group chat.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "photo",
+      "pose",
+      "steamy"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Do a slow, sultry 'striptease' of only your socks, jacket, and accessories to a song the group picks. Everything else stays on.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR",
+      "HOSTEL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "tease",
+      "performance",
+      "music"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Kiss a willing player on the lips for 3 seconds. If they say no, kiss your own hand dramatically for 10 seconds instead.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "kiss",
+      "lips",
+      "consent"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Trade a 30-second hand or foot massage with a willing player while the group narrates in nature-documentary voices.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "massage",
+      "narration",
+      "documentary"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Act out a passionate love-scene confession with a pillow as your partner. The group votes if it was hot or tragic.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "acting",
+      "pillow",
+      "vote"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Show the group your 3 most recent selfies. They vote on which one you must send to your crush right now.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "selfie",
+      "crush",
+      "vote"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Dim the lights and spend 1 minute whispering to a willing player your plan for the perfect night in with them.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "whisper",
+      "date",
+      "night in"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Apply sunscreen to a willing player's back and shoulders as slowly and dramatically as humanly possible.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "sunscreen",
+      "slow",
+      "touch"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Write a willing player's name inside a big heart in the sand, then pose next to it with them for a couple's photo.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "sand",
+      "heart",
+      "photo"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Sprint toward a willing player in slow motion like a lifeguard drama and finish with a dramatic embrace - if they say yes.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "slow motion",
+      "embrace",
+      "lifeguard"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Let a willing player bury you in sand up to your chest and sculpt the most outrageous beach body on top.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "sand",
+      "sculpt",
+      "body"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Carry a willing player into the water bridal style - only if they say yes and the water is calm and shallow.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "carry",
+      "water",
+      "bridal"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Strike three sultry swimsuit-model poses for a group photoshoot. The best shot becomes your profile picture for 24 hours.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EXTREME",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "photoshoot",
+      "poses",
+      "profile"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Give a willing player a salty kiss right after a dip in the sea - cheek, shoulder, or lips, their pick.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "kiss",
+      "sea",
+      "consent"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Whisper a steamy beach-romance story starring you and a willing player into their ear - at least six sentences.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EXTREME",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "story",
+      "whisper",
+      "romance"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Draw a heart or initials on a willing player's shoulder in sunscreen so it leaves a tan line. They wear it all day.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EXTREME",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "sunscreen",
+      "tan line",
+      "art"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Have a 30-second splash battle with a willing player. The loser gives the winner a cheek kiss or a 1-minute shoulder rub.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "splash",
+      "battle",
+      "forfeit"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": true,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Shout a passionate soap-opera love confession to a willing player across the sand, finale-level drama included.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "confession",
+      "shout",
+      "drama"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Lie on a towel next to a willing player holding hands for 2 minutes while you describe each other's best feature.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "towel",
+      "hand holding",
+      "compliments"
+    ],
+    "dare": {
+      "durationSec": 120,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Send the most flirtatious message you dare to your crush or an ex (your pick, no family), then show the reply to the other passengers.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "text",
+      "risky",
+      "flirt"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Passengers only: hand your phone to the passenger beside you for 60 seconds. They can read any chat with someone you've flirted with.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "phone",
+      "exposure",
+      "chats"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Passengers only: hold hands with a willing passenger next to you until the next stop.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "hand holding",
+      "passenger"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Passengers only: rest your head on a willing passenger's shoulder for 5 minutes and whisper one secret crush confession.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "shoulder",
+      "whisper",
+      "crush"
+    ],
+    "dare": {
+      "durationSec": 300,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Queue a love song and dedicate it to the person in this car you'd most likely kiss. Explain your choice in detail.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "song",
+      "dedication",
+      "crush"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Rate everyone in the car on kissability from 1 to 10, with a reason for every single score.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "rating",
+      "kiss",
+      "honesty"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Passengers only: give a willing passenger a kiss on the cheek at the next red light or stop.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "kiss",
+      "cheek",
+      "passenger"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Read the last 3 messages from your most recent crush or ex in a dramatic audiobook voice.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "messages",
+      "ex",
+      "reading"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Post a story of the road with the caption 'Guess who I'm sitting next to ;)' and keep it up for an hour.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "social media",
+      "story",
+      "tease"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Send your crush a voice note: 'I'm on a road trip and you're all I can think about.' No explaining for an hour.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "voice note",
+      "crush",
+      "risky"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Whisper to a willing passenger the boldest thing you'd do on a road trip with them if nobody else were in the car.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "whisper",
+      "bold",
+      "fantasy"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "For the next 10 minutes, speak only in flirty pickup lines. Every slip-up, you owe a willing player a compliment.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "pickup lines",
+      "timed",
+      "flirt"
+    ],
+    "dare": {
+      "durationSec": 600,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Kiss a willing player wherever they choose - cheek, hand, forehead, or lips - for exactly 5 seconds.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "kiss",
+      "consent",
+      "timed"
+    ],
+    "dare": {
+      "durationSec": 5,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "The group writes a text to your crush. You can veto one word, then you have to send it.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "text",
+      "crush",
+      "group"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Sit on a willing player's lap for the next round and call them 'babe' every time you speak.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "lap sit",
+      "babe",
+      "flirt"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Hand the group your phone: they send one emoji of their choice to anyone in your top 5 chats, except family and work chats.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "emoji",
+      "phone",
+      "risky"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Stare into a willing player's eyes from a hand's width away for 30 seconds. First to laugh or look away owes a cheek kiss.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "staring",
+      "eye contact",
+      "forfeit"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Describe your most unforgettable kiss to the group in full detail - who, where, and how it ended.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "kiss",
+      "story",
+      "confession"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Record a 15-second sultry voice message as a late-night radio host and send it to a willing player.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "voice note",
+      "sultry",
+      "radio"
+    ],
+    "dare": {
+      "durationSec": 15,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Name the player here you'd most like to date. They choose: accept with a hug or reject with a handshake.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "date",
+      "confession",
+      "hug"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Open your most recent hidden, archived, or muted chat and tell the group exactly who it is and why it's hidden.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "archived chat",
+      "exposure",
+      "phone"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Everyone points at who they think is the best kisser here. The winner must prove it on a willing volunteer's hand.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "vote",
+      "kisser",
+      "hand kiss"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Like the oldest photo on your ex's or crush's profile and leave it there.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "social media",
+      "ex",
+      "risky"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Reenact your worst real-life flirting fail, playing both roles with full commitment.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "reenactment",
+      "flirting",
+      "fail"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "For 2 minutes, answer every compliment a willing player gives you with a kiss on their hand.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "compliments",
+      "hand kiss",
+      "timed"
+    ],
+    "dare": {
+      "durationSec": 120,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Read out the most romantic or spicy note, message, or draft saved on your phone - no editing on the fly.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "notes",
+      "spicy",
+      "exposure"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  }
+]
