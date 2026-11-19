@@ -90,4 +90,7 @@
   --font-display: "Lilita One", "Fredoka Variable", sans-serif;
 
   --max-w: 480px;
+
+  /* Bottom clearance: device safe area + room for the host's floating badge (bottom-left on Embarko). */
+  --safe-bottom: calc(env(safe-area-inset-bottom) + 36px);
 }
