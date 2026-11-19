@@ -1,11 +1,11 @@
 /* Midnight Carnival design tokens */
 :root {
-  --bg-0: #0d0620;
-  --bg-1: #170a35;
-  --bg-2: #241150;
-  --surface: rgba(255, 255, 255, 0.06);
-  --surface-strong: rgba(255, 255, 255, 0.12);
-  --border: rgba(255, 255, 255, 0.12);
+  --bg-0: #1a0940;
+  --bg-1: #2a0f63;
+  --bg-2: #3b1784;
+  --surface: rgba(255, 255, 255, 0.08);
+  --surface-strong: rgba(255, 255, 255, 0.16);
+  --border: rgba(255, 255, 255, 0.16);
 
   --violet: #8b5cf6;
   --violet-bright: #a78bfa;
@@ -15,8 +15,8 @@
   --mint: #4ade80;
 
   --text: #f6f1ff;
-  --text-dim: #b9a9e0;
-  --text-mute: #7d6aa8;
+  --text-dim: #cbbcf0;
+  --text-mute: #9583c4;
 
   --truth: linear-gradient(135deg, #38bdf8 0%, #8b5cf6 100%);
   --dare: linear-gradient(135deg, #ff5fa2 0%, #ff6b6b 55%, #ffb03b 100%);

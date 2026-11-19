@@ -7,6 +7,7 @@ import { useGSAP } from "@gsap/react";
 import { Face } from "@/components/Brand";
 import type { Player, Round } from "@/lib/game/engine";
 import type { Question, QuestionType } from "@/lib/questions/types";
+import { sfx } from "@/lib/sfx";
 
 const buzz = (ms: number | number[]) => {
   if (typeof navigator !== "undefined" && "vibrate" in navigator) navigator.vibrate?.(ms);
@@ -55,32 +56,33 @@ function Confetti({ count = 36 }: { count?: number }) {
   );
 }
 
-export function RevealScreen({ player, onNext }: { player: Player; onNext: () => void }) {
+/** One screen for the landing moment and the choice: who got picked, then Truth or Dare. */
+export function TurnScreen({ player, onChoose }: { player: Player; onChoose: (t: QuestionType) => void }) {
   const ref = useRef<HTMLDivElement>(null);
 
   useGSAP(
     () => {
       buzz([30, 40, 60]);
       const tl = gsap.timeline();
-      tl.from(".reveal-title", { y: -30, opacity: 0, duration: 0.5, ease: "back.out(2)" })
-        .from(".reveal-face", { scale: 0, rotate: -30, duration: 0.8, ease: "elastic.out(1, 0.55)" }, 0.15)
-        .from(".reveal-crown", { y: -60, opacity: 0, rotate: -40, duration: 0.6, ease: "bounce.out" }, 0.6)
-        .from(".ribbon", { scaleX: 0, duration: 0.5, ease: "back.out(2)" }, 0.55)
-        .from(".reveal-turn", { opacity: 0, y: 14, duration: 0.4 }, 0.9)
-        .from(".reveal-cta", { y: 40, opacity: 0, duration: 0.5, ease: "back.out(1.8)" }, 1);
-      gsap.to(".reveal-crown", { rotate: 8, y: -4, duration: 1.2, repeat: -1, yoyo: true, ease: "sine.inOut", delay: 1.3 });
+      tl.from(".reveal-title", { y: -30, duration: 0.5, ease: "back.out(2)" })
+        .from(".reveal-face", { scale: 0, rotate: -30, duration: 0.8, ease: "elastic.out(1, 0.55)" }, 0.1)
+        .from(".ribbon", { scaleX: 0, duration: 0.5, ease: "back.out(2)" }, 0.45);
     },
     { scope: ref },
   );
 
+  const choose = (t: QuestionType) => {
+    buzz(20);
+    sfx.pick();
+    onChoose(t);
+  };
+
   return (
-    <div ref={ref} className="stack screen--center" style={{ flex: 1, gap: 28, position: "relative" }}>
+    <div ref={ref} className="stack turn" style={{ flex: 1, position: "relative" }}>
       <Confetti />
-      <h2 className="title reveal-title" style={{ fontSize: "2.2rem", lineHeight: 1.05 }}>
-        The Wheel
-        <br />
-        Has Spoken! 🎉
-      </h2>
+      <p className="reveal-title eyebrow" style={{ textAlign: "center", fontSize: "0.95rem" }}>
+        🎉 The wheel has spoken
+      </p>
       <div className="stack" style={{ alignItems: "center", gap: 0 }}>
         <div className="reveal-face" style={{ "--pc": player.color } as CSSProperties}>
           {player.face ?? player.name[0]?.toUpperCase()}
@@ -90,43 +92,16 @@ export function RevealScreen({ player, onNext }: { player: Player; onNext: () =>
         </div>
         <div className="ribbon">{player.name}</div>
       </div>
-      <p className="reveal-turn" style={{ margin: 0, fontFamily: "var(--font-display)", fontSize: "1.6rem" }}>
-        It&apos;s your turn!
-      </p>
-      <button className="btn btn--primary btn--block reveal-cta" onClick={onNext}>
-        Choose Now →
-      </button>
-    </div>
-  );
-}
-
-export function ChooseScreen({ player, onChoose }: { player: Player; onChoose: (t: QuestionType) => void }) {
-  return (
-    <div className="stack screen--center" style={{ flex: 1, gap: 36 }}>
-      <motion.h2
-        className="title"
-        style={{ fontSize: "2.1rem", lineHeight: 1.1 }}
-        initial={{ y: -20, opacity: 0 }}
-        animate={{ y: 0, opacity: 1 }}
-        transition={{ type: "spring", stiffness: 300, damping: 18 }}
-      >
-        <span style={{ color: player.color }}>{player.name}</span>,
-        <br />
-        what will it be?
-      </motion.h2>
+      <p className="turn-ask">What will it be?</p>
 
       <div className="td-cards">
         <motion.button
           className="td-card td-card--truth"
-          initial={{ x: -160, rotate: -30, opacity: 0 }}
-          animate={{ x: 0, rotate: -5, opacity: 1 }}
-          transition={{ type: "spring", stiffness: 180, damping: 16, delay: 0.1 }}
-          whileHover={{ y: -10, rotate: -2 }}
+          initial={{ x: -180, rotate: -30 }}
+          animate={{ x: 0, rotate: -5 }}
+          transition={{ type: "spring", stiffness: 180, damping: 16, delay: 0.35 }}
           whileTap={{ scale: 0.92, rotate: 0 }}
-          onClick={() => {
-            buzz(20);
-            onChoose("TRUTH");
-          }}
+          onClick={() => choose("TRUTH")}
         >
           <span className="td-icon">?</span>
           <span className="td-word">TRUTH</span>
@@ -134,15 +109,11 @@ export function ChooseScreen({ player, onChoose }: { player: Player; onChoose: (
         </motion.button>
         <motion.button
           className="td-card td-card--dare"
-          initial={{ x: 160, rotate: 30, opacity: 0 }}
-          animate={{ x: 0, rotate: 5, y: 14, opacity: 1 }}
-          transition={{ type: "spring", stiffness: 180, damping: 16, delay: 0.2 }}
-          whileHover={{ y: 4, rotate: 2 }}
+          initial={{ x: 180, rotate: 30 }}
+          animate={{ x: 0, rotate: 5, y: 10 }}
+          transition={{ type: "spring", stiffness: 180, damping: 16, delay: 0.45 }}
           whileTap={{ scale: 0.92, rotate: 0 }}
-          onClick={() => {
-            buzz(20);
-            onChoose("DARE");
-          }}
+          onClick={() => choose("DARE")}
         >
           <span className="td-icon">⚡</span>
           <span className="td-word">DARE</span>
@@ -167,6 +138,7 @@ function Timer({ seconds }: { seconds: number }) {
       if (remaining <= 0) {
         setRunning(false);
         buzz([200, 100, 200]);
+        sfx.timeUp();
       }
     }, 100);
     return () => clearInterval(id);
@@ -271,8 +243,8 @@ export function QuestionScreen({
             <motion.span
               key={`${question.id}-${i}`}
               style={{ display: "inline-block", marginRight: "0.25em" }}
-              initial={{ opacity: 0, y: 14, filter: "blur(6px)" }}
-              animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.35 + i * 0.04, duration: 0.3 }}
             >
               {w}
@@ -292,11 +264,22 @@ export function QuestionScreen({
 
       <div className="spacer" />
       <div className="stack">
-        <motion.button whileTap={{ scale: 0.95 }} className="btn btn--done btn--block" onClick={() => { buzz(40); onDone(); }}>
+        <motion.button whileTap={{ scale: 0.95 }} className="btn btn--done btn--block" onClick={() => {
+            buzz(40);
+            sfx.done();
+            onDone();
+          }}>
           ✓ Done
         </motion.button>
         <div className="row">
-          <button className="btn btn--outline" style={{ flex: 1 }} onClick={onSkip}>
+          <button
+            className="btn btn--outline"
+            style={{ flex: 1 }}
+            onClick={() => {
+              sfx.skip();
+              onSkip();
+            }}
+          >
             ⤼ Skip turn
           </button>
           <button className="btn btn--outline" style={{ flex: 1 }} onClick={onAnother}>
@@ -313,11 +296,13 @@ export function RecapScreen({
   rounds,
   lastPlayerId,
   onNext,
+  onNewGame,
 }: {
   players: Player[];
   rounds: Round[];
   lastPlayerId?: string;
   onNext: () => void;
+  onNewGame: () => void;
 }) {
   const done = rounds.filter((r) => r.outcome === "DONE");
   const played = new Set(done.map((r) => r.playerId));
@@ -330,9 +315,8 @@ export function RecapScreen({
 
   return (
     <div className="stack" style={{ flex: 1, gap: 18, position: "relative" }}>
-      {last?.outcome === "DONE" && <Confetti count={28} />}
       <div className="stack" style={{ alignItems: "center", gap: 8 }}>
-        <h2 className="title">Round Recap 🎯</h2>
+        <h2 className="title">Scoreboard 🏆</h2>
         <span className="pill">Round {done.length} of ∞</span>
       </div>
 
@@ -372,7 +356,10 @@ export function RecapScreen({
 
       <div className="spacer" />
       <button className="btn btn--primary btn--block" onClick={onNext}>
-        Next Spin →
+        Back to the Wheel →
+      </button>
+      <button className="btn btn--outline btn--block" onClick={onNewGame}>
+        ↺ New game
       </button>
     </div>
   );

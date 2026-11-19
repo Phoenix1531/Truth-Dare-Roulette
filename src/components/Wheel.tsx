@@ -4,6 +4,7 @@ import { useRef } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import type { Player } from "@/lib/game/engine";
+import { sfx } from "@/lib/sfx";
 
 interface WheelProps {
   players: Player[];
@@ -29,16 +30,13 @@ export function Wheel({ players, onSpinRequest, onLanded, disabled }: WheelProps
   const pointer = useRef<SVGSVGElement>(null);
   const rotation = useRef(0);
   const spinning = useRef(false);
-  const chase = useRef<gsap.core.Tween | null>(null);
   const n = players.length;
   const seg = 360 / n;
 
-  // Idle sway so the wheel feels alive before the first spin.
+  // Entrance only; idle bulbs and sparkles are CSS animations.
   const { contextSafe } = useGSAP(
     () => {
-      gsap.fromTo(rotor.current, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.9, ease: "back.out(1.6)" });
-      chase.current = gsap.to(".bulb", { opacity: 0.25, duration: 0.35, stagger: { each: 0.06, repeat: -1, yoyo: true } });
-      gsap.to(".sparkle", { scale: 1.4, opacity: 0.4, rotate: 45, duration: 1.1, stagger: 0.3, repeat: -1, yoyo: true, ease: "sine.inOut" });
+      gsap.fromTo(rotor.current, { scale: 0.6, rotation: -90 }, { scale: 1, rotation: 0, duration: 0.9, ease: "back.out(1.6)" });
     },
     { scope, dependencies: [n] },
   );
@@ -57,12 +55,13 @@ export function Wheel({ players, onSpinRequest, onLanded, disabled }: WheelProps
     let lastSeg = Math.floor(current / seg);
     const proxy = { r: current };
 
-    chase.current?.timeScale(4);
+    scope.current?.classList.add("spinning");
     gsap.to(".wheel-hub", { scale: 0.88, duration: 0.15, yoyo: true, repeat: 1 });
 
     const tl = gsap.timeline({
       onComplete: () => {
-        chase.current?.timeScale(1);
+        scope.current?.classList.remove("spinning");
+        sfx.land();
         gsap.fromTo(".wheel-glow", { opacity: 1, scale: 1 }, { opacity: 0, scale: 1.25, duration: 0.9, ease: "power2.out" });
         rotation.current = final;
         spinning.current = false;
@@ -87,6 +86,7 @@ export function Wheel({ players, onSpinRequest, onLanded, disabled }: WheelProps
         if (s !== lastSeg) {
           lastSeg = s;
           gsap.fromTo(pointer.current, { rotation: -22 }, { rotation: 0, duration: 0.25, ease: "elastic.out(1.2, 0.3)" });
+          sfx.tick();
           if (typeof navigator !== "undefined" && "vibrate" in navigator) navigator.vibrate?.(4);
         }
       },
@@ -96,7 +96,7 @@ export function Wheel({ players, onSpinRequest, onLanded, disabled }: WheelProps
   const bulbs = 24;
 
   return (
-    <div className="wheel-wrap" ref={scope}>
+    <div className="wheel-wrap" ref={scope} onClick={spin}>
       <div className="wheel-glow" aria-hidden />
       {[
         [-6, 8, "✦", 22],
@@ -124,10 +124,14 @@ export function Wheel({ players, onSpinRequest, onLanded, disabled }: WheelProps
         </defs>
         <circle r="109" fill="url(#rim)" />
         <circle r="101" fill="#2a1150" />
-        {Array.from({ length: bulbs }, (_, i) => {
-          const a = (i / bulbs) * Math.PI * 2;
-          return <circle key={i} className="bulb" cx={105 * Math.sin(a)} cy={-105 * Math.cos(a)} r="2.6" fill="#fff6c2" />;
-        })}
+        {[0, 1].map((group) => (
+          <g key={group} className={group ? "bulbs-b" : "bulbs-a"}>
+            {Array.from({ length: bulbs / 2 }, (_, k) => {
+              const a = ((k * 2 + group) / bulbs) * Math.PI * 2;
+              return <circle key={k} cx={105 * Math.sin(a)} cy={-105 * Math.cos(a)} r="2.6" fill="#fff6c2" />;
+            })}
+          </g>
+        ))}
       </svg>
 
       <div className="wheel-rotor" ref={rotor}>

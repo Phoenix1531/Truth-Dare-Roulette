@@ -16,15 +16,46 @@ body {
   -webkit-font-smoothing: antialiased;
   -webkit-tap-highlight-color: transparent;
   overscroll-behavior: none;
+  touch-action: manipulation;
 }
 
 body {
   min-height: 100dvh;
+  /* Transparent so the fixed backdrop layers (z-index < 0) show through; html paints the base colour. */
+  background: transparent;
+}
+
+/* Fixed backdrop layer — cheaper on phones than background-attachment: fixed. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -3;
   background:
-    radial-gradient(120% 60% at 50% -10%, #3b1a7a 0%, transparent 60%),
-    radial-gradient(80% 50% at 100% 100%, rgba(255, 95, 162, 0.18) 0%, transparent 60%),
-    var(--bg-0);
-  background-attachment: fixed;
+    radial-gradient(90% 55% at 50% -5%, #6d28d9 0%, transparent 65%),
+    radial-gradient(70% 45% at 0% 60%, rgba(236, 72, 153, 0.22) 0%, transparent 70%),
+    radial-gradient(70% 45% at 100% 85%, rgba(168, 85, 247, 0.3) 0%, transparent 70%),
+    linear-gradient(180deg, #3b1784 0%, #24095a 45%, #1a0940 100%);
+}
+
+/* Truth tints the night blue, Dare tints it red — the screen feels the choice. */
+.mood {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.mood--truth {
+  opacity: 1;
+  background: radial-gradient(90% 60% at 50% 30%, rgba(59, 130, 246, 0.7) 0%, rgba(37, 99, 235, 0.25) 45%, transparent 80%);
+}
+
+.mood--dare {
+  opacity: 1;
+  background: radial-gradient(90% 60% at 50% 30%, rgba(244, 63, 94, 0.7) 0%, rgba(225, 29, 72, 0.25) 45%, transparent 80%);
 }
 
 button {
@@ -199,7 +230,6 @@ a {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: var(--space-4);
-  backdrop-filter: blur(12px);
 }
 
 .field {
@@ -380,10 +410,17 @@ textarea.field {
 /* ---------- Wheel ---------- */
 .wheel-wrap {
   position: relative;
-  width: min(86vw, 380px);
-  filter: drop-shadow(0 0 30px rgba(255, 79, 139, 0.35));
+  /* Sized to the viewport so the wheel never pushes controls off short phones. */
+  width: min(84vw, 52dvh, 380px);
+  cursor: pointer;
   aspect-ratio: 1;
   margin: 0 auto;
+}
+
+.wheel-frame {
+  border-radius: 50%;
+  /* Glow lives on the static frame, not on an ancestor of the spinning rotor. */
+  box-shadow: 0 0 40px rgba(255, 79, 139, 0.45), 0 0 90px rgba(168, 85, 247, 0.35);
 }
 
 .wheel-frame,
@@ -408,7 +445,6 @@ textarea.field {
   transform: translateX(-50%);
   transform-origin: 50% 20%;
   z-index: 2;
-  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.5));
 }
 
 .wheel-hub {
@@ -544,8 +580,93 @@ textarea.field {
 .floaters i {
   position: absolute;
   border-radius: 50%;
-  opacity: 0.5;
-  filter: blur(1px);
+  opacity: 0.55;
+  animation: drift 9s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes drift {
+  from {
+    transform: translate3d(-30px, 20px, 0) scale(0.8);
+  }
+  to {
+    transform: translate3d(40px, -60px, 0) scale(1.2);
+  }
+}
+
+/* ---------- Idle loops (CSS so they run on the compositor) ---------- */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes bob {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.12);
+  }
+}
+
+@keyframes twinkle {
+  from {
+    transform: scale(0.7) rotate(0deg);
+    opacity: 0.4;
+  }
+  to {
+    transform: scale(1.3) rotate(45deg);
+    opacity: 1;
+  }
+}
+
+/* Two bulb groups swap a few times a second: marquee chase for ~4 repaints/s instead of 60. */
+@keyframes blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0.25;
+  }
+}
+
+.bulbs-a,
+.bulbs-b {
+  animation: blink 0.9s steps(1) infinite;
+}
+
+.bulbs-b {
+  animation-delay: -0.45s;
+}
+
+.spinning .bulbs-a,
+.spinning .bulbs-b {
+  animation-duration: 0.2s;
+}
+
+.spinning .bulbs-b {
+  animation-delay: -0.1s;
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(24px);
+  }
+  to {
+    transform: none;
+  }
 }
 
 /* ---------- Logo ---------- */
@@ -713,7 +834,8 @@ textarea.field {
   position: absolute;
   pointer-events: none;
   color: var(--yellow);
-  filter: drop-shadow(0 0 6px currentColor);
+  text-shadow: 0 0 8px currentColor;
+  animation: twinkle 1.2s ease-in-out infinite alternate;
 }
 
 /* ---------- Reveal ---------- */
@@ -721,10 +843,10 @@ textarea.field {
   position: relative;
   display: grid;
   place-items: center;
-  width: 200px;
-  height: 200px;
+  width: clamp(104px, 17dvh, 168px);
+  height: clamp(104px, 17dvh, 168px);
   border-radius: 50%;
-  font-size: 6.5rem;
+  font-size: clamp(3.4rem, 10dvh, 5.4rem);
   background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--pc) 55%, white), var(--pc) 70%);
   box-shadow: 0 0 0 6px #fff, 0 0 0 10px var(--pink), 0 0 70px rgba(255, 95, 162, 0.7);
 }
@@ -734,16 +856,16 @@ textarea.field {
   top: -28px;
   right: -14px;
   font-size: 3rem;
-  transform: rotate(18deg);
-  filter: drop-shadow(0 0 10px rgba(255, 217, 61, 0.8));
+  rotate: 18deg;
+  animation: bob 1.2s ease-in-out infinite alternate;
 }
 
 .ribbon {
   position: relative;
-  margin-top: -28px;
-  padding: 10px 46px;
+  margin-top: -22px;
+  padding: 8px 42px;
   font-family: var(--font-display);
-  font-size: 2.6rem;
+  font-size: clamp(1.8rem, 5dvh, 2.4rem);
   letter-spacing: 0.04em;
   color: var(--ink);
   background: linear-gradient(180deg, #ffe680, var(--yellow) 60%, #f5b700);
@@ -764,7 +886,7 @@ textarea.field {
 
 .td-card {
   position: relative;
-  aspect-ratio: 3 / 4.3;
+  height: clamp(170px, 30dvh, 260px);
   border: 3px solid rgba(255, 255, 255, 0.35);
   border-radius: 26px;
   display: flex;
@@ -992,6 +1114,138 @@ textarea.field {
     radial-gradient(60% 90% at 10% 100%, rgba(91, 33, 182, 0.55) 0%, transparent 70%),
     radial-gradient(55% 80% at 85% 100%, rgba(126, 34, 206, 0.45) 0%, transparent 70%),
     radial-gradient(40% 60% at 50% 110%, rgba(76, 29, 149, 0.6) 0%, transparent 70%);
+}
+
+/* ---------- Home ---------- */
+.home {
+  height: 100dvh;
+  min-height: 0;
+  gap: var(--space-3);
+  padding-bottom: calc(var(--space-5) + env(safe-area-inset-bottom));
+  overflow: hidden;
+}
+
+.home-hero {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(10px, 2.5dvh, 24px);
+  text-align: center;
+}
+
+.home .logo {
+  font-size: clamp(1.9rem, 5.2dvh, 2.6rem) !important;
+  animation: bob 2.4s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.hero-wheel-wrap {
+  /* Shrinks first on short screens so the Play button always fits. */
+  width: min(64vw, 30dvh, 260px);
+  aspect-ratio: 1;
+  animation: rise 0.8s var(--ease-bounce) both;
+}
+
+.hero-wheel {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  box-shadow: 0 0 50px rgba(255, 122, 89, 0.45), 0 0 100px rgba(168, 85, 247, 0.35);
+}
+
+.hero-slices,
+.hero-star {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.hero-slices {
+  animation: spin 16s linear infinite;
+}
+
+.hero-star {
+  animation: pulse 0.9s ease-in-out infinite alternate;
+}
+
+.hero-sub {
+  margin: 0;
+  font-size: clamp(1rem, 2.4dvh, 1.2rem);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.hero-sub span {
+  display: block;
+  color: var(--yellow);
+}
+
+.home-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  animation: rise 0.6s var(--ease-bounce) both;
+}
+
+.btn--xl {
+  min-height: 64px;
+  font-size: 1.5rem;
+}
+
+.play-cta::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 0 44px 6px rgba(255, 122, 89, 0.75);
+  animation: glow-fade 1.4s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes glow-fade {
+  from {
+    opacity: 0.15;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ---------- Turn (reveal + choice) ---------- */
+.turn {
+  justify-content: space-evenly;
+  gap: clamp(8px, 2dvh, 20px);
+}
+
+.turn-ask {
+  margin: 0;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 3.6dvh, 1.8rem);
+}
+
+.td-card .td-icon {
+  font-size: clamp(3rem, 7dvh, 4.4rem) !important;
+}
+
+/* ---------- Header actions ---------- */
+.header-actions {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.game-header--wide {
+  grid-template-columns: 94px 1fr 94px;
+}
+
+.icon-btn--sm {
+  width: 44px;
+  height: 44px;
+  font-size: 1rem;
 }
 
 @media (prefers-reduced-motion: reduce) {

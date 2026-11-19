@@ -1,10 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import gsap from "gsap";
-import { useGSAP } from "@gsap/react";
 import { Logo } from "@/components/Brand";
 
 const SLICES = ["#8b5cf6", "#ff4f8b", "#ffc93d", "#3b9cff", "#ff7a59", "#c084fc", "#ff4f8b", "#ffc93d"];
@@ -12,7 +10,7 @@ const SLICES = ["#8b5cf6", "#ff4f8b", "#ffc93d", "#3b9cff", "#ff7a59", "#c084fc"
 function HeroWheel() {
   const bulbs = 16;
   return (
-    <svg className="hero-wheel" width="230" height="230" viewBox="-115 -115 230 230" aria-hidden>
+    <svg className="hero-wheel" viewBox="-115 -115 230 230" aria-hidden>
       <defs>
         <radialGradient id="hw-rim" cx="50%" cy="40%" r="60%">
           <stop offset="0%" stopColor="#ffb86b" />
@@ -28,10 +26,14 @@ function HeroWheel() {
           return <path key={i} d={`M0 0 L${94 * Math.sin(a0)} ${-94 * Math.cos(a0)} A94 94 0 0 1 ${94 * Math.sin(a1)} ${-94 * Math.cos(a1)} Z`} fill={c} />;
         })}
       </g>
-      {Array.from({ length: bulbs }, (_, i) => {
-        const a = (i / bulbs) * Math.PI * 2;
-        return <circle key={i} className="hero-bulb" cx={105 * Math.sin(a)} cy={-105 * Math.cos(a)} r="4.5" fill="#fff6c2" />;
-      })}
+      {[0, 1].map((group) => (
+        <g key={group} className={group ? "bulbs-b" : "bulbs-a"}>
+          {Array.from({ length: bulbs / 2 }, (_, k) => {
+            const a = ((k * 2 + group) / bulbs) * Math.PI * 2;
+            return <circle key={k} cx={105 * Math.sin(a)} cy={-105 * Math.cos(a)} r="4.5" fill="#fff6c2" />;
+          })}
+        </g>
+      ))}
       <circle r="30" fill="#ffd93d" stroke="#f59e0b" strokeWidth="4" />
       <path
         className="hero-star"
@@ -53,50 +55,35 @@ const HOW_TO = [
 ];
 
 export default function Home() {
-  const ref = useRef<HTMLElement>(null);
   const [howTo, setHowTo] = useState(false);
 
-  useGSAP(
-    () => {
-      const tl = gsap.timeline({ defaults: { ease: "back.out(1.8)" } });
-      tl.from(".logo", { y: -40, scale: 0.6, opacity: 0, duration: 0.8 })
-        .from(".hero-wheel", { scale: 0, rotate: -180, duration: 1, ease: "back.out(1.4)" }, "-=0.4")
-        .from(".hero-sub", { y: 20, opacity: 0, duration: 0.5 }, "-=0.4")
-        .from(".hero-cta", { y: 30, opacity: 0, stagger: 0.08, duration: 0.6 }, "-=0.3");
-      gsap.to(".hero-slices", { rotate: 360, transformOrigin: "50% 50%", duration: 18, repeat: -1, ease: "none" });
-      gsap.to(".hero-star", { scale: 1.15, transformOrigin: "50% 50%", duration: 0.9, repeat: -1, yoyo: true, ease: "sine.inOut" });
-      gsap.to(".hero-bulb", { opacity: 0.25, duration: 0.4, stagger: { each: 0.08, repeat: -1, yoyo: true } });
-      gsap.to(".logo", { y: -6, duration: 2.2, repeat: -1, yoyo: true, ease: "sine.inOut", delay: 1 });
-    },
-    { scope: ref },
-  );
-
   return (
-    <main className="screen" ref={ref} style={{ alignItems: "center", textAlign: "center" }}>
-      <div className="game-header" style={{ width: "100%" }}>
+    <main className="screen home">
+      <div className="game-header">
         <span className="icon-btn" aria-hidden>
           👑
         </span>
         <span />
-        <Link href="/contribute" className="icon-btn" aria-label="Submit a question">
-          ✍️
-        </Link>
+        <button className="icon-btn" onClick={() => setHowTo(true)} aria-label="How to play">
+          ?
+        </button>
       </div>
 
-      <Logo />
-      <HeroWheel />
+      <div className="home-hero">
+        <Logo />
+        <div className="hero-wheel-wrap">
+          <HeroWheel />
+        </div>
+        <p className="hero-sub">
+          Spin the wheel. <span>Face the moment.</span>
+        </p>
+      </div>
 
-      <p className="hero-sub" style={{ margin: 0, fontSize: "1.15rem", fontWeight: 600, lineHeight: 1.35 }}>
-        Spin the wheel.
-        <br />
-        Face the moment.
-      </p>
-
-      <div className="stack" style={{ width: "100%", marginTop: "auto" }}>
-        <Link href="/play" className="btn btn--primary btn--block hero-cta">
-          Start Playing →
+      <div className="home-actions">
+        <Link href="/play" className="btn btn--primary btn--block btn--xl play-cta">
+          ▶ Start Playing
         </Link>
-        <div className="row hero-cta">
+        <div className="row">
           <Link href="/contribute" className="btn btn--outline" style={{ flex: 1 }}>
             ✍️ Submit
           </Link>
@@ -113,7 +100,7 @@ export default function Home() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            style={{ position: "fixed", inset: 0, background: "rgba(8,3,20,0.7)", backdropFilter: "blur(6px)", zIndex: 40, display: "grid", alignItems: "end" }}
+            style={{ position: "fixed", inset: 0, background: "rgba(8,3,20,0.75)", zIndex: 40, display: "grid", alignItems: "end" }}
           >
             <motion.div
               className="card stack"

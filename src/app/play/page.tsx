@@ -5,14 +5,15 @@ import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Wheel } from "@/components/Wheel";
 import { EnvironmentStep, PlayersStep, PreferencesStep } from "@/components/play/SetupSteps";
-import { ChooseScreen, QuestionScreen, RecapScreen, RevealScreen } from "@/components/play/GameScreens";
+import { QuestionScreen, RecapScreen, TurnScreen } from "@/components/play/GameScreens";
+import { isMuted, setMuted } from "@/lib/sfx";
 import { Logo } from "@/components/Brand";
 import { DEFAULT_SETTINGS, clearGame, loadGame, saveGame, selectPlayerIndex, type GameState, type Round } from "@/lib/game/engine";
 import { pickQuestion } from "@/lib/questions/engine";
 import { useQuestionPool } from "@/lib/questions/useQuestionPool";
 import { ENVIRONMENT_META, type Question, type QuestionType } from "@/lib/questions/types";
 
-type Step = "players" | "env" | "prefs" | "wheel" | "reveal" | "choose" | "question" | "recap";
+type Step = "players" | "env" | "prefs" | "wheel" | "turn" | "question" | "recap";
 const SETUP_STEPS: Step[] = ["players", "env", "prefs"];
 
 const EMPTY: GameState = { players: [], settings: DEFAULT_SETTINGS, rounds: [], seenQuestionIds: [] };
@@ -25,6 +26,7 @@ export default function PlayPage() {
   const [current, setCurrent] = useState<{ playerIdx: number; question?: Question }>({ playerIdx: -1 });
   const [toast, setToast] = useState<{ text: string; action?: { label: string; run: () => void } } | null>(null);
   const toastTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  const [muted, setMutedState] = useState(false);
 
   useEffect(() => {
     const saved = loadGame();
@@ -32,6 +34,7 @@ export default function PlayPage() {
       setGame(saved);
       setStep("wheel");
     }
+    setMutedState(isMuted());
     setHydrated(true);
   }, []);
 
@@ -84,7 +87,10 @@ export default function PlayPage() {
       rounds: [...g.rounds, round],
       players: outcome === "DONE" ? g.players.map((p) => (p.id === player.id ? { ...p, turns: p.turns + 1 } : p)) : g.players,
     }));
-    setStep("recap");
+    // Straight back to the wheel — the round recap is one tap away in the header.
+    setCurrent({ playerIdx: -1 });
+    setStep("wheel");
+    showToast(outcome === "DONE" ? `${player.face ?? "🎉"} Nice one, ${player.name}!` : `⤼ ${player.name} passed`);
   };
 
   /** Swap for a different question; the rejected one stays in history so it won't come back. */
@@ -102,7 +108,7 @@ export default function PlayPage() {
   const setupIndex = SETUP_STEPS.indexOf(step);
   const back = () => {
     if (setupIndex > 0) setStep(SETUP_STEPS[setupIndex - 1]);
-    else if (step === "reveal" || step === "choose" || step === "question" || step === "recap") setStep("wheel");
+    else if (step === "turn" || step === "question" || step === "recap") setStep("wheel");
     else if (step === "wheel") setStep("prefs");
   };
 
@@ -110,6 +116,7 @@ export default function PlayPage() {
 
   return (
     <main className="screen">
+      <div className={`mood ${step === "question" && current.question ? `mood--${current.question.type.toLowerCase()}` : ""}`} aria-hidden />
       {setupIndex >= 0 ? (
         <header className="topbar">
           {step === "players" ? (
@@ -126,20 +133,28 @@ export default function PlayPage() {
           </div>
         </header>
       ) : (
-        <header className="game-header">
-          <button className="icon-btn" onClick={back} aria-label="Back">
-            ←
-          </button>
+        <header className="game-header game-header--wide">
+          <div className="header-actions" style={{ justifyContent: "flex-start" }}>
+            <button className="icon-btn" onClick={back} aria-label="Back">
+              ←
+            </button>
+          </div>
           <Logo size="sm" />
-          <button
-            className="icon-btn"
-            onClick={() => {
-              if (confirm("Start a new game? Players and history will be cleared.")) newGame();
-            }}
-            aria-label="New game"
-          >
-            ⋯
-          </button>
+          <div className="header-actions">
+            <button
+              className="icon-btn"
+              onClick={() => {
+                setMuted(!muted);
+                setMutedState(!muted);
+              }}
+              aria-label={muted ? "Unmute sounds" : "Mute sounds"}
+            >
+              {muted ? "🔇" : "🔊"}
+            </button>
+            <button className="icon-btn" onClick={() => setStep(step === "recap" ? "wheel" : "recap")} aria-label="Scoreboard">
+              🏆
+            </button>
+          </div>
         </header>
       )}
 
@@ -148,10 +163,10 @@ export default function PlayPage() {
           key={step}
           className="stack"
           style={{ flex: 1, gap: 20 }}
-          initial={{ opacity: 0, x: 60, filter: "blur(8px)" }}
-          animate={{ opacity: 1, x: 0, filter: "blur(0px)" }}
-          exit={{ opacity: 0, x: -60, filter: "blur(8px)" }}
-          transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+          initial={{ opacity: 0, x: 50 }}
+          animate={{ opacity: 1, x: 0 }}
+          exit={{ opacity: 0, x: -50 }}
+          transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
         >
           {step === "players" && <PlayersStep players={game.players} onChange={(players) => setGame((g) => ({ ...g, players }))} onNext={() => setStep("env")} />}
           {step === "env" && <EnvironmentStep settings={game.settings} onChange={(settings) => setGame((g) => ({ ...g, settings }))} onNext={() => setStep("prefs")} />}
@@ -170,7 +185,7 @@ export default function PlayPage() {
                     setCurrent({ playerIdx: idx });
                     return idx;
                   }}
-                  onLanded={() => setTimeout(() => setStep("reveal"), 600)}
+                  onLanded={() => setTimeout(() => setStep("turn"), 700)}
                 />
               </div>
               <div className="status-bar" style={{ width: "100%" }}>
@@ -180,9 +195,7 @@ export default function PlayPage() {
             </div>
           )}
 
-          {step === "reveal" && player && <RevealScreen player={player} onNext={() => setStep("choose")} />}
-
-          {step === "choose" && player && <ChooseScreen player={player} onChoose={(t) => drawQuestion(t)} />}
+          {step === "turn" && player && <TurnScreen player={player} onChoose={(t) => drawQuestion(t)} />}
 
           {step === "question" && player && current.question && (
             <QuestionScreen
@@ -202,6 +215,9 @@ export default function PlayPage() {
               onNext={() => {
                 setCurrent({ playerIdx: -1 });
                 setStep("wheel");
+              }}
+              onNewGame={() => {
+                if (confirm("Start a new game? Players and history will be cleared.")) newGame();
               }}
             />
           )}
