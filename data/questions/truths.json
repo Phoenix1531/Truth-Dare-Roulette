@@ -1,0 +1,2374 @@
+[
+  {
+    "content": "What's the most embarrassing song you secretly know every single word to?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "guilty-pleasure",
+      "music"
+    ]
+  },
+  {
+    "content": "What's the weirdest thing you've ever Googled at 3 a.m.?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "late-night"
+    ]
+  },
+  {
+    "content": "Which app on your phone would you be most horrified to have someone scroll through right now?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "secrets"
+    ]
+  },
+  {
+    "content": "What food combo do you love that everyone else finds disgusting?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "food",
+      "guilty-pleasure"
+    ]
+  },
+  {
+    "content": "What's the pettiest reason you've ever stopped talking to someone?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "friendship",
+      "drama"
+    ]
+  },
+  {
+    "content": "If your life had a laugh track, which moment from this week would get the biggest laugh?",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "party",
+      "hypothetical"
+    ]
+  },
+  {
+    "content": "What's the most useless talent you're weirdly proud of?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "party",
+      "skills"
+    ]
+  },
+  {
+    "content": "What's a lie you told as a kid that your parents still believe?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "childhood",
+      "family",
+      "lies"
+    ]
+  },
+  {
+    "content": "What fake excuse have you used most often to bail on plans?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "friendship",
+      "excuses"
+    ]
+  },
+  {
+    "content": "What's the last thing you bought that you regretted before it even arrived?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "money",
+      "habits"
+    ]
+  },
+  {
+    "content": "Who here would survive longest in a zombie apocalypse, and who'd be the first to go?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "hypothetical"
+    ]
+  },
+  {
+    "content": "Who in this group is most likely to become famous completely by accident?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "future"
+    ]
+  },
+  {
+    "content": "What's the most childish thing you still do when nobody's watching?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "habits",
+      "secrets"
+    ]
+  },
+  {
+    "content": "What show do you pretend you've never seen but have actually rewatched?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "guilty-pleasure",
+      "tv"
+    ]
+  },
+  {
+    "content": "What's the most dramatic thing you've done to avoid bumping into someone?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "embarrassing",
+      "social"
+    ]
+  },
+  {
+    "content": "What's your go-to karaoke song, and have you ever had the guts to sing it in public?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "party",
+      "music"
+    ]
+  },
+  {
+    "content": "What secret nickname have you given a teacher or boss that you never said out loud?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "school",
+      "work"
+    ]
+  },
+  {
+    "content": "What's the oddest thing that has ever made you cry in a movie?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "movies",
+      "emotions"
+    ]
+  },
+  {
+    "content": "If your search history were published as an autobiography, what would the title be?",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "creative"
+    ]
+  },
+  {
+    "content": "Which emoji do you overuse so much it has completely lost its meaning?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "texting"
+    ]
+  },
+  {
+    "content": "What's the worst haircut you've ever had, and who is to blame?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "embarrassing",
+      "childhood"
+    ]
+  },
+  {
+    "content": "If you could swap lives with anyone here for one day, who would it be and why?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "hypothetical"
+    ]
+  },
+  {
+    "content": "What's the strangest dream you still remember in full detail?",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "dreams"
+    ]
+  },
+  {
+    "content": "What were you convinced was true as a kid that turned out to be hilariously wrong?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "childhood"
+    ]
+  },
+  {
+    "content": "What's your top screen-time app this week? Say the hours out loud.",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "habits"
+    ]
+  },
+  {
+    "content": "Who here sends the most chaotic voice notes?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "phone"
+    ]
+  },
+  {
+    "content": "What trend did you jump on that you now deeply regret?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "social-media",
+      "regret"
+    ]
+  },
+  {
+    "content": "What's the dumbest way you've ever managed to injure yourself?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "embarrassing"
+    ]
+  },
+  {
+    "content": "If you had to delete every app except three, which three survive?",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "hypothetical"
+    ]
+  },
+  {
+    "content": "What's your most irrational fear, and where do you think it came from?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "fears"
+    ]
+  },
+  {
+    "content": "Describe the most unhinged photo in your camera roll right now. No need to show it.",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "secrets"
+    ]
+  },
+  {
+    "content": "What's the best compliment you've ever gotten from a total stranger?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "compliments"
+    ]
+  },
+  {
+    "content": "Which fictional character would you genuinely date?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "crush",
+      "fiction"
+    ]
+  },
+  {
+    "content": "Who was your first celebrity crush, and do you still stand by it?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "crush",
+      "childhood"
+    ]
+  },
+  {
+    "content": "What's the cheesiest pickup line you've ever used, or had used on you?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "dating",
+      "flirting"
+    ]
+  },
+  {
+    "content": "Sum up the worst date you've ever been on in one sentence.",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "dating"
+    ]
+  },
+  {
+    "content": "What's your toxic trait that you're secretly a little proud of?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "personality"
+    ]
+  },
+  {
+    "content": "What's the strangest thing you've ever eaten on a dare?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "party",
+      "food"
+    ]
+  },
+  {
+    "content": "Who here gives the best advice, and who gives the most confidently wrong advice?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "friendship"
+    ]
+  },
+  {
+    "content": "What word were you mispronouncing for years before someone finally corrected you?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "embarrassing"
+    ]
+  },
+  {
+    "content": "What's the most money you've spent on something purely out of boredom?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "money",
+      "habits"
+    ]
+  },
+  {
+    "content": "If you became a ghost tonight, who would you haunt first and how?",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "hypothetical"
+    ]
+  },
+  {
+    "content": "What's the most embarrassing thing a parent has said in front of your friends?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "family",
+      "embarrassing"
+    ]
+  },
+  {
+    "content": "What's the worst gift you've received and pretended to love?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "gifts",
+      "lies"
+    ]
+  },
+  {
+    "content": "What skill have you faked having in an interview or a class presentation?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "work",
+      "school",
+      "lies"
+    ]
+  },
+  {
+    "content": "What's the best thing that happened to you this year that you haven't told anyone?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "life",
+      "secrets"
+    ]
+  },
+  {
+    "content": "Tell your most chaotic travel story in under a minute.",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "travel",
+      "adventure"
+    ]
+  },
+  {
+    "content": "If money and visas were no issue, which country would you move to tomorrow?",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "travel",
+      "hypothetical"
+    ]
+  },
+  {
+    "content": "What's your shameless 2 a.m. snack?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "food",
+      "guilty-pleasure"
+    ]
+  },
+  {
+    "content": "What's the first thing you'd do if you woke up invisible for a day?",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "hypothetical"
+    ]
+  },
+  {
+    "content": "Which artist do you publicly roast but secretly keep on a private playlist?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "music",
+      "guilty-pleasure"
+    ]
+  },
+  {
+    "content": "What's the most awkward autocorrect fail you've ever actually sent?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "texting"
+    ]
+  },
+  {
+    "content": "What's the most ridiculous fight you've had with a sibling or cousin?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "family",
+      "childhood"
+    ]
+  },
+  {
+    "content": "If you got arrested tonight, who here would bail you out, and who would just film it?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "friendship"
+    ]
+  },
+  {
+    "content": "What did you want to be when you grew up, and how far off are you now?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "childhood",
+      "career"
+    ]
+  },
+  {
+    "content": "What's the most expensive thing you've ever broken?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "money",
+      "embarrassing"
+    ]
+  },
+  {
+    "content": "What's your deepest YouTube or reels rabbit hole topic?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "internet"
+    ]
+  },
+  {
+    "content": "Go around the circle: describe each person here in exactly one word.",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "compliments"
+    ]
+  },
+  {
+    "content": "If this group were a sitcom, what would it be called and who's the main character?",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "creative"
+    ]
+  },
+  {
+    "content": "What's the most embarrassing nickname you've ever had?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "childhood",
+      "embarrassing"
+    ]
+  },
+  {
+    "content": "Whose notification would make you drop everything instantly?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "crush"
+    ]
+  },
+  {
+    "content": "What's the strangest thing you've done just to get someone's attention?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "crush",
+      "flirting"
+    ]
+  },
+  {
+    "content": "What's your favourite thing about the person on your left?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "compliments",
+      "friendship"
+    ]
+  },
+  {
+    "content": "What's your biggest turn-on that has nothing to do with looks?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "attraction",
+      "flirting"
+    ]
+  },
+  {
+    "content": "What's the boldest move you've ever made while flirting?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "flirting"
+    ]
+  },
+  {
+    "content": "Rate your own kissing skills from 1 to 10. Be honest.",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "kissing"
+    ]
+  },
+  {
+    "content": "What outfit on a date would make you completely lose your train of thought?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "attraction",
+      "dating"
+    ]
+  },
+  {
+    "content": "Which celebrity would you abandon all your principles for, just for one dinner date?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "crush"
+    ]
+  },
+  {
+    "content": "Have you ever faked a phone call to avoid someone? Who was it?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "social",
+      "excuses"
+    ]
+  },
+  {
+    "content": "What's the worst thing you've said about someone that got back to them?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "drama",
+      "friendship"
+    ]
+  },
+  {
+    "content": "Who here do you think has a secret crush on someone in this room?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "crush",
+      "group"
+    ]
+  },
+  {
+    "content": "What's a text you sent and would pay real money to unsend?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "texting",
+      "regret"
+    ]
+  },
+  {
+    "content": "Have you ever stalked an ex's new partner online? How deep did you scroll?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "ex",
+      "social-media"
+    ]
+  },
+  {
+    "content": "What's the most embarrassing thing you've done right in front of a crush?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "crush",
+      "embarrassing"
+    ]
+  },
+  {
+    "content": "What's one thing you've never told your parents that you probably should?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "family",
+      "secrets"
+    ]
+  },
+  {
+    "content": "What's the biggest lie on any of your social media profiles?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "social-media",
+      "lies"
+    ]
+  },
+  {
+    "content": "Is there a friend's partner you secretly can't stand? Why?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "friendship",
+      "dating"
+    ]
+  },
+  {
+    "content": "What's a friendship you let fade that you still think about?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "friendship",
+      "regret"
+    ]
+  },
+  {
+    "content": "What's the pettiest revenge you've ever pulled off?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "revenge",
+      "drama"
+    ]
+  },
+  {
+    "content": "Have you ever taken credit for someone else's work? What happened?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "work",
+      "school"
+    ]
+  },
+  {
+    "content": "Who here would you trust with your unlocked phone for an hour, and who never?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "phone",
+      "trust"
+    ]
+  },
+  {
+    "content": "What red flag did you ignore because the person was attractive?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "dating",
+      "red-flags"
+    ]
+  },
+  {
+    "content": "What's the most you've spent trying to impress someone you were into?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "money",
+      "dating"
+    ]
+  },
+  {
+    "content": "Have you ever cheated on a test or a game and never got caught?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "school",
+      "secrets"
+    ]
+  },
+  {
+    "content": "What's the worst job or internship you've had, and what was your breaking point?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "content": "What's the most childish reason you've been jealous of a friend?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "jealousy",
+      "friendship"
+    ]
+  },
+  {
+    "content": "What would your ex say you did wrong, and are they right?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "ex",
+      "dating"
+    ]
+  },
+  {
+    "content": "You're planning a heist with this group. Who's the hacker, the getaway driver and the one who ruins it?",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "hypothetical"
+    ]
+  },
+  {
+    "content": "What hobby or talent have you kept hidden because it felt embarrassing?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "secrets",
+      "hobbies"
+    ]
+  },
+  {
+    "content": "What's the most awkward way you've ever been rejected?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "dating",
+      "rejection"
+    ]
+  },
+  {
+    "content": "What's something you nod along to but genuinely don't understand?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "work",
+      "school"
+    ]
+  },
+  {
+    "content": "What insecurity of yours would your friends be shocked to hear about?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "insecurity"
+    ]
+  },
+  {
+    "content": "Have you ever ghosted someone who didn't deserve it?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "dating",
+      "ghosting"
+    ]
+  },
+  {
+    "content": "Which person here did you completely misjudge when you first met them?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "first-impressions"
+    ]
+  },
+  {
+    "content": "What's the most extreme thing you've done to save money?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "money",
+      "habits"
+    ]
+  },
+  {
+    "content": "Which family tradition do you secretly dread every year?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "family"
+    ]
+  },
+  {
+    "content": "Which couple you know do you secretly think won't last? No names needed.",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "couples",
+      "gossip"
+    ]
+  },
+  {
+    "content": "When were you quietly proud of yourself but never told anyone?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "pride"
+    ]
+  },
+  {
+    "content": "What's the most rebellious thing you did as a teenager?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "childhood",
+      "rebellion"
+    ]
+  },
+  {
+    "content": "If your love life right now were a movie genre, what would it be and why?",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "dating",
+      "creative"
+    ]
+  },
+  {
+    "content": "What's the longest grudge you've held, and is it still going?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "grudges"
+    ]
+  },
+  {
+    "content": "If you could change one thing about how this friend group works, what would it be?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "friendship"
+    ]
+  },
+  {
+    "content": "Have you ever read someone's messages without them knowing?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "trust"
+    ]
+  },
+  {
+    "content": "Couples: what habit of your partner's annoys you that you've never mentioned?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "couples",
+      "habits"
+    ]
+  },
+  {
+    "content": "Couples: who said 'I love you' first, and how did the other one really react?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "couples"
+    ]
+  },
+  {
+    "content": "What have you done for likes that you'd never do offline?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "social-media"
+    ]
+  },
+  {
+    "content": "What's the worst decision you've made in the last twelve months?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "regret"
+    ]
+  },
+  {
+    "content": "What lie have you told on a date to seem more interesting?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "dating",
+      "lies"
+    ]
+  },
+  {
+    "content": "What's your secret money shame: debt, impulse buys or forgotten subscriptions?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "money",
+      "secrets"
+    ]
+  },
+  {
+    "content": "Who here would be the worst roommate, and what's the evidence?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "roommates"
+    ]
+  },
+  {
+    "content": "What compliment from years ago do you still replay in your head?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "compliments",
+      "memories"
+    ]
+  },
+  {
+    "content": "If you could read one person's mind here for 60 seconds, whose would it be?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "hypothetical"
+    ]
+  },
+  {
+    "content": "What hill would you die on that nobody else cares about?",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "opinions"
+    ]
+  },
+  {
+    "content": "What's the riskiest thing you've done while travelling?",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "travel",
+      "adventure"
+    ]
+  },
+  {
+    "content": "Who was your most awkward kiss, and what went wrong?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "kissing",
+      "embarrassing"
+    ]
+  },
+  {
+    "content": "What's the flirtiest message you've ever sent and then instantly panicked about?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "texting",
+      "flirting"
+    ]
+  },
+  {
+    "content": "Have you ever had a crush on a friend's partner?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "crush",
+      "friendship"
+    ]
+  },
+  {
+    "content": "What's the most spontaneous spicy thing you've ever done?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "dating"
+    ]
+  },
+  {
+    "content": "Where's the most awkward place you've been caught making out?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "kissing",
+      "embarrassing"
+    ]
+  },
+  {
+    "content": "Who here would you want to be stranded on an island with, and not just for survival skills?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "flirting"
+    ]
+  },
+  {
+    "content": "What's the biggest secret you've kept from your closest friend?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "secrets",
+      "friendship"
+    ]
+  },
+  {
+    "content": "Have you ever had a crush on someone in this room, even briefly?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "crush",
+      "group"
+    ]
+  },
+  {
+    "content": "What have you done that you still haven't forgiven yourself for?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "regret"
+    ]
+  },
+  {
+    "content": "If you had to cut one person here out of your life, who and why?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "friendship"
+    ]
+  },
+  {
+    "content": "What's the most hurtful thing you've ever said to someone you love?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "relationships",
+      "regret"
+    ]
+  },
+  {
+    "content": "What's the worst thing you've done that nobody ever found out about?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "secrets"
+    ]
+  },
+  {
+    "content": "Have you ever been in love with someone who never knew? Who?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "crush",
+      "love"
+    ]
+  },
+  {
+    "content": "What's one thing you'd change about the person on your right?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "honesty"
+    ]
+  },
+  {
+    "content": "What's the most toxic thing you've done in a relationship?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "relationships",
+      "toxic"
+    ]
+  },
+  {
+    "content": "Who here is most likely to spill a secret, and have they already spilled one of yours?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "trust"
+    ]
+  },
+  {
+    "content": "What's the biggest lie you've told someone in this room?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "lies"
+    ]
+  },
+  {
+    "content": "What do you think people say about you when you leave the room?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "insecurity",
+      "social"
+    ]
+  },
+  {
+    "content": "What belief did you used to defend loudly that you've completely changed your mind on?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "values"
+    ]
+  },
+  {
+    "content": "What are you most afraid people will find out about you?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "fears",
+      "secrets"
+    ]
+  },
+  {
+    "content": "Which friendship in this group feels one-sided to you?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "friendship",
+      "group"
+    ]
+  },
+  {
+    "content": "When did you last cry, and what was the real reason?",
+    "type": "TRUTH",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "emotions"
+    ]
+  },
+  {
+    "content": "What's the meanest thing you've thought about someone here but never said?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "group",
+      "honesty"
+    ]
+  },
+  {
+    "content": "When were you genuinely jealous of someone in this room?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "jealousy",
+      "group"
+    ]
+  },
+  {
+    "content": "If you knew nobody would ever find out, what's one thing you'd do tonight?",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "hypothetical",
+      "secrets"
+    ]
+  },
+  {
+    "content": "What's a fantasy you'd actually be willing to try with the right person?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "fantasy"
+    ]
+  },
+  {
+    "content": "Who in this room would you kiss if there were zero consequences?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "kissing",
+      "group"
+    ]
+  },
+  {
+    "content": "What's the riskiest place you've hooked up, or want to?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "hookup"
+    ]
+  },
+  {
+    "content": "What's the spiciest thing on your phone right now? Describe it, don't show it.",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "secrets"
+    ]
+  },
+  {
+    "content": "Have you ever hooked up with someone and regretted it the second it ended?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "hookup",
+      "regret"
+    ]
+  },
+  {
+    "content": "What's an instant dealbreaker in the bedroom for you?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "attraction"
+    ]
+  },
+  {
+    "content": "Have you ever sent a risky photo you later wished you could take back?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "regret"
+    ]
+  },
+  {
+    "content": "What's the most scandalous thing you've done at a party?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "party",
+      "secrets"
+    ]
+  },
+  {
+    "content": "Purely on vibes, who here do you think is the best kisser?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "kissing",
+      "group"
+    ]
+  },
+  {
+    "content": "Have you ever been seriously into two people at the same time? Who?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "crush",
+      "dating"
+    ]
+  },
+  {
+    "content": "What's the boldest thing you've done to get with someone?",
+    "type": "TRUTH",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "flirting"
+    ]
+  }
+]

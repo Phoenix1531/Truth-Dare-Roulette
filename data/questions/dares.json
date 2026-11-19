@@ -1,0 +1,3784 @@
+[
+  {
+    "content": "Describe the food on your plate like a nature documentary narrator, in a whisper, for 30 seconds.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "narration",
+      "food"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Build the tallest tower you can from items on the table in 60 seconds without anything falling over.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "RESTAURANT",
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "build",
+      "minigame"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Rate everyone's order out of 10 like a strict food critic, with one sentence of feedback each.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "critic",
+      "roast"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Let the player on your left pick one item from the menu you have to describe as if it were a luxury perfume.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "menu",
+      "improv"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Eat your next three bites using only your non-dominant hand while keeping up normal conversation.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EASY",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "eating",
+      "challenge"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Fold a napkin into an animal in 60 seconds. The group guesses what it is; if nobody gets it, you redo it.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "origami",
+      "napkin"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Make up the backstory of the dish in front of you, including its tragic childhood.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "RESTAURANT",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "story",
+      "food"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Speak only in questions until the next round. Every slip costs you a sip of water.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "RESTAURANT",
+      "OFFICE",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "rules",
+      "talking"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Give a quiet, heartfelt toast to the player across from you, as if it were their wedding.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "RESTAURANT",
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "toast",
+      "speech"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Let the group choose a sauce or condiment combo for your next bite. You must eat it with a smile.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "RESTAURANT",
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "taste",
+      "food"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Recreate a famous movie scene using only the cutlery and condiments on the table as actors.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "movie",
+      "props"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Compliment the waiter or waitress on something specific and genuine the next time they come by.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "kindness",
+      "staff"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Let the player on your right order your next drink (non-alcoholic counts) without telling you what it is.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "order",
+      "trust"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Hold eye contact with the player across from you for 30 seconds without laughing or looking away.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "RESTAURANT",
+      "HOSTEL",
+      "CLASSROOM",
+      "INDOOR",
+      "ROAD_TRIP"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "staring",
+      "eye-contact"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Feed the player next to you one bite of your food, slowly and with full dramatic seriousness.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "RESTAURANT",
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "feeding",
+      "flirty"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Ask the staff for their honest favourite item on the menu, then order it — whatever it is.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "staff",
+      "order"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Hand your phone to the group: they read your last five searches out loud, quietly, to the table.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "RESTAURANT",
+      "HOSTEL",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "phone",
+      "search"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Text your crush or most recent ex 'I just thought of you at dinner.' Show the group, no explaining.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "RESTAURANT",
+      "HOSTEL",
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "text",
+      "crush"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Swap seats and dishes with the player across from you and finish three bites of their meal.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "swap",
+      "food"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Give a two-minute tour of your bed or bunk like a real-estate agent selling a luxury penthouse.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "HOSTEL",
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "tour",
+      "improv"
+    ],
+    "dare": {
+      "durationSec": 120,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Show the group the weirdest item in your bag or locker and explain why you own it.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "bag",
+      "reveal"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Do your bedtime routine in fast-forward, narrating every step, in 30 seconds.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "routine",
+      "mime"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Wear a sock on one hand as a puppet for the next three rounds and let it do all your talking.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "HOSTEL",
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "puppet",
+      "voices"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Make your bed (or someone's) perfectly in 60 seconds while the group critiques it like a drill sergeant.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EASY",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "bed",
+      "timed"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Read the last message you sent to your mum or dad out loud, in a movie-trailer voice.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "HOSTEL",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "family",
+      "phone"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Rename your roommate in your contacts to a name the group chooses and keep it for 24 hours.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "contacts",
+      "prank"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Show your most embarrassing photo from the last month and give the full story behind it.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "HOSTEL",
+      "INDOOR",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "photos",
+      "story"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Let the group style your hair using whatever they find in the room. It stays until the next round.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "HOSTEL",
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "makeover",
+      "hair"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Do a slow-motion pillow fight with the player on your left, sound effects included, for 20 seconds.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "HOSTEL",
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "pillow",
+      "slowmo"
+    ],
+    "dare": {
+      "durationSec": 20,
+      "physical": true,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Wear your clothes backwards — top and bottom if possible — until the end of the next round.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "clothes",
+      "silly"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Open the snack drawer: let the group pick two snacks you must eat together as one bite.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "HOSTEL",
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "snacks",
+      "taste"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Act out how each player looks when they wake up. They score your accuracy out of 10.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "impressions",
+      "morning"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Show your phone's screen-time report and explain the top app to the group.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "HOSTEL",
+      "OFFICE",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "screen-time"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Lie on the floor and stay perfectly still like a statue for 60 seconds while others try to make you laugh.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "HOSTEL",
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "statue",
+      "no-laughing"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Let the group post a story on your social media (nothing mean) and leave it up for an hour.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "HOSTEL",
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "social-media",
+      "post"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Call a friend not in the room and sing them happy birthday, even though it isn't their birthday.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "HOSTEL",
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "call",
+      "singing"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": true,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Whisper the cheesiest pickup line you know into the ear of the player on your right.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "HOSTEL",
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "pickup-line",
+      "flirty"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Find a stick and use it as a microphone to interview a tree about its life for 30 seconds.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "nature",
+      "improv"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Scream the name of your first crush as loud as you can into the open air.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "OUTDOOR",
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "shout",
+      "crush"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Collect five different leaves or stones in 60 seconds and rank them like a jewellery appraiser.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "OUTDOOR",
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "scavenger",
+      "nature"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Walk like a penguin for the next 20 steps of the trail, flippers out.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EASY",
+    "environments": [
+      "OUTDOOR",
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "walk",
+      "animal"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Do your best wild-animal call and let the group guess which animal it is.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "OUTDOOR",
+      "BEACH",
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "animal",
+      "sounds"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Name ten things you can see right now in 20 seconds, without repeating a category.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "OUTDOOR",
+      "BEACH",
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "speed",
+      "observe"
+    ],
+    "dare": {
+      "durationSec": 20,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Do 15 jumping jacks while reciting the alphabet backwards.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EASY",
+    "environments": [
+      "OUTDOOR",
+      "INDOOR",
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "fitness",
+      "brain"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Narrate the group's hike like a sports commentator for the next 60 seconds.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "commentary",
+      "hike"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": false,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Carry another player's backpack plus your own until the next dare.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "carry",
+      "trek"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Hold a plank for 45 seconds while the group tells you jokes.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OUTDOOR",
+      "INDOOR",
+      "HOSTEL",
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "plank",
+      "fitness"
+    ],
+    "dare": {
+      "durationSec": 45,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Lead the group in a 30-second war cry you invent on the spot, with hand moves.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OUTDOOR",
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "chant",
+      "team"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": true,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Hum a song while everyone else tries to name it. If nobody gets it in 30 seconds, hum another.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OUTDOOR",
+      "ROAD_TRIP",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "music",
+      "guess"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Find something natural that looks like a face and give it a full name and personality.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OUTDOOR",
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "nature",
+      "creative"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Re-enact a heroic summit moment on the nearest rock or bench, with a dramatic victory speech.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "speech",
+      "drama"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Hop on one leg for 30 seconds without switching. If you fall, start again.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OUTDOOR",
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "balance",
+      "fitness"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Lead the group for five minutes taking only instructions from the player behind you, eyes closed (on safe flat ground).",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "trust",
+      "blindfold"
+    ],
+    "dare": {
+      "durationSec": 300,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Do a full nature-show crawl through the grass for 10 metres while whispering about your 'prey'.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "crawl",
+      "narration"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Shout your most embarrassing secret to the mountains (or the open sky). Make it a real one.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "secret",
+      "shout"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Give the player of your choice a 20-second piggyback ride on flat ground.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OUTDOOR",
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "piggyback",
+      "carry"
+    ],
+    "dare": {
+      "durationSec": 20,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Draw a portrait of the player on your left in 60 seconds using your non-dominant hand.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "CLASSROOM",
+      "OFFICE",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "drawing",
+      "portrait"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Write a haiku about the most boring thing in the room and read it like it's deeply moving.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "CLASSROOM",
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "poetry",
+      "haiku"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Explain a random topic the group picks as if you're a teacher who knows nothing about it, for 45 seconds.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "CLASSROOM",
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "lecture",
+      "improv"
+    ],
+    "dare": {
+      "durationSec": 45,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Pass a note to the player of your choice with a compliment written in a secret code they must crack.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "note",
+      "code"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Turn the last thing you learned in class into a three-line rap, whispered.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "rap",
+      "study"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Make a paper airplane and name it; whoever's desk it lands nearest to gives you a dare next round.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "paper",
+      "airplane"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Silently mime what you did this morning; the group has 30 seconds to guess the full sequence.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "CLASSROOM",
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "mime",
+      "guess"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Doodle a tiny comic strip of the group as superheroes in two minutes and present it.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "CLASSROOM",
+      "OFFICE",
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "comic",
+      "drawing"
+    ],
+    "dare": {
+      "durationSec": 120,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Write a dramatic breakup letter to your least favourite subject and read it quietly.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "letter",
+      "school"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Do your best impression of a teacher everyone knows. The group must guess who.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "CLASSROOM",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "impression",
+      "teacher"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Communicate only through written notes until your next turn.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "CLASSROOM",
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "silent",
+      "notes"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Write your full name in the air with your nose, slowly, while keeping a serious face.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "CLASSROOM",
+      "OFFICE",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "silly",
+      "face"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Sketch your dream house on paper in 90 seconds, then sell it to the group.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "drawing",
+      "pitch"
+    ],
+    "dare": {
+      "durationSec": 90,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Answer every question for the next two rounds as if you are being interviewed for a job.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "CLASSROOM",
+      "OFFICE",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "roleplay",
+      "interview"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Raise your hand and ask the teacher (or a group leader) a genuine, polite question about the topic.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "participation",
+      "brave"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Write a short anonymous love poem; the group drops it on a classmate's desk of your choosing as a friendly secret admirer.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "poem",
+      "admirer"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Swap seats with someone in the group and copy their exact posture and gestures for five minutes.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "CLASSROOM",
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "mirror",
+      "copycat"
+    ],
+    "dare": {
+      "durationSec": 300,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Present a 60-second 'TED talk' on why your pen is the most important invention ever.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EXTREME",
+    "environments": [
+      "CLASSROOM",
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "speech",
+      "pitch"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Write a formal email (unsent) announcing your snack break as a company-wide initiative. Read it to the group.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "email",
+      "corporate"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Use three pieces of corporate jargon in your next sentence and make it sound natural.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "jargon",
+      "talking"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Build a mini sculpture from paperclips and sticky notes in 90 seconds, then name it.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "OFFICE",
+      "CLASSROOM"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "sculpture",
+      "desk"
+    ],
+    "dare": {
+      "durationSec": 90,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Rename your desk plant (or water bottle) and introduce it to the group like a new hire.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "introduction",
+      "desk"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Give the player on your right a genuine, specific compliment about their work.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "OFFICE",
+      "CLASSROOM",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "compliment",
+      "kind"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Leave an encouraging sticky note on a teammate's desk without getting caught.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "sticky-note",
+      "kind"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Describe your job to the group as if you were explaining it to a medieval knight.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OFFICE",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "job",
+      "explain"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Speak in a calm news-anchor voice for the next round — breaking news only.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OFFICE",
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "voice",
+      "news"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Show the group the last emoji you used at work and the message it was attached to.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "emoji",
+      "chat"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Draft a LinkedIn-style post about a tiny thing you did today, making it sound life-changing. Read it aloud softly.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OFFICE",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "linkedin",
+      "parody"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Spin around on your chair three times, then sign your name normally on paper.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "chair",
+      "dizzy"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Present a 30-second quarterly review of your love life using business terms.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OFFICE",
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "dating",
+      "corporate"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Set your work status message to something the group picks (keep it office-safe) for one hour.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "status",
+      "prank"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Send a polite 'You're doing great today' message to a coworker you rarely talk to.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "message",
+      "kindness"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Hold a 60-second mock meeting where you are the boss and the group are interns. Be absurdly strict.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "roleplay",
+      "boss"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Take a walk to the coffee machine like a fashion model on a runway. Act casual if anyone sees.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "runway",
+      "walk"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Dance to the next song that plays like no one is watching — full commitment for 30 seconds.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EASY",
+    "environments": [
+      "INDOOR",
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "dance",
+      "music"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": true,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Do a dramatic reading of the last text you received, with a sad violin playing from your phone.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "INDOOR",
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "dramatic",
+      "text"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Lip-sync a song chosen by the group with full emotion for 30 seconds.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "INDOOR",
+      "HOSTEL",
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "lip-sync",
+      "music"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Become the party's DJ: pick three songs in a row and hype each one like a radio host.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "music",
+      "dj"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": true,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Teach the group a made-up dance move and give it an official name.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "INDOOR",
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "dance",
+      "teach"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Act out your favourite movie in 30 seconds; the group guesses the title.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "INDOOR",
+      "HOSTEL",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "charades",
+      "movie"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Say something nice about every player, in the voice of a cartoon villain.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "INDOOR",
+      "HOSTEL",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "compliments",
+      "voice"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Do a catwalk across the room with a runway soundtrack the group beatboxes for you.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "INDOOR",
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "runway",
+      "fashion"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Let the group give you a mini makeover with whatever is around in two minutes.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "INDOOR",
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "makeover",
+      "silly"
+    ],
+    "dare": {
+      "durationSec": 120,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Perform an interpretive dance of how your week went, for 45 seconds.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "INDOOR",
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "dance",
+      "week"
+    ],
+    "dare": {
+      "durationSec": 45,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Sing the chorus of a love song to a lamp, a plant or a chair — directly, with eye contact.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "INDOOR",
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "singing",
+      "object"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Do a slow dance with the player of your choice for 30 seconds — no laughing allowed.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "INDOOR",
+      "HOSTEL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "slow-dance",
+      "flirty"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Balance a book (or cushion) on your head and do a full lap of the room without dropping it.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "INDOOR",
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "balance",
+      "props"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Narrate the party like it's a reality TV confessional for 60 seconds.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "INDOOR",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "reality-tv",
+      "narration"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Do a 30-second dance battle against the player on your right. The group votes the winner.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR",
+      "HOSTEL",
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 3,
+    "tags": [
+      "dance-battle",
+      "music"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": true,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Call a friend and convince them you've joined a boy band or girl group. Stay in character.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR",
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "prank-call",
+      "improv"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": true,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Sing a full chorus of the group's choice in your loudest, most operatic voice.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR",
+      "HOSTEL",
+      "OUTDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "opera",
+      "singing"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Describe your ideal date in detail while staring at the player you'd most like to go on it with.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR",
+      "HOSTEL"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "date",
+      "confession"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Draw a self-portrait in the sand in 60 seconds. The group grades it as an art auction.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "sand",
+      "art"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Write the player of your choice's name in the sand inside a giant heart.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EASY",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "sand",
+      "heart"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Narrate the waves like a sports commentator for 30 seconds — every wave is a play.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "commentary",
+      "waves"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Run to the water and back like you're in a slow-motion lifeguard scene.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EASY",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "slowmo",
+      "run"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Build a sandcastle in two minutes and give a speech as its king or queen.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "sandcastle",
+      "speech"
+    ],
+    "dare": {
+      "durationSec": 120,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Find the most interesting shell or pebble and pitch it to the group as a startup.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "BEACH",
+      "OUTDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "pitch",
+      "shell"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Do a dramatic belly-flop pose on your towel and hold it for 20 seconds like a photo shoot.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "pose",
+      "photo"
+    ],
+    "dare": {
+      "durationSec": 20,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Let the group bury your legs in the sand, then wiggle free without using your hands.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "sand",
+      "bury"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Do a cartwheel, handstand or your best attempt on the sand.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "gymnastics",
+      "sand"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Dunk your head underwater (pool or shallow water) and hum a song the group must guess, up to 15 seconds.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "water",
+      "humming"
+    ],
+    "dare": {
+      "durationSec": 15,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Act like a seagull trying to steal snacks from the group for 30 seconds — no actual stealing.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "seagull",
+      "impression"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": true,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Apply sunscreen to the back of the player of your choice — they choose how serious you have to be.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "sunscreen",
+      "flirty"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Splash into the water fully dressed in your current outfit (if it's safe and allowed).",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "water",
+      "splash"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Lead the whole group in an aerobics class on the sand for 60 seconds, instructor voice included.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "aerobics",
+      "lead"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": true,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Make a sand angel, then stay covered in sand until the next round.",
+    "type": "DARE",
+    "category": "PHYSICAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "sand",
+      "messy"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Shout 'I am the ruler of this beach!' facing the sea, arms up, with full conviction.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "shout",
+      "silly"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Write a message in the sand to your future self and read it aloud before the waves get it.",
+    "type": "DARE",
+    "category": "DEEP",
+    "difficulty": "EASY",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "future",
+      "sand"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Invent a jingle for the next town or sign you pass and sing it quietly.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "jingle",
+      "singing"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Spot five red cars in the next five minutes. If you don't, you sing the next song solo.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spotting",
+      "game"
+    ],
+    "dare": {
+      "durationSec": 300,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Be the trip's tour guide for 60 seconds, inventing fake facts about everything you see.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "ROAD_TRIP",
+      "OUTDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "tour-guide",
+      "improv"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Narrate the driver's every move like a royal procession, in a whisper, for 30 seconds (don't distract them).",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "narration",
+      "driver"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Name a song for every letter of the alphabet as fast as you can. The group times you.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "ROAD_TRIP",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "music",
+      "alphabet"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Make up a story about the people in the car in front of you, keep it kind and silly.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "story",
+      "improv"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Be the car's radio: when anyone says 'switch', change the song you're humming.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "humming",
+      "radio"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Talk in rhymes only until the next exit or landmark.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "ROAD_TRIP",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "rhymes",
+      "talking"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Put on a playlist the group chooses and you can't skip anything for 10 minutes.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "ROAD_TRIP",
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "playlist",
+      "music"
+    ],
+    "dare": {
+      "durationSec": 600,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Do a 30-second weather report for the inside of the car — moods, smells and all.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "weather",
+      "report"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Let the group pick a word; you must use it in every sentence until the next stop.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "ROAD_TRIP",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "word",
+      "rule"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Read your most recent voice note or long text aloud as a dramatic radio play.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "ROAD_TRIP",
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "voice-note",
+      "dramatic"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Describe the playlist of your life, track by track, for your three most important years.",
+    "type": "DARE",
+    "category": "DEEP",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "ROAD_TRIP",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "life",
+      "music"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Share a mini podcast episode: 60 seconds on a ridiculous topic the group picks.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "ROAD_TRIP",
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "podcast",
+      "improv"
+    ],
+    "dare": {
+      "durationSec": 60,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Sing the next song on the radio with the wrong lyrics you make up on the spot.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "lyrics",
+      "singing"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Call someone in your contacts the group picks and ask them for directions to the place you're going.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "call",
+      "prank"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Share a voice note in the family group chat saying you're 'officially a road-trip legend now'.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "ROAD_TRIP",
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "family",
+      "voice-note"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Tell the player beside you the most romantic thing you could say right now, in a whisper.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "MATURE",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "romantic",
+      "whisper"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Talk like a pirate until your next turn. Every sentence needs an 'arrr'.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "accent",
+      "pirate"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Let the player on your left change your phone wallpaper for the rest of the game.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "wallpaper"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Give a 30-second motivational speech to the player who's losing — or the one who looks tired.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "speech",
+      "hype"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Show the last photo in your camera roll and explain it with zero context changes.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "photo",
+      "camera-roll"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Make the group laugh within 30 seconds using any clean method you like.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 3,
+    "tags": [
+      "laugh",
+      "comedy"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Speak only in movie quotes until your next turn.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "movies",
+      "quotes"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Act as the player on your right for one full round — voice, habits, catchphrases.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "impression",
+      "roleplay"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Tell the group a two-sentence horror story set in the place you are right now.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "horror",
+      "story"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Let the group read your last three emoji-only messages and guess what they meant.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "emoji",
+      "phone"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Pick a player and list three things you'd steal from their personality.",
+    "type": "DARE",
+    "category": "DEEP",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "compliment",
+      "personality"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Do your best impression of each player in five seconds per person.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "impressions",
+      "speed"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Let the group choose an accent you must use until your next turn.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "accent",
+      "voice"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Rate every player's flirting skills out of 10, then show off yours on whoever scored highest — words only.",
+    "type": "DARE",
+    "category": "ROMANTIC",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL",
+      "INDOOR"
+    ],
+    "rating": "MATURE",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "flirting",
+      "rating"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Tell the group about a moment you felt proud of yourself but never told anyone.",
+    "type": "DARE",
+    "category": "DEEP",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "proud",
+      "share"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Try to say a tongue twister the group invents three times fast.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "tongue-twister",
+      "speech"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Send a voice note to your best friend saying only 'I know what you did' and don't explain until the game ends.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "voice-note",
+      "prank"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Pick one player and tell them the first impression you had of them — honestly but kindly.",
+    "type": "DARE",
+    "category": "DEEP",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "first-impression",
+      "honest"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  }
+]

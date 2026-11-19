@@ -45,4 +45,5 @@ pnpm dev        # dev server on :3000
 pnpm build      # production build (also type-checks)
 pnpm db:setup   # apply validator + indexes to the collection (idempotent)
 pnpm seed       # db:setup + upsert src/data/seed-questions.ts (idempotent, keyed by seedId)
+pnpm import:questions [dir]  # validate + add data/questions/*.json as APPROVED (skips existing by contentHash)
 ```

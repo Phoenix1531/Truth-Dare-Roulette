@@ -118,3 +118,36 @@ export async function upsertSeed(questions: Question[]): Promise<{ upserted: num
   const res = await col.bulkWrite(ops, { ordered: false });
   return { upserted: res.upsertedCount, modified: res.modifiedCount };
 }
+
+/**
+ * Bulk-adds curated questions as APPROVED. Matching is by contentHash, so
+ * re-running an import never duplicates and never overwrites edited rows.
+ */
+export async function importApproved(questions: ValidSubmission[]): Promise<{ inserted: number; skipped: number }> {
+  const col = await collection();
+  if (!col) throw new Error("MONGODB_URI is not set");
+  const now = new Date();
+  const ops = questions.map(({ dare, ...q }) => {
+    const hash = contentHash(q.content);
+    return {
+      updateOne: {
+        filter: { contentHash: hash },
+        update: {
+          $setOnInsert: {
+            ...q,
+            ...(dare ? { dare } : {}),
+            status: "APPROVED" as const,
+            source: "ADMIN" as const,
+            contentHash: hash,
+            stats: { shown: 0, completed: 0, skipped: 0 },
+            createdAt: now,
+            updatedAt: now,
+          },
+        },
+        upsert: true,
+      },
+    };
+  });
+  const res = await col.bulkWrite(ops, { ordered: false });
+  return { inserted: res.upsertedCount, skipped: questions.length - res.upsertedCount };
+}
