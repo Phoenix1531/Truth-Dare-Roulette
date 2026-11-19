@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { Face } from "@/components/Brand";
+import { DareArt, TruthArt } from "@/components/art";
 import type { Player, Round } from "@/lib/game/engine";
 import type { Question, QuestionType } from "@/lib/questions/types";
 import { sfx } from "@/lib/sfx";
@@ -103,7 +104,9 @@ export function TurnScreen({ player, onChoose }: { player: Player; onChoose: (t:
           whileTap={{ scale: 0.92, rotate: 0 }}
           onClick={() => choose("TRUTH")}
         >
-          <span className="td-icon">?</span>
+          <span className="td-icon" aria-hidden>
+            <TruthArt size={72} />
+          </span>
           <span className="td-word">TRUTH</span>
           <small>Tell us something real!</small>
         </motion.button>
@@ -115,7 +118,9 @@ export function TurnScreen({ player, onChoose }: { player: Player; onChoose: (t:
           whileTap={{ scale: 0.92, rotate: 0 }}
           onClick={() => choose("DARE")}
         >
-          <span className="td-icon">⚡</span>
+          <span className="td-icon" aria-hidden>
+            <DareArt size={72} />
+          </span>
           <span className="td-word">DARE</span>
           <small>Take on a challenge!</small>
         </motion.button>
@@ -213,15 +218,16 @@ export function QuestionScreen({
 }) {
   const isTruth = question.type === "TRUTH";
   const words = question.content.split(" ");
-  const accent = isTruth ? "#3b82f6" : "#f43f5e";
+  // Solid tokens: white tab text ≥ 4.5:1 on both.
+  const accent = isTruth ? "var(--truth-solid)" : "var(--dare-solid)";
   const duration = question.dare?.durationSec ?? null;
 
   return (
     <div className="stack" style={{ flex: 1, gap: 22, perspective: 1200 }}>
-      <p className="muted" style={{ textAlign: "center", display: "flex", alignItems: "center", justifyContent: "center", gap: 8 }}>
+      <p className="q-owner">
         <Face player={player} size={28} />
         <span>
-          <strong style={{ color: "var(--text)" }}>{player.name}</strong>&apos;s {isTruth ? "truth" : "dare"}
+          <strong>{player.name}</strong>&apos;s {isTruth ? "truth" : "dare"}
         </span>
       </p>
 
@@ -316,7 +322,9 @@ export function RecapScreen({
   return (
     <div className="stack" style={{ flex: 1, gap: 18, position: "relative" }}>
       <div className="stack" style={{ alignItems: "center", gap: 8 }}>
-        <h2 className="title">Scoreboard 🏆</h2>
+        <h2 className="title">
+          Score<em>board</em> 🏆
+        </h2>
         <span className="pill">Round {done.length} of ∞</span>
       </div>
 
@@ -347,7 +355,9 @@ export function RecapScreen({
       <div className="stat-grid">
         {stats.map(([icon, n, label], i) => (
           <motion.div key={label} className="stat" initial={{ scale: 0.6, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={{ delay: 0.3 + i * 0.08, type: "spring", stiffness: 400, damping: 18 }}>
-            <span style={{ fontSize: "1.5rem" }}>{icon}</span>
+            <span style={{ fontSize: "1.5rem" }} aria-hidden>
+              {icon}
+            </span>
             <b>{n}</b>
             <small>{label}</small>
           </motion.div>

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
+import { DareArt, EnvironmentArt, TruthArt } from "@/components/art";
 import { CATEGORIES, DIFFICULTIES, ENVIRONMENTS, ENVIRONMENT_META, type Submission } from "@/lib/questions/types";
 
 const INITIAL: Submission = {
@@ -40,57 +41,88 @@ export default function ContributePage() {
     }
   };
 
+  const canSubmit = state !== "sending" && form.content.trim().length >= 10 && form.environments.length > 0;
+
   return (
     <main className="screen">
       <header className="topbar">
-        <Link href="/" className="btn btn--ghost btn--icon" aria-label="Home">
+        <Link href="/" className="icon-btn" aria-label="Home">
           ←
         </Link>
       </header>
 
-      <div className="stack">
+      <div className="step-head">
         <p className="eyebrow">Community</p>
-        <h1 className="title">Submit a question</h1>
+        <h1 className="title">
+          Submit a <em>question</em>
+        </h1>
         <p className="muted">Every question is reviewed before it goes live.</p>
       </div>
 
       <AnimatePresence mode="wait">
         {state === "sent" ? (
-          <motion.div key="sent" className="card stack screen--center" initial={{ scale: 0.8, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} style={{ padding: 32 }}>
-            <span style={{ fontSize: "3rem" }}>🎉</span>
+          <motion.div key="sent" className="card stack sent-card" role="status" initial={{ scale: 0.8, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}>
+            <span style={{ fontSize: "3.5rem" }} aria-hidden>
+              🎉
+            </span>
             <strong>Thanks! It&apos;s in the review queue.</strong>
-            <button className="btn btn--ghost" onClick={() => setState("idle")}>
+            <p className="muted">Once approved, it joins the wheel for everyone.</p>
+            <button className="btn btn--outline btn--block" onClick={() => setState("idle")}>
               Submit another
             </button>
+            <Link href="/" className="btn btn--primary btn--block">
+              Back home
+            </Link>
           </motion.div>
         ) : (
-          <motion.form key="form" className="stack" style={{ gap: 20 }} onSubmit={submit} initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
-            <div className="choice-grid">
-              {(["TRUTH", "DARE"] as const).map((t) => (
-                <button
-                  type="button"
-                  key={t}
-                  className="chip"
-                  aria-pressed={form.type === t}
-                  style={{ minHeight: 52 }}
-                  onClick={() => set("type", t)}
-                >
-                  {t === "TRUTH" ? "🤫 Truth" : "🔥 Dare"}
-                </button>
-              ))}
+          <motion.form key="form" className="stack" style={{ gap: 24 }} onSubmit={submit} initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
+            <fieldset>
+              <legend className="section-label">Truth or dare?</legend>
+              <div className="type-pick">
+                {(["TRUTH", "DARE"] as const).map((t) => (
+                  <motion.button
+                    type="button"
+                    key={t}
+                    whileTap={{ scale: 0.94 }}
+                    className={`type-card type-card--${t.toLowerCase()}`}
+                    aria-pressed={form.type === t}
+                    onClick={() => set("type", t)}
+                  >
+                    <span className="type-art" aria-hidden>
+                      {t === "TRUTH" ? <TruthArt size={40} /> : <DareArt size={40} />}
+                    </span>
+                    {t === "TRUTH" ? "Truth" : "Dare"}
+                  </motion.button>
+                ))}
+              </div>
+            </fieldset>
+
+            <div>
+              <div className="field-head">
+                <label htmlFor="q-content" className="section-label" style={{ margin: 0 }}>
+                  Your {form.type === "TRUTH" ? "truth" : "dare"}
+                </label>
+                <span className="hint" id="q-count" aria-live="polite">
+                  {form.content.length}/280
+                </span>
+              </div>
+              <textarea
+                id="q-content"
+                className="field"
+                placeholder={form.type === "TRUTH" ? "What's the most…" : "Do your best impression of…"}
+                value={form.content}
+                maxLength={280}
+                onChange={(e) => set("content", e.target.value)}
+                aria-describedby="q-count q-min"
+                required
+              />
+              <p className="hint" id="q-min" style={{ marginTop: 6 }}>
+                At least 10 characters. Keep it fun and kind.
+              </p>
             </div>
 
-            <textarea
-              className="field"
-              placeholder={form.type === "TRUTH" ? "What's the most…" : "Do your best impression of…"}
-              value={form.content}
-              maxLength={280}
-              onChange={(e) => set("content", e.target.value)}
-              required
-            />
-
-            <div className="stack">
-              <strong>Category</strong>
+            <fieldset>
+              <legend className="section-label">Category</legend>
               <div className="chips">
                 {CATEGORIES.map((c) => (
                   <button type="button" key={c} className="chip" aria-pressed={form.category === c} onClick={() => set("category", c)}>
@@ -98,10 +130,10 @@ export default function ContributePage() {
                   </button>
                 ))}
               </div>
-            </div>
+            </fieldset>
 
-            <div className="stack">
-              <strong>Difficulty</strong>
+            <fieldset>
+              <legend className="section-label">Difficulty</legend>
               <div className="chips">
                 {DIFFICULTIES.map((d) => (
                   <button type="button" key={d} className="chip" aria-pressed={form.difficulty === d} onClick={() => set("difficulty", d)}>
@@ -109,35 +141,55 @@ export default function ContributePage() {
                   </button>
                 ))}
               </div>
-            </div>
+            </fieldset>
 
-            <div className="stack">
-              <strong>Works in</strong>
+            <fieldset>
+              <legend className="section-label">Works in</legend>
               <div className="chips">
                 {ENVIRONMENTS.map((env) => (
                   <button type="button" key={env} className="chip" aria-pressed={form.environments.includes(env)} onClick={() => toggleEnv(env)}>
-                    {ENVIRONMENT_META[env].emoji} {ENVIRONMENT_META[env].label}
+                    <EnvironmentArt env={env} size={22} />
+                    {ENVIRONMENT_META[env].label}
                   </button>
                 ))}
               </div>
+              {form.environments.length === 0 && (
+                <p className="error-text" role="alert" style={{ marginTop: 8, fontSize: "0.9rem" }}>
+                  Pick at least one place.
+                </p>
+              )}
+            </fieldset>
+
+            <div className="card rules-card">
+              <div className="rule">
+                <span className="rule-icon" aria-hidden>
+                  🔞
+                </span>
+                <div className="rule-text">
+                  <strong id="mature-label">Mature (18+)</strong>
+                  <p className="hint">Only shown when a group turns on mature content.</p>
+                </div>
+                <button
+                  type="button"
+                  className="switch"
+                  role="switch"
+                  aria-checked={form.rating === "MATURE"}
+                  aria-labelledby="mature-label"
+                  onClick={() => set("rating", form.rating === "MATURE" ? "GENERAL" : "MATURE")}
+                />
+              </div>
             </div>
 
-            <div className="switch-row card">
-              <strong>Mature (18+)</strong>
-              <button
-                type="button"
-                className="switch"
-                role="switch"
-                aria-checked={form.rating === "MATURE"}
-                aria-label="Mature content"
-                onClick={() => set("rating", form.rating === "MATURE" ? "GENERAL" : "MATURE")}
-              />
+            {error && (
+              <p className="error-text" role="alert">
+                {error}
+              </p>
+            )}
+            <div className="step-cta">
+              <button className="btn btn--primary btn--block" disabled={!canSubmit}>
+                {state === "sending" ? "Sending…" : "Submit for review"}
+              </button>
             </div>
-
-            {error && <p style={{ color: "var(--coral)", margin: 0 }}>{error}</p>}
-            <button className="btn btn--primary btn--block" disabled={state === "sending" || form.content.trim().length < 10 || form.environments.length === 0}>
-              {state === "sending" ? "Sending…" : "Submit for review"}
-            </button>
           </motion.form>
         )}
       </AnimatePresence>

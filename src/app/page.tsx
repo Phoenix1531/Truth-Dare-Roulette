@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Logo } from "@/components/Brand";
+import { StringLights } from "@/components/art";
 
 const SLICES = ["#8b5cf6", "#ff4f8b", "#ffc93d", "#3b9cff", "#ff7a59", "#c084fc", "#ff4f8b", "#ffc93d"];
 
@@ -59,8 +60,11 @@ export default function Home() {
 
   return (
     <main className="screen home">
+      <div className="lights-top" aria-hidden>
+        <StringLights />
+      </div>
       <div className="game-header">
-        <span className="icon-btn" aria-hidden>
+        <span className="icon-badge" aria-hidden>
           👑
         </span>
         <span />
@@ -81,14 +85,14 @@ export default function Home() {
 
       <div className="home-actions">
         <Link href="/play" className="btn btn--primary btn--block btn--xl play-cta">
-          ▶ Start Playing
+          <span aria-hidden>▶</span> Start Playing
         </Link>
         <div className="row">
           <Link href="/contribute" className="btn btn--outline" style={{ flex: 1 }}>
-            ✍️ Submit
+            <span aria-hidden>✍️</span> Submit
           </Link>
           <button className="btn btn--outline" style={{ flex: 1 }} onClick={() => setHowTo(true)}>
-            ⓘ How to Play
+            <span aria-hidden>ⓘ</span> How to Play
           </button>
         </div>
       </div>
@@ -103,24 +107,27 @@ export default function Home() {
             style={{ position: "fixed", inset: 0, background: "rgba(8,3,20,0.75)", zIndex: 40, display: "grid", alignItems: "end" }}
           >
             <motion.div
-              className="card stack"
+              className="sheet stack"
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="how-title"
+              onKeyDown={(e) => e.key === "Escape" && setHowTo(false)}
               onClick={(e) => e.stopPropagation()}
               initial={{ y: 300 }}
               animate={{ y: 0 }}
               exit={{ y: 300 }}
               transition={{ type: "spring", stiffness: 300, damping: 30 }}
-              style={{ maxWidth: 480, width: "100%", margin: "0 auto", borderRadius: "28px 28px 0 0", background: "#1d0b40", padding: "24px 20px 36px", textAlign: "left" }}
             >
-              <h2 className="title" style={{ textAlign: "center" }}>
-                How to Play
+              <h2 id="how-title" className="title" style={{ textAlign: "center" }}>
+                How to <em>Play</em>
               </h2>
               {HOW_TO.map(([icon, text], i) => (
-                <motion.div key={i} className="row" initial={{ x: -20, opacity: 0 }} animate={{ x: 0, opacity: 1 }} transition={{ delay: 0.1 + i * 0.07 }}>
-                  <span style={{ fontSize: "1.6rem" }}>{icon}</span>
+                <motion.div key={i} className="how-row" initial={{ x: -20, opacity: 0 }} animate={{ x: 0, opacity: 1 }} transition={{ delay: 0.1 + i * 0.07 }}>
+                  <span aria-hidden>{icon}</span>
                   <span>{text}</span>
                 </motion.div>
               ))}
-              <button className="btn btn--primary btn--block" style={{ marginTop: 8 }} onClick={() => setHowTo(false)}>
+              <button className="btn btn--primary btn--block" style={{ marginTop: 8 }} onClick={() => setHowTo(false)} autoFocus>
                 Got it!
               </button>
             </motion.div>

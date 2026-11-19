@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "ui",
+  "owner": "p47phoenix",
+  "repo": "claude-plugins",
+  "path": "delivery-team/skills/ui",
+  "branch": "main",
+  "sha": "3daf8111fe97ced0acd3d1dfa42f9e7c50313575",
+  "source": "manual"
+}

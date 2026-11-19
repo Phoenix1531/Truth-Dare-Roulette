@@ -8,6 +8,7 @@ import { EnvironmentStep, PlayersStep, PreferencesStep } from "@/components/play
 import { QuestionScreen, RecapScreen, TurnScreen } from "@/components/play/GameScreens";
 import { isMuted, setMuted } from "@/lib/sfx";
 import { Logo } from "@/components/Brand";
+import { EnvironmentArt, StringLights } from "@/components/art";
 import { DEFAULT_SETTINGS, clearGame, loadGame, saveGame, selectPlayerIndex, type GameState, type Round } from "@/lib/game/engine";
 import { pickQuestion } from "@/lib/questions/engine";
 import { useQuestionPool } from "@/lib/questions/useQuestionPool";
@@ -117,6 +118,11 @@ export default function PlayPage() {
   return (
     <main className="screen">
       <div className={`mood ${step === "question" && current.question ? `mood--${current.question.type.toLowerCase()}` : ""}`} aria-hidden />
+      {setupIndex < 0 && (
+        <div className="lights-top" aria-hidden>
+          <StringLights />
+        </div>
+      )}
       {setupIndex >= 0 ? (
         <header className="topbar">
           {step === "players" ? (
@@ -128,9 +134,22 @@ export default function PlayPage() {
               ←
             </button>
           )}
-          <div className="progress">
-            <span style={{ width: `${((setupIndex + 1) / SETUP_STEPS.length) * 100}%` }} />
+          <div
+            className="progress"
+            role="progressbar"
+            aria-label="Game setup"
+            aria-valuemin={1}
+            aria-valuemax={SETUP_STEPS.length}
+            aria-valuenow={setupIndex + 1}
+            aria-valuetext={`Step ${setupIndex + 1} of ${SETUP_STEPS.length}`}
+          >
+            {SETUP_STEPS.map((s, i) => (
+              <span key={s} className={i <= setupIndex ? "on" : undefined} />
+            ))}
           </div>
+          <span className="step-count" aria-hidden>
+            {setupIndex + 1}/{SETUP_STEPS.length}
+          </span>
         </header>
       ) : (
         <header className="game-header game-header--wide">
@@ -175,7 +194,7 @@ export default function PlayPage() {
           {step === "wheel" && (
             <div className="stack" style={{ flex: 1, gap: 28, alignItems: "center" }}>
               <span className="pill">
-                {ENVIRONMENT_META[game.settings.environment].emoji} Round {roundNo} of ∞
+                <EnvironmentArt env={game.settings.environment} size={22} /> {ENVIRONMENT_META[game.settings.environment].label} · Round {roundNo}
               </span>
               <div style={{ flex: 1, display: "grid", placeItems: "center", width: "100%" }}>
                 <Wheel
@@ -228,6 +247,7 @@ export default function PlayPage() {
         {toast && (
           <motion.div
             className="toast row"
+            role="status"
             initial={{ y: 80, opacity: 0, x: "-50%" }}
             animate={{ y: 0, opacity: 1, x: "-50%" }}
             exit={{ y: 80, opacity: 0, x: "-50%" }}
