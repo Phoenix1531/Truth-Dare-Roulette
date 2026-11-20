@@ -3,6 +3,7 @@ import "@fontsource-variable/fredoka";
 import "@fontsource/lilita-one";
 import { Floaters } from "@/components/Floaters";
 import { MotionRoot } from "@/components/MotionRoot";
+import { ServiceWorker } from "@/components/ServiceWorker";
 import "@/styles/globals.css";
 
 export const metadata: Metadata = {
@@ -27,6 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Floaters />
         <div className="hills" aria-hidden />
         <MotionRoot>{children}</MotionRoot>
+        <ServiceWorker />
       </body>
     </html>
   );
