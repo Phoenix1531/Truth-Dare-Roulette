@@ -29,7 +29,7 @@ const TRUTHS: Row[] = [
   ["What's something you pretend to understand but really don't?", "AWKWARD", "EASY", ["GENERAL"]],
   ["What's the most money you've wasted on something useless?", "FUNNY", "MEDIUM", ["GENERAL"]],
   ["What do you think people misunderstand about you most?", "DEEP", "MEDIUM", ["GENERAL"]],
-  ["Read out the last text you sent — no context allowed.", "AWKWARD", "MEDIUM", ["GENERAL"]],
+  ["Read out the last text you sent. No context allowed.", "AWKWARD", "MEDIUM", ["GENERAL"]],
   ["What's the most embarrassing thing in your camera roll right now?", "AWKWARD", "EXTREME", ["GENERAL"]],
   ["Who here gives the worst advice?", "SOCIAL", "EASY", ["GENERAL"]],
   ["What's a rule you broke and never got caught for?", "FUNNY", "MEDIUM", ["GENERAL"]],
@@ -58,7 +58,7 @@ const DARES: Row[] = [
   ["Show the group the 5th photo in your gallery.", "AWKWARD", "MEDIUM", ["HOSTEL", "GENERAL"]],
   ["Wear your clothes inside-out until the next round.", "FUNNY", "MEDIUM", ["HOSTEL"]],
   ["Text a family member 'I know what you did' and show the reply.", "FUNNY", "EXTREME", ["HOSTEL", "INDOOR"]],
-  ["Do 15 push-ups — the group counts out loud.", "PHYSICAL", "MEDIUM", ["HOSTEL", "OUTDOOR", "INDOOR"]],
+  ["Do 15 push-ups while the group counts out loud.", "PHYSICAL", "MEDIUM", ["HOSTEL", "OUTDOOR", "INDOOR"]],
   ["Let someone style your hair however they want.", "FUNNY", "MEDIUM", ["HOSTEL", "INDOOR"]],
   // Outdoor / Trekking — physical, adventurous
   ["Give a dramatic motivational speech to the entire group for 30 seconds.", "SOCIAL", "EASY", ["OUTDOOR", "INDOOR", "GENERAL"]],
@@ -84,21 +84,21 @@ const DARES: Row[] = [
   ["Give everyone in the group a new nickname.", "SOCIAL", "EASY", ["INDOOR", "GENERAL"]],
   // Road trip — verbal, musical
   ["Sing the chorus of the next song that plays.", "FUNNY", "MEDIUM", ["ROAD_TRIP", "INDOOR"]],
-  ["Make up a theme song for this trip — at least four lines.", "CREATIVE", "MEDIUM", ["ROAD_TRIP"]],
+  ["Make up a theme song for this trip, at least four lines long.", "CREATIVE", "MEDIUM", ["ROAD_TRIP"]],
   ["Be the group's tour guide for whatever you pass next.", "CREATIVE", "EASY", ["ROAD_TRIP", "OUTDOOR"]],
   ["Don't say the words 'yes' or 'no' until your next turn.", "FUNNY", "MEDIUM", ["ROAD_TRIP", "GENERAL"]],
   ["Beatbox for 20 seconds.", "FUNNY", "EASY", ["ROAD_TRIP", "INDOOR", "HOSTEL"]],
-  ["Let the group pick the next song — no complaining allowed.", "SOCIAL", "EASY", ["ROAD_TRIP"]],
+  ["Let the group pick the next song, and no complaining allowed.", "SOCIAL", "EASY", ["ROAD_TRIP"]],
   // General
   ["Let the person on your left send a harmless emoji to anyone in your contacts.", "SOCIAL", "EXTREME", ["GENERAL"]],
   ["Tell a joke. If nobody laughs, you go again next round.", "FUNNY", "EASY", ["GENERAL"]],
   ["Say something nice and specific about every player.", "SOCIAL", "EASY", ["GENERAL"]],
   ["Talk without closing your mouth for 30 seconds.", "FUNNY", "EASY", ["GENERAL"]],
   ["Let the group read your last three search queries.", "AWKWARD", "EXTREME", ["GENERAL"]],
-  ["Hum a song — the group gets three guesses.", "FUNNY", "EASY", ["GENERAL"]],
+  ["Hum a song. The group gets three guesses.", "FUNNY", "EASY", ["GENERAL"]],
   // Added later — appended so existing seed ids stay stable.
   // Office / Workplace — polite, low-key, nothing that disrupts colleagues
-  ["Describe your job using only emojis — the group guesses what you do.", "CREATIVE", "EASY", ["OFFICE", "GENERAL"]],
+  ["Describe your job using only emojis while the group guesses what you do.", "CREATIVE", "EASY", ["OFFICE", "GENERAL"]],
   ["Give a 20-second motivational speech to your coffee mug.", "FUNNY", "EASY", ["OFFICE", "INDOOR"]],
   ["Narrate the last meeting you had like a sports commentator.", "FUNNY", "MEDIUM", ["OFFICE"]],
   ["Write a haiku about Mondays on a sticky note and read it out.", "CREATIVE", "EASY", ["OFFICE", "CLASSROOM"]],
