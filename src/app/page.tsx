@@ -98,7 +98,7 @@ export default function Home() {
           <HeroWheel />
         </div>
         <p className="hero-sub">
-          No bottle needed. <span>Just a little nerve.</span>
+          It&apos;s all fun and games <span>until the wheel stops on you.</span>
         </p>
       </div>
 
