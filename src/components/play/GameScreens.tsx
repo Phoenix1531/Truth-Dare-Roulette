@@ -268,7 +268,7 @@ export function QuestionScreen({
         )}
       </motion.div>
 
-      {duration && <Timer key={question.id} seconds={duration} />}
+      {duration && <Timer key={`timer-${question.id}`} seconds={duration} />}
 
       <div className="spacer" />
       <div className="stack">

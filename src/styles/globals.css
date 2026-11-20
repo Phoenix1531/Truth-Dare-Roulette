@@ -22,6 +22,8 @@ body {
   -webkit-tap-highlight-color: transparent;
   overscroll-behavior: none;
   touch-action: manipulation;
+  /* clip (not hidden): stops sideways scroll from confetti without breaking position: sticky. */
+  overflow-x: clip;
 }
 
 body {
@@ -160,6 +162,15 @@ fieldset {
   z-index: -1;
   background: linear-gradient(180deg, transparent 0%, rgba(26, 9, 64, 0.7) 40%, rgba(26, 9, 64, 0.85) 100%);
   pointer-events: none;
+}
+
+/* Wider than a phone, the column no longer fills the screen: fade the shade's
+   sides so it never reads as a box behind the button. */
+@media (min-width: 520px) {
+  .step-cta::before {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 22%, #000 78%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 22%, #000 78%, transparent 100%);
+  }
 }
 
 /* ---------- Typography ---------- */
