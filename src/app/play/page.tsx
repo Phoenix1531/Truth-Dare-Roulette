@@ -18,6 +18,8 @@ import { ENVIRONMENT_META, type Question, type QuestionType } from "@/lib/questi
 
 type Step = "players" | "env" | "prefs" | "wheel" | "turn" | "question" | "recap" | "end";
 const SETUP_STEPS: Step[] = ["players", "env", "prefs"];
+/** "Another" swaps allowed per turn, so a player can't dodge forever. */
+const MAX_SWAPS = 3;
 
 const EMPTY: GameState = { players: [], settings: DEFAULT_SETTINGS, rounds: [], seenQuestionIds: [] };
 
@@ -27,7 +29,7 @@ export default function PlayPage() {
   const [step, setStep] = useState<Step>("players");
   const [hydrated, setHydrated] = useState(false);
   // Track the player by id, not list position, so mid-game roster edits can't hand the turn to someone else.
-  const [current, setCurrent] = useState<{ playerId?: string; question?: Question }>({});
+  const [current, setCurrent] = useState<{ playerId?: string; question?: Question; swaps?: number }>({});
   const [menuOpen, setMenuOpen] = useState(false);
   const [finalScores, setFinalScores] = useState<FinalScores | null>(null);
   const [toast, setToast] = useState<{ text: string; action?: { label: string; run: () => void } } | null>(null);
@@ -83,7 +85,7 @@ export default function PlayPage() {
         },
       });
     } else {
-      showToast("No questions match these settings — try another difficulty.");
+      showToast("No questions match these settings. Try another difficulty.");
     }
   };
 
@@ -93,7 +95,8 @@ export default function PlayPage() {
     setGame((g) => ({
       ...g,
       rounds: [...g.rounds, round],
-      players: outcome === "DONE" ? g.players.map((p) => (p.id === player.id ? { ...p, turns: p.turns + 1 } : p)) : g.players,
+      // A skip still uses up the turn, so fair turns doesn't keep landing on whoever skips.
+      players: g.players.map((p) => (p.id === player.id ? { ...p, turns: p.turns + 1 } : p)),
     }));
     // Straight back to the wheel — the round recap is one tap away in the header.
     setCurrent({});
@@ -103,7 +106,9 @@ export default function PlayPage() {
 
   /** Swap for a different question; the rejected one stays in history so it won't come back. */
   const another = () => {
-    if (current.question) drawQuestion(current.question.type);
+    if (!current.question || (current.swaps ?? 0) >= MAX_SWAPS) return;
+    setCurrent((c) => ({ ...c, swaps: (c.swaps ?? 0) + 1 }));
+    drawQuestion(current.question.type);
   };
 
   const newGame = () => {
@@ -263,6 +268,7 @@ export default function PlayPage() {
               onDone={() => finishRound("DONE")}
               onSkip={() => finishRound("SKIPPED")}
               onAnother={another}
+              swapsLeft={MAX_SWAPS - (current.swaps ?? 0)}
             />
           )}
 

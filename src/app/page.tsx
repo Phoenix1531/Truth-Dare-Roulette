@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { CircleQuestionMark, Crown, Info, PenLine, Play } from "lucide-react";
+import { Crown, Info, PenLine, Play } from "lucide-react";
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Logo } from "@/components/Brand";
@@ -52,7 +52,7 @@ function HeroWheel() {
 const HOW_TO = [
   ["🎡", "Add your crew and spin the wheel."],
   ["🤔", "Whoever it lands on picks Truth or Dare."],
-  ["🃏", "Answer or perform — or skip if it's not your vibe."],
+  ["🃏", "Answer or perform, or skip if it's not your vibe."],
   ["🔁", "Spin again. Questions never repeat in a game."],
 ];
 
@@ -69,9 +69,7 @@ export default function Home() {
           <Crown size={20} strokeWidth={2.4} />
         </span>
         <span />
-        <button className="icon-btn" onClick={() => setHowTo(true)} aria-label="How to play">
-          <CircleQuestionMark size={22} strokeWidth={2.4} aria-hidden />
-        </button>
+        <span />
       </div>
 
       <div className="home-hero">

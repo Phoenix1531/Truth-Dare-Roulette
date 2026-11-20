@@ -211,12 +211,14 @@ export function QuestionScreen({
   onDone,
   onSkip,
   onAnother,
+  swapsLeft,
 }: {
   player: Player;
   question: Question;
   onDone: () => void;
   onSkip: () => void;
   onAnother: () => void;
+  swapsLeft: number;
 }) {
   const isTruth = question.type === "TRUTH";
   const words = question.content.split(" ");
@@ -290,8 +292,14 @@ export function QuestionScreen({
           >
             ⤼ Skip turn
           </button>
-          <button className="btn btn--outline" style={{ flex: 1 }} onClick={onAnother}>
-            ⇄ Another
+          <button
+            className="btn btn--outline"
+            style={{ flex: 1 }}
+            onClick={onAnother}
+            disabled={swapsLeft <= 0}
+            aria-label={swapsLeft > 0 ? `Another question, ${swapsLeft} swap${swapsLeft === 1 ? "" : "s"} left` : "No swaps left this turn"}
+          >
+            {swapsLeft > 0 ? `⇄ Another (${swapsLeft})` : "No swaps left"}
           </button>
         </div>
       </div>
