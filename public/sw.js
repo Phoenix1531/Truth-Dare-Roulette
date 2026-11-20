@@ -42,6 +42,15 @@ async function precache() {
         .catch(() => undefined),
     ),
   );
+
+  // Drop build files from earlier deploys so the cache doesn't grow forever. Only when
+  // the fresh pages were actually read; an install while offline must not wipe the game.
+  if (assets.size > 0) {
+    for (const req of await cache.keys()) {
+      const path = new URL(req.url).pathname;
+      if (path.startsWith("/_next/static/") && !assets.has(path)) await cache.delete(req);
+    }
+  }
 }
 
 self.addEventListener("install", (event) => {

@@ -81,7 +81,17 @@ const STORAGE_KEY = "tdr:game:v1";
 export function loadGame(): GameState | null {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    return raw ? (JSON.parse(raw) as GameState) : null;
+    if (!raw) return null;
+    const g = JSON.parse(raw) as GameState;
+    // Saved data is user-editable; anything malformed starts a fresh game instead of crashing.
+    const ok =
+      Array.isArray(g?.players) &&
+      g.players.every((p) => typeof p?.id === "string" && typeof p?.name === "string" && typeof p?.turns === "number") &&
+      typeof g.settings === "object" &&
+      Array.isArray(g.settings?.difficulties) &&
+      Array.isArray(g.rounds) &&
+      Array.isArray(g.seenQuestionIds);
+    return ok ? g : null;
   } catch {
     return null;
   }

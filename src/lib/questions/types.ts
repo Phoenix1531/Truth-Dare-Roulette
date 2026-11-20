@@ -76,6 +76,17 @@ export const ENVIRONMENT_META: Record<Environment, { label: string; emoji: strin
   GENERAL: { label: "Anywhere", emoji: "🌍", blurb: "Works everywhere" },
 };
 
+/**
+ * Strips control characters, zero-width characters and bidi overrides, which can
+ * hide text or make a submission display differently from what it says, and
+ * collapses runs of whitespace.
+ */
+const cleanText = (s: string) =>
+  s
+    .replace(/[\u0000-\u001F\u007F-\u009F\u200B-\u200F\u202A-\u202E\u2060-\u2069\uFEFF]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
 const dareSchema = z.object({
   durationSec: z.number().int().min(5).max(600).nullable().default(null),
   physical: z.boolean().default(false),
@@ -86,14 +97,18 @@ const dareSchema = z.object({
 
 export const submissionSchema = z
   .object({
-    content: z.string().trim().min(10, "Too short").max(280, "Keep it under 280 characters"),
+    content: z
+      .string()
+      .max(2000, "Keep it under 280 characters")
+      .transform(cleanText)
+      .pipe(z.string().min(10, "Too short").max(280, "Keep it under 280 characters")),
     type: z.enum(QUESTION_TYPES),
     category: z.enum(CATEGORIES),
     difficulty: z.enum(DIFFICULTIES),
     environments: z.array(z.enum(ENVIRONMENTS)).min(1).max(ENVIRONMENTS.length),
     rating: z.enum(RATINGS),
     language: z.enum(LANGUAGES).default("en"),
-    tags: z.array(z.string().trim().toLowerCase().min(2).max(24)).max(8).default([]),
+    tags: z.array(z.string().max(100).transform((t) => cleanText(t).toLowerCase()).pipe(z.string().min(2).max(24))).max(8).default([]),
     target: z.enum(TARGETS).default("SELF"),
     minPlayers: z.number().int().min(2).max(20).default(2),
     dare: dareSchema.optional(),

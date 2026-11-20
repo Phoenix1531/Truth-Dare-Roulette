@@ -19,7 +19,16 @@ export function useQuestionPool(): { pool: Question[]; source: "seed" | "cache" 
   useEffect(() => {
     try {
       const cached = localStorage.getItem(CACHE_KEY);
-      if (cached) setState({ pool: JSON.parse(cached) as Question[], source: "cache" });
+      if (cached) {
+        // The cache is user-editable: keep only well-formed questions, ignore it if none are.
+        const parsed: unknown = JSON.parse(cached);
+        const pool = Array.isArray(parsed)
+          ? (parsed as Question[]).filter(
+              (q) => typeof q?.id === "string" && typeof q?.content === "string" && (q.type === "TRUTH" || q.type === "DARE") && Array.isArray(q.environments),
+            )
+          : [];
+        if (pool.length > 0) setState({ pool, source: "cache" });
+      }
     } catch {}
 
     fetch("/api/questions")

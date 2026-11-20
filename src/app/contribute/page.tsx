@@ -23,6 +23,8 @@ export default function ContributePage() {
   const [form, setForm] = useState<Submission>(INITIAL);
   const [state, setState] = useState<"idle" | "sending" | "sent">("idle");
   const [error, setError] = useState("");
+  // Honeypot: invisible to people, tempting to bots. The server drops anything that fills it.
+  const [website, setWebsite] = useState("");
 
   const set = <K extends keyof Submission>(key: K, value: Submission[K]) => setForm((f) => ({ ...f, [key]: value }));
   const toggleEnv = (env: Submission["environments"][number]) =>
@@ -32,7 +34,7 @@ export default function ContributePage() {
     e.preventDefault();
     setError("");
     setState("sending");
-    const res = await fetch("/api/questions", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(form) }).catch(() => null);
+    const res = await fetch("/api/questions", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...form, website }) }).catch(() => null);
     if (res?.ok) {
       setState("sent");
       setForm(INITIAL);
@@ -77,6 +79,10 @@ export default function ContributePage() {
           </motion.div>
         ) : (
           <motion.form key="form" className="stack" style={{ gap: 24 }} onSubmit={submit} initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
+            <div className="hp-field" aria-hidden="true">
+              <label htmlFor="website">Leave this empty</label>
+              <input id="website" name="website" type="text" tabIndex={-1} autoComplete="off" value={website} onChange={(e) => setWebsite(e.target.value)} />
+            </div>
             <fieldset>
               <legend className="section-label">Truth or dare?</legend>
               <div className="type-pick">
