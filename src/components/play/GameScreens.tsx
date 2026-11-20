@@ -312,14 +312,15 @@ export function RecapScreen({
   rounds,
   lastPlayerId,
   onNext,
-  onNewGame,
+  onEndGame,
 }: {
   players: Player[];
   rounds: Round[];
   lastPlayerId?: string;
   onNext: () => void;
-  onNewGame: () => void;
+  onEndGame: () => void;
 }) {
+  const [confirmEnd, setConfirmEnd] = useState(false);
   const done = rounds.filter((r) => r.outcome === "DONE");
   const played = new Set(done.map((r) => r.playerId));
   const last = rounds.at(-1);
@@ -375,12 +376,31 @@ export function RecapScreen({
       </div>
 
       <div className="spacer" />
-      <button className="btn btn--primary btn--block" onClick={onNext}>
-        Back to the Wheel →
-      </button>
-      <button className="btn btn--outline btn--danger-outline btn--block" onClick={onNewGame}>
-        <Flag size={18} aria-hidden /> End game
-      </button>
+      {confirmEnd ? (
+        // Ending wipes the saved game, so it gets one inline confirmation, right where it was tapped.
+        <motion.div className="end-confirm card" role="alertdialog" aria-label="End game?" initial={{ y: 12, opacity: 0 }} animate={{ y: 0, opacity: 1 }}>
+          <p>
+            <strong>End this game?</strong> You&apos;ll see the final scores, then players and history are cleared.
+          </p>
+          <div className="row">
+            <button className="btn btn--outline" style={{ flex: 1 }} onClick={() => setConfirmEnd(false)} autoFocus>
+              Keep playing
+            </button>
+            <button className="btn btn--danger" style={{ flex: 1 }} onClick={onEndGame}>
+              <Flag size={18} aria-hidden /> End game
+            </button>
+          </div>
+        </motion.div>
+      ) : (
+        <>
+          <button className="btn btn--primary btn--block" onClick={onNext}>
+            Back to the Wheel →
+          </button>
+          <button className="btn btn--outline btn--danger-outline btn--block" onClick={() => setConfirmEnd(true)}>
+            <Flag size={18} aria-hidden /> End game
+          </button>
+        </>
+      )}
     </div>
   );
 }

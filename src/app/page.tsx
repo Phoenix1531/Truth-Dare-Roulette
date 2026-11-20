@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Crown, Info, PenLine, Play } from "lucide-react";
+import { Crown, ExternalLink, Info, PenLine, Play, ShieldCheck } from "lucide-react";
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Logo } from "@/components/Brand";
@@ -56,8 +56,25 @@ const HOW_TO = [
   ["🔁", "Spin again. Questions never repeat in a game."],
 ];
 
+const DEVELOPER = { name: "Arjun Kotha", link: "https://www.linkedin.com/in/arjun-kotha", linkLabel: "LinkedIn" };
+
+const PRIVACY = [
+  ["📱", "No sign-up. Player names, scores and game history stay on this device and are cleared when you end the game."],
+  ["📶", "After your first visit the whole game, including every question, is saved on this device, so it opens and plays with no signal."],
+  ["✍️", "Questions you submit are sent to our server and reviewed before anyone sees them. Please don't include personal details."],
+  ["🔞", "Mature content is off by default. Only turn it on if everyone playing is 18 or older. Every dare can be skipped."],
+  ["🚫", "No ads, no analytics, no tracking cookies. Our host, Embarko, keeps basic visit counts and server logs."],
+  [
+    "©",
+    "The question library is a curated collection owned by Truth or Dare Roulette. Scraping, bulk downloading, republishing or using it to train AI models is prohibited without our written permission.",
+  ],
+];
+
+const COPYRIGHT = `© ${new Date().getFullYear()} ${DEVELOPER.name}. All rights reserved.`;
+
 export default function Home() {
-  const [howTo, setHowTo] = useState(false);
+  const [sheet, setSheet] = useState<"how" | "about" | null>(null);
+  const close = () => setSheet(null);
 
   return (
     <main className="screen home">
@@ -69,6 +86,9 @@ export default function Home() {
           <Crown size={20} strokeWidth={2.4} />
         </span>
         <span />
+        <button className="icon-btn" onClick={() => setSheet("about")} aria-label="About and privacy" aria-haspopup="dialog">
+          <ShieldCheck size={20} strokeWidth={2.4} aria-hidden />
+        </button>
         <span />
       </div>
 
@@ -78,7 +98,7 @@ export default function Home() {
           <HeroWheel />
         </div>
         <p className="hero-sub">
-          Spin the wheel. <span>Face the moment.</span>
+          No bottle needed. <span>Just a little nerve.</span>
         </p>
       </div>
 
@@ -90,16 +110,16 @@ export default function Home() {
           <Link href="/contribute" className="btn btn--outline" style={{ flex: 1 }}>
             <PenLine size={18} strokeWidth={2.4} aria-hidden /> Submit
           </Link>
-          <button className="btn btn--outline" style={{ flex: 1 }} onClick={() => setHowTo(true)}>
+          <button className="btn btn--outline" style={{ flex: 1 }} onClick={() => setSheet("how")}>
             <Info size={18} strokeWidth={2.4} aria-hidden /> How to Play
           </button>
         </div>
       </div>
 
       <AnimatePresence>
-        {howTo && (
+        {sheet && (
           <motion.div
-            onClick={() => setHowTo(false)}
+            onClick={close}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -109,24 +129,57 @@ export default function Home() {
               className="sheet stack"
               role="dialog"
               aria-modal="true"
-              aria-labelledby="how-title"
-              onKeyDown={(e) => e.key === "Escape" && setHowTo(false)}
+              aria-labelledby="sheet-title"
+              onKeyDown={(e) => e.key === "Escape" && close()}
               onClick={(e) => e.stopPropagation()}
               initial={{ y: 300 }}
               animate={{ y: 0 }}
               exit={{ y: 300 }}
               transition={{ type: "spring", stiffness: 300, damping: 30 }}
+              style={{ maxHeight: "88dvh", overflowY: "auto" }}
             >
-              <h2 id="how-title" className="title" style={{ textAlign: "center" }}>
-                How to <em>Play</em>
+              <h2 id="sheet-title" className="title" style={{ textAlign: "center" }}>
+                {sheet === "how" ? (
+                  <>
+                    How to <em>Play</em>
+                  </>
+                ) : (
+                  <>
+                    About &amp; <em>Privacy</em>
+                  </>
+                )}
               </h2>
-              {HOW_TO.map(([icon, text], i) => (
-                <motion.div key={i} className="how-row" initial={{ x: -20, opacity: 0 }} animate={{ x: 0, opacity: 1 }} transition={{ delay: 0.1 + i * 0.07 }}>
+
+              {sheet === "about" && (
+                <>
+                  <section className="dev-card" aria-label="Developer">
+                    <span className="dev-ribbon">Developer</span>
+                    <span className="dev-avatar" aria-hidden>
+                      {DEVELOPER.name
+                        .split(" ")
+                        .map((w) => w[0])
+                        .join("")}
+                    </span>
+                    <strong className="dev-name">{DEVELOPER.name}</strong>
+                    <small className="dev-role">Designed &amp; built Truth or Dare Roulette</small>
+                    <a className="btn btn--yellow dev-cta" href={DEVELOPER.link} target="_blank" rel="noopener noreferrer" autoFocus>
+                      Connect on {DEVELOPER.linkLabel} <ExternalLink size={16} strokeWidth={2.6} aria-hidden />
+                    </a>
+                  </section>
+                  <h3 className="section-label" style={{ margin: "6px 0 0" }}>
+                    Your data &amp; safety
+                  </h3>
+                </>
+              )}
+
+              {(sheet === "how" ? HOW_TO : PRIVACY).map(([icon, text], i) => (
+                <motion.div key={`${sheet}-${i}`} className="how-row" initial={{ x: -20, opacity: 0 }} animate={{ x: 0, opacity: 1 }} transition={{ delay: 0.1 + i * 0.06 }}>
                   <span aria-hidden>{icon}</span>
                   <span>{text}</span>
                 </motion.div>
               ))}
-              <button className="btn btn--primary btn--block" style={{ marginTop: 8 }} onClick={() => setHowTo(false)} autoFocus>
+              {sheet === "about" && <p className="copyright">{COPYRIGHT}</p>}
+              <button className="btn btn--primary btn--block" style={{ marginTop: 8 }} onClick={close} autoFocus={sheet === "how"}>
                 Got it!
               </button>
             </motion.div>

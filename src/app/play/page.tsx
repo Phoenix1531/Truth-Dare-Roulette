@@ -281,7 +281,7 @@ export default function PlayPage() {
                 setCurrent({});
                 setStep("wheel");
               }}
-              onNewGame={() => setMenuOpen(true)}
+              onEndGame={endGame}
             />
           )}
 
