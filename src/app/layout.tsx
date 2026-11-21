@@ -4,14 +4,25 @@ import "@fontsource/lilita-one";
 import { Floaters } from "@/components/Floaters";
 import { MotionRoot } from "@/components/MotionRoot";
 import { ServiceWorker } from "@/components/ServiceWorker";
+import SPLASH_SCREENS from "@/data/splash-screens.json";
 import "@/styles/globals.css";
 
 export const metadata: Metadata = {
   title: "Truth or Dare Roulette",
   description: "Spin. Choose. Play. The party game that never runs out of questions.",
   manifest: "/manifest.webmanifest",
-  icons: { icon: "/icon.svg", apple: "/apple-touch-icon.png" },
-  appleWebApp: { capable: true, title: "Truth or Dare", statusBarStyle: "black-translucent" },
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/icon-48.png", sizes: "48x48", type: "image/png" },
+      { url: "/icon-32.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: "/apple-touch-icon.png",
+  },
+  applicationName: "Truth or Dare Roulette",
+  // iPhone home-screen app: full screen, title under the icon, and a launch screen per device size.
+  appleWebApp: { capable: true, title: "Truth or Dare", statusBarStyle: "black-translucent", startupImage: SPLASH_SCREENS },
+  formatDetection: { telephone: false },
 };
 
 export const viewport: Viewport = {
