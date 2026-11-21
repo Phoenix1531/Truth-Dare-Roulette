@@ -17,7 +17,8 @@ export function ServiceWorker() {
       return;
     }
 
-    const register = () => navigator.serviceWorker.register("/sw.js").catch(() => {});
+    // Build id in the URL: each deploy installs a fresh worker and clears the previous offline copy.
+    const register = () => navigator.serviceWorker.register(`/sw.js?v=${process.env.NEXT_PUBLIC_BUILD_ID}`).catch(() => {});
     if (document.readyState === "complete") register();
     else window.addEventListener("load", register, { once: true });
   }, []);

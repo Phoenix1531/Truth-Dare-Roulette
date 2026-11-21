@@ -16,6 +16,8 @@ const SECURITY_HEADERS = [
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  // Stamped into the client bundle at build time; versions the service worker per deploy.
+  env: { NEXT_PUBLIC_BUILD_ID: process.env.NEXT_PUBLIC_BUILD_ID ?? Date.now().toString(36) },
   // Don't advertise the framework in every response.
   poweredByHeader: false,
   // The floating "N" badge sits on top of the bottom buttons on phones.

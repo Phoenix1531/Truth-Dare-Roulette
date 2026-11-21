@@ -1,11 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { Crown, ExternalLink, Info, PenLine, Play, ShieldCheck } from "lucide-react";
+import { Crown, Download, ExternalLink, Info, PenLine, Play, ShieldCheck } from "lucide-react";
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Logo } from "@/components/Brand";
 import { StringLights } from "@/components/art";
+import { usePwaInstall } from "@/lib/usePwaInstall";
 
 const SLICES = ["#8b5cf6", "#ff4f8b", "#ffc93d", "#3b9cff", "#ff7a59", "#c084fc", "#ff4f8b", "#ffc93d"];
 
@@ -56,6 +57,12 @@ const HOW_TO = [
   ["🔁", "Spin again. Questions never repeat in a game."],
 ];
 
+const IOS_INSTALL = [
+  ["📤", "Tap the Share button in your browser (the square with an arrow)."],
+  ["➕", "Scroll down and tap Add to Home Screen."],
+  ["✅", "Tap Add. Truth or Dare now opens full screen from your home screen, and works offline."],
+];
+
 const DEVELOPER = { name: "Arjun Kotha", link: "https://www.linkedin.com/in/arjun-kotha", linkLabel: "LinkedIn" };
 
 const PRIVACY = [
@@ -73,7 +80,8 @@ const PRIVACY = [
 const COPYRIGHT = `© ${new Date().getFullYear()} ${DEVELOPER.name}. All rights reserved.`;
 
 export default function Home() {
-  const [sheet, setSheet] = useState<"how" | "about" | null>(null);
+  const [sheet, setSheet] = useState<"how" | "about" | "install" | null>(null);
+  const { mode: installMode, install } = usePwaInstall();
   const close = () => setSheet(null);
 
   return (
@@ -82,14 +90,24 @@ export default function Home() {
         <StringLights />
       </div>
       <div className="game-header">
-        <span className="icon-badge" aria-hidden>
-          <Crown size={20} strokeWidth={2.4} />
-        </span>
+        {installMode === "none" ? (
+          <span className="icon-badge" aria-hidden>
+            <Crown size={20} strokeWidth={2.4} />
+          </span>
+        ) : (
+          <button
+            className="icon-btn install-btn"
+            onClick={() => (installMode === "prompt" ? install() : setSheet("install"))}
+            aria-label="Install the app"
+            aria-haspopup={installMode === "ios" ? "dialog" : undefined}
+          >
+            <Download size={20} strokeWidth={2.6} aria-hidden />
+          </button>
+        )}
         <span />
         <button className="icon-btn" onClick={() => setSheet("about")} aria-label="About and privacy" aria-haspopup="dialog">
           <ShieldCheck size={20} strokeWidth={2.4} aria-hidden />
         </button>
-        <span />
       </div>
 
       <div className="home-hero">
@@ -143,6 +161,10 @@ export default function Home() {
                   <>
                     How to <em>Play</em>
                   </>
+                ) : sheet === "install" ? (
+                  <>
+                    Install the <em>App</em>
+                  </>
                 ) : (
                   <>
                     About &amp; <em>Privacy</em>
@@ -172,14 +194,14 @@ export default function Home() {
                 </>
               )}
 
-              {(sheet === "how" ? HOW_TO : PRIVACY).map(([icon, text], i) => (
+              {(sheet === "how" ? HOW_TO : sheet === "install" ? IOS_INSTALL : PRIVACY).map(([icon, text], i) => (
                 <motion.div key={`${sheet}-${i}`} className="how-row" initial={{ x: -20, opacity: 0 }} animate={{ x: 0, opacity: 1 }} transition={{ delay: 0.1 + i * 0.06 }}>
                   <span aria-hidden>{icon}</span>
                   <span>{text}</span>
                 </motion.div>
               ))}
               {sheet === "about" && <p className="copyright">{COPYRIGHT}</p>}
-              <button className="btn btn--primary btn--block" style={{ marginTop: 8 }} onClick={close} autoFocus={sheet === "how"}>
+              <button className="btn btn--primary btn--block" style={{ marginTop: 8 }} onClick={close} autoFocus={sheet !== "about"}>
                 Got it!
               </button>
             </motion.div>

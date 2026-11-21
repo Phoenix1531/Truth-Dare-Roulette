@@ -5,8 +5,11 @@
  * Fetch:   /_next/static/* → cache first (file names are content-hashed, never stale)
  *          pages + /api/questions → network first, fall back to cache when offline
  *          other same-origin GETs → cache, refreshed in the background
+ *
+ * The app registers /sw.js?v=<build id>. A new deploy means a new script URL, so the
+ * browser installs this worker again: fresh precache, and activate drops old caches.
  */
-const VERSION = "tdr-v1";
+const VERSION = `tdr-${new URL(self.location.href).searchParams.get("v") || "dev"}`;
 const PAGES = ["/", "/play", "/contribute"];
 const EXTRAS = ["/manifest.webmanifest", "/icon.svg", "/icon-192.png", "/icon-512.png", "/apple-touch-icon.png", "/api/questions"];
 const STATIC_RE = /\/_next\/static\/[^"'\s)\\]+/g;
@@ -61,7 +64,7 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== VERSION).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith("tdr-") && k !== VERSION).map((k) => caches.delete(k))))
       .then(() => self.clients.claim()),
   );
 });
