@@ -2,11 +2,13 @@
 
 import Link from "next/link";
 import { Crown, Download, ExternalLink, Info, PenLine, Play, ShieldCheck } from "lucide-react";
-import { useState } from "react";
+import { useRef, useState } from "react";
+import { useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { Logo } from "@/components/Brand";
 import { StringLights } from "@/components/art";
 import { usePwaInstall } from "@/lib/usePwaInstall";
+import { AdminLogin } from "@/components/admin/AdminLogin";
 
 const SLICES = ["#8b5cf6", "#ff4f8b", "#ffc93d", "#3b9cff", "#ff7a59", "#c084fc", "#ff4f8b", "#ffc93d"];
 
@@ -80,7 +82,28 @@ const PRIVACY = [
 const COPYRIGHT = `© ${new Date().getFullYear()} ${DEVELOPER.name}. All rights reserved.`;
 
 export default function Home() {
-  const [sheet, setSheet] = useState<"how" | "about" | "install" | null>(null);
+  const [sheet, setSheet] = useState<"how" | "about" | "install" | "admin" | null>(null);
+  const router = useRouter();
+  // Secret admin entrance: tap the crown 15 times in a row, like unlocking developer options.
+  // The 15th tap asks the server for a short unlock pass; without it /admin is a 404.
+  const TAPS_TO_UNLOCK = 15;
+  const taps = useRef({ count: 0, last: 0 });
+  const [tapHint, setTapHint] = useState("");
+  const tapCrown = async () => {
+    const now = Date.now();
+    const t = taps.current;
+    t.count = now - t.last > 3000 ? 1 : t.count + 1;
+    t.last = now;
+    const left = TAPS_TO_UNLOCK - t.count;
+    if (left > 0) {
+      setTapHint(left <= 3 ? `${left} tap${left === 1 ? "" : "s"} away…` : "");
+      return;
+    }
+    t.count = 0;
+    setTapHint("");
+    const res = await fetch("/api/admin/unlock", { method: "POST" }).catch(() => null);
+    if (res?.ok) setSheet("admin");
+  };
   const { mode: installMode, install } = usePwaInstall();
   const close = () => setSheet(null);
 
@@ -91,9 +114,14 @@ export default function Home() {
       </div>
       <div className="game-header">
         {installMode === "none" ? (
-          <span className="icon-badge" aria-hidden>
-            <Crown size={20} strokeWidth={2.4} />
-          </span>
+          <button type="button" className="icon-badge crown-btn" onClick={tapCrown} aria-label="Truth or Dare crown">
+            <Crown size={20} strokeWidth={2.4} aria-hidden />
+            {tapHint && (
+              <span className="tap-hint" role="status">
+                {tapHint}
+              </span>
+            )}
+          </button>
         ) : (
           <button
             className="icon-btn install-btn"
@@ -165,6 +193,10 @@ export default function Home() {
                   <>
                     Install the <em>App</em>
                   </>
+                ) : sheet === "admin" ? (
+                  <>
+                    Admin <em>Access</em>
+                  </>
                 ) : (
                   <>
                     About &amp; <em>Privacy</em>
@@ -194,16 +226,20 @@ export default function Home() {
                 </>
               )}
 
-              {(sheet === "how" ? HOW_TO : sheet === "install" ? IOS_INSTALL : PRIVACY).map(([icon, text], i) => (
+              {sheet === "admin" && <AdminLogin onSuccess={() => router.push("/admin")} />}
+
+              {(sheet === "admin" ? [] : sheet === "how" ? HOW_TO : sheet === "install" ? IOS_INSTALL : PRIVACY).map(([icon, text], i) => (
                 <motion.div key={`${sheet}-${i}`} className="how-row" initial={{ x: -20, opacity: 0 }} animate={{ x: 0, opacity: 1 }} transition={{ delay: 0.1 + i * 0.06 }}>
                   <span aria-hidden>{icon}</span>
                   <span>{text}</span>
                 </motion.div>
               ))}
               {sheet === "about" && <p className="copyright">{COPYRIGHT}</p>}
-              <button className="btn btn--primary btn--block" style={{ marginTop: 8 }} onClick={close} autoFocus={sheet !== "about"}>
-                Got it!
-              </button>
+              {sheet !== "admin" && (
+                <button className="btn btn--primary btn--block" style={{ marginTop: 8 }} onClick={close} autoFocus={sheet !== "about"}>
+                  Got it!
+                </button>
+              )}
             </motion.div>
           </motion.div>
         )}

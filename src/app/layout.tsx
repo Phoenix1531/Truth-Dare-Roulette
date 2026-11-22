@@ -4,6 +4,7 @@ import "@fontsource/lilita-one";
 import { Floaters } from "@/components/Floaters";
 import { MotionRoot } from "@/components/MotionRoot";
 import { ServiceWorker } from "@/components/ServiceWorker";
+import { InstallTracker } from "@/components/InstallTracker";
 import SPLASH_SCREENS from "@/data/splash-screens.json";
 import "@/styles/globals.css";
 
@@ -40,6 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <div className="hills" aria-hidden />
         <MotionRoot>{children}</MotionRoot>
         <ServiceWorker />
+        <InstallTracker />
       </body>
     </html>
   );

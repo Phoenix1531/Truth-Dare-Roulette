@@ -25,6 +25,8 @@ Full product spec: [Truth or Dare Roulette.md](Truth%20or%20Dare%20Roulette.md) 
 - `src/app/api/questions` — GET approved questions (filtered), POST community submission (status `pending`).
 - `src/app/play/` — the game flow (setup → environment → prefs → wheel → reveal → choice → question).
 - `src/components/` — UI; `src/styles/` — design tokens + globals.
+- `src/app/admin` + `src/app/api/admin/*` — admin panel (insights, question library, review queue). Hidden route: 15 taps on the home crown → `/api/admin/unlock` sets a 2-min signed pass; without it `/admin` and every admin endpoint are 404 (title included). Password (`ADMIN_PASSWORD` or `ADMIN_TOKEN`, 10+ chars; quote values starting with `#`) → fixed 10-min HMAC session. Login limits: 5/15 min per visitor, 30 failures/hour global lockout. Online-only: the service worker skips `/admin`, `/api/admin`, `/api/metrics`.
+- `src/app/api/metrics/install` — install counter (`<collection>_metrics`), fed by `InstallTracker` once per device.
 
 ## Product rules to preserve
 

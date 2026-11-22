@@ -108,6 +108,8 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET") return; // question submissions always go to the network
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  // Admin is online-only: never cached, never answered from the offline copy.
+  if (url.pathname.startsWith("/admin") || url.pathname.startsWith("/api/admin") || url.pathname.startsWith("/api/metrics")) return;
   // Next.js client-side navigation data: let it fail offline so Next falls back to a
   // full page load, which the navigate branch below answers from the cache.
   if (url.searchParams.has("_rsc") || request.headers.get("RSC")) return;
