@@ -1,0 +1,2350 @@
+[
+  {
+    "content": "What's the most ridiculous thing you've rehearsed in the mirror before a totally normal conversation?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "confession",
+      "cringe"
+    ]
+  },
+  {
+    "content": "What's the most embarrassing reason you've ever been late? Tell the real version this time.",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "excuses",
+      "confession"
+    ]
+  },
+  {
+    "content": "Who here is most likely to accidentally reply-all to the entire college with a message meant for one person?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "who-here",
+      "phone"
+    ]
+  },
+  {
+    "content": "What fake fact have you said so confidently that people around you still believe it?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "lies",
+      "confession"
+    ]
+  },
+  {
+    "content": "If your fridge could talk, what would it complain about first?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "hypothetical",
+      "food"
+    ]
+  },
+  {
+    "content": "What's the longest you've hidden in a bathroom at a party just to take a break from people?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "party",
+      "confession"
+    ]
+  },
+  {
+    "content": "Whose voice notes do you secretly play at 2x speed, and are they sitting in this room?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "roast"
+    ]
+  },
+  {
+    "content": "What's the most unhinged name you've saved someone under in your contacts? Who is it?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "contacts"
+    ]
+  },
+  {
+    "content": "If you had to be famous for one deeply useless reason, what would it be?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "hypothetical",
+      "fame"
+    ]
+  },
+  {
+    "content": "What's the weirdest thing you've done while home alone that would get you roasted forever if anyone saw?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "home-alone",
+      "confession"
+    ]
+  },
+  {
+    "content": "What's something you only learned how to do embarrassingly recently?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "skills",
+      "confession"
+    ]
+  },
+  {
+    "content": "Who here is most likely to get lost in a shopping mall and call it an adventure?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "who-here",
+      "roast"
+    ]
+  },
+  {
+    "content": "A waiter says 'enjoy your meal'. What's the worst thing you've ever said back?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "cringe",
+      "social"
+    ]
+  },
+  {
+    "content": "Have you ever waved back at someone who was actually waving at the person behind you? How did you recover?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "cringe",
+      "strangers"
+    ]
+  },
+  {
+    "content": "What's the most dramatic you've ever been about a tiny cold? Give us your deathbed speech.",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "drama",
+      "sick"
+    ]
+  },
+  {
+    "content": "If you had to swap wardrobes with one person here for a month, whose would be the biggest downgrade?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "roast",
+      "fashion"
+    ]
+  },
+  {
+    "content": "Read one line from your notes app that would make zero sense to anyone else, then explain it.",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "notes"
+    ]
+  },
+  {
+    "content": "What's the dumbest argument you've had with a stranger online, and who actually won?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "internet",
+      "arguments"
+    ]
+  },
+  {
+    "content": "Which group chat do you have muted right now, and would its members be offended?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "group-chat"
+    ]
+  },
+  {
+    "content": "What food have you pretended to love just to impress someone?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "food",
+      "impress"
+    ]
+  },
+  {
+    "content": "What's the most suspicious thing you've said to a teacher or boss while trying to sound innocent?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "school",
+      "work"
+    ]
+  },
+  {
+    "content": "If pets could talk, which pet you've known would expose you the hardest, and what would it say?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "pets",
+      "hypothetical"
+    ]
+  },
+  {
+    "content": "What's the most embarrassing thing you've said while half asleep?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "sleep",
+      "cringe"
+    ]
+  },
+  {
+    "content": "Who here would be voted off a reality show first, and what would get them kicked out?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "who-here",
+      "reality-tv"
+    ]
+  },
+  {
+    "content": "What's the most ridiculous shower thought you've had this month?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "thoughts",
+      "random"
+    ]
+  },
+  {
+    "content": "Have you ever laughed at a joke you didn't hear, and then been asked what was funny? What did you say?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "cringe",
+      "social"
+    ]
+  },
+  {
+    "content": "What's the longest you've worn the same hoodie without washing it? Round up, honestly.",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "hygiene",
+      "confession"
+    ]
+  },
+  {
+    "content": "What's the most embarrassing thing you've sent to a group chat that was meant for one person?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "group-chat"
+    ]
+  },
+  {
+    "content": "Who here would you never trust to pick the restaurant, and what's the evidence?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "roast",
+      "food"
+    ]
+  },
+  {
+    "content": "What's a completely normal word that you find disgusting to hear?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "words",
+      "random"
+    ]
+  },
+  {
+    "content": "If you were a villain, what would your pettiest evil plan be?",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "hypothetical",
+      "villain"
+    ]
+  },
+  {
+    "content": "What's the strangest thing you've ever fallen asleep while doing?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "sleep",
+      "confession"
+    ]
+  },
+  {
+    "content": "Which old crush was the worst texter you've ever dealt with, and what was their crime?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "texting",
+      "crush"
+    ]
+  },
+  {
+    "content": "What movie does everyone love that you've never watched but have pretended to?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "movies",
+      "lies"
+    ]
+  },
+  {
+    "content": "What's the most embarrassing thing your phone has autoplayed at full volume in public?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "public"
+    ]
+  },
+  {
+    "content": "Who here would win a fight against an angry goose, and who would lose very publicly?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "who-here",
+      "animals"
+    ]
+  },
+  {
+    "content": "What's the pettiest thing you've ever secretly kept score of in a friendship?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "petty",
+      "friends"
+    ]
+  },
+  {
+    "content": "Have you ever practised your autograph for when you become famous? How many pages, honestly?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "fame",
+      "confession"
+    ]
+  },
+  {
+    "content": "What's the worst fake name you've ever given a barista or a stranger?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "strangers",
+      "lies"
+    ]
+  },
+  {
+    "content": "What's the most dramatic exit you've ever made from a room, and did you have to come back for something?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "drama",
+      "cringe"
+    ]
+  },
+  {
+    "content": "Which player here would you hire as your lawyer, and which one would be the witness against you?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "who-here",
+      "hypothetical"
+    ]
+  },
+  {
+    "content": "What's one thing in your room right now that you'd hide in a panic if your crush came over?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "crush",
+      "room"
+    ]
+  },
+  {
+    "content": "What noise do you make when you think nobody can hear you? Demonstrate it.",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "sounds",
+      "habits"
+    ]
+  },
+  {
+    "content": "What's the most embarrassing thing you've done just to get the Wi-Fi password somewhere?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "internet",
+      "cringe"
+    ]
+  },
+  {
+    "content": "If your life were a free mobile game, what would the annoying ads between levels be selling?",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "hypothetical",
+      "games"
+    ]
+  },
+  {
+    "content": "Who here would accidentally join a cult because the snacks were really good?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "who-here",
+      "roast"
+    ]
+  },
+  {
+    "content": "What 'I'll start tomorrow' plan have you been postponing for over a year?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "habits",
+      "procrastination"
+    ]
+  },
+  {
+    "content": "What's the worst thing you've ever cooked, and did anyone actually have to eat it?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "food",
+      "cooking"
+    ]
+  },
+  {
+    "content": "Have you ever replied 'haha' to a message you didn't even read? Whose was it?",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "texting"
+    ]
+  },
+  {
+    "content": "What's the most embarrassing thing you've ever said to a voice assistant?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "tech"
+    ]
+  },
+  {
+    "content": "Which player here would last the shortest time without their phone? Guess it in minutes.",
+    "type": "TRUTH",
+    "category": "SOCIAL",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "who-here",
+      "phone"
+    ]
+  },
+  {
+    "content": "What's the biggest thing you've ever blamed on a sibling, a pet or a ghost?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "blame",
+      "family"
+    ]
+  },
+  {
+    "content": "Recite the most cringe caption you've ever posted, word for word, hashtags included.",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "social-media",
+      "cringe"
+    ]
+  },
+  {
+    "content": "If you had to fake your own death to escape a group project, who here would you trust to run the funeral?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "hypothetical",
+      "group-project"
+    ]
+  },
+  {
+    "content": "What's the most try-hard thing you did to look cool in school?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "school",
+      "cringe"
+    ]
+  },
+  {
+    "content": "What's the silliest thing you've cried over that wasn't a movie or a person?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "feelings",
+      "confession"
+    ]
+  },
+  {
+    "content": "What's the worst excuse you've given for leaving a text unanswered for three days?",
+    "type": "TRUTH",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "texting",
+      "excuses"
+    ]
+  },
+  {
+    "content": "Have you ever scrolled your own old posts and cringed so hard you deleted one? Which went first?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "social-media",
+      "cringe"
+    ]
+  },
+  {
+    "content": "If every player here were a kitchen appliance, which one would each person be?",
+    "type": "TRUTH",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "roast",
+      "hypothetical"
+    ]
+  },
+  {
+    "content": "What's the most embarrassing thing a stranger has caught you doing?",
+    "type": "TRUTH",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "strangers",
+      "cringe"
+    ]
+  },
+  {
+    "content": "Narrate your next sip of drink like a slow-motion sports replay, in a whisper.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "whisper",
+      "narration"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Give the fork and spoon names and voices, then quietly act out a 30-second soap opera breakup between them.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "acting",
+      "cutlery"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Next time the server comes by, thank them in the most formal language you can manage, like a visiting royal.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "staff",
+      "polite"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "In a hushed food-critic voice, describe which dish on the menu each player would be, and why.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "menu",
+      "roast"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Eat your next bite as if it's the most emotional moment of your life. Silent tears are encouraged.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "acting",
+      "food"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Use sugar packets or napkins to map the table as a battlefield, then quietly explain your strategy to win dessert.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "strategy",
+      "table"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "For the next 3 minutes, take a tiny dramatic bow in your seat every time someone says your name.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "RESTAURANT",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "timed",
+      "bow"
+    ],
+    "dare": {
+      "durationSec": 180,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "With a straight face, quietly ask the server what they'd recommend if the chef were having a bad day.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "RESTAURANT"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "staff",
+      "straight-face"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Give a guided tour of your laundry pile like a museum curator presenting ancient artefacts.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "tour",
+      "laundry"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Raid your snack stash and host a 30-second cooking show using only what you find. Plating is mandatory.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "snacks",
+      "cooking-show"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Read the oldest unread message in your hostel or class group chat out loud like breaking news.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "group-chat"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Do a 45-second influencer unboxing of your own toiletry bag. Rate every item out of ten.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "influencer",
+      "unboxing"
+    ],
+    "dare": {
+      "durationSec": 45,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Let the group rearrange three things on your desk or bed. You can't move them back until tomorrow morning.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "room",
+      "chaos"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Play a hostel warden doing a surprise room inspection on the group for 30 seconds. Find at least three 'violations'.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "HOSTEL",
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "acting",
+      "warden"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Pick a passing cloud and give it a full biography: name, job, hobbies and worst ex.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "clouds",
+      "storytelling"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Play a nature guide who is terrified of nature, and lead the group 20 steps forward.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "acting",
+      "nature"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Find a stick and present it to the group as a legendary sword, with a 20-second origin story.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "storytelling",
+      "stick"
+    ],
+    "dare": {
+      "durationSec": 20,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Walk the next 30 steps like a cartoon spy, hiding behind anything you can find.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spy",
+      "walking"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Until your next turn, do a 10-second victory dance every time anyone spots a dog.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "dance",
+      "dogs"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Give a 30-second dramatic weather forecast for the exact spot you're standing on.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "OUTDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "weather",
+      "acting"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "For the next 2 minutes, freeze in a dramatic statue pose whenever anyone claps.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OUTDOOR",
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "statue",
+      "timed"
+    ],
+    "dare": {
+      "durationSec": 120,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Draw the group as a very serious royal family portrait on the back page of your notebook in 90 seconds.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "drawing",
+      "portrait"
+    ],
+    "dare": {
+      "durationSec": 90,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Silently mime eating a messy burger at your desk for 20 seconds without anyone outside the group noticing.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "mime",
+      "stealth"
+    ],
+    "dare": {
+      "durationSec": 20,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Write the most dramatic one-line excuse for a late assignment and pass it left for a grade.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "writing",
+      "excuses"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "For the next 5 minutes, nod slowly and thoughtfully at everything, like a misunderstood genius.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "CLASSROOM",
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "timed",
+      "acting"
+    ],
+    "dare": {
+      "durationSec": 300,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Use your pen as a tiny microphone and whisper a 20-second acceptance speech for 'Most Present Student'.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "whisper",
+      "speech"
+    ],
+    "dare": {
+      "durationSec": 20,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Write a one-sentence review of your chair, stars included, and pass it around silently.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "writing",
+      "review"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Write a short, sincere thank-you note to the teacher and leave it on their desk on your way out.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "CLASSROOM"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "kindness",
+      "teacher"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Write an out-of-office reply for your brain right now and whisper it to the group.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "writing",
+      "work"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Give your chair a quiet 30-second performance review, covering strengths and areas for growth.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "work",
+      "acting"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Show us what you'd say in a meeting if you'd zoned out completely and were asked for your thoughts. Be convincing.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "meetings",
+      "bluff"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Turn your current to-do list into a quiet 30-second inspirational speech for the group.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OFFICE",
+      "CLASSROOM"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "speech",
+      "work"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Send a teammate a normal, polite message, but sign off with a grand job title the group invents.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "work"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Silently act out a printer having an emotional breakdown for 20 seconds.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "mime",
+      "work"
+    ],
+    "dare": {
+      "durationSec": 20,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Describe each player's work style as a type of chart, from pie chart to total spaghetti graph.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "OFFICE"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "roast",
+      "work"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Dim the lights and give a 30-second spooky ghost tour of the room you're in.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "spooky",
+      "tour"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Hold a cushion like your baby and give a proud-parent speech about its achievements for 30 seconds.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "INDOOR",
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "acting",
+      "cushion"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Walk across the room as if the floor is ice and you forgot your shoes in another country.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "walking",
+      "acting"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Pretend this room is a five-star hotel and check in the player on your left with full receptionist energy.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "PLAYER",
+    "minPlayers": 2,
+    "tags": [
+      "acting",
+      "hotel"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Host a 45-second infomercial for the ugliest object in the room. Someone has to want to buy it.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "sales",
+      "acting"
+    ],
+    "dare": {
+      "durationSec": 45,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Lie on the floor and have a heated 30-second argument with the ceiling. You must lose.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "INDOOR"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "acting",
+      "argument"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Perform a song the group picks using a spoon or hairbrush as your microphone, full rock-star mode, for 30 seconds.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EXTREME",
+    "environments": [
+      "INDOOR",
+      "HOSTEL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "singing",
+      "performance"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": true,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": true
+    }
+  },
+  {
+    "content": "Draw the whole group in the sand as stick figures, each with one ridiculous accessory, in 90 seconds.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "sand",
+      "drawing"
+    ],
+    "dare": {
+      "durationSec": 90,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Walk 15 steps sideways along the shore like a crab, narrating your inner thoughts as the crab.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "crab",
+      "walking"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Pick one wave and cheer it all the way to the shore like it's your favourite team in a final.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "waves",
+      "cheering"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": true,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Hold a shell to your ear and deliver the 'message' the ocean has for each player.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 3,
+    "tags": [
+      "shell",
+      "fortune"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Film a pretend 30-second sunscreen commercial with the most dramatic voice-over you can manage.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "commercial",
+      "acting"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Bury one foot in the sand and act like you're sinking in quicksand for 20 seconds until the group 'rescues' you.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "acting",
+      "sand"
+    ],
+    "dare": {
+      "durationSec": 20,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Politely ask a nearby stranger to rate your sand art out of ten, and accept the score with grace.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "EXTREME",
+    "environments": [
+      "BEACH"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "strangers",
+      "sand"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Passengers only: for the next 3 minutes, quietly give every car you pass a dramatic backstory.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "storytelling",
+      "cars"
+    ],
+    "dare": {
+      "durationSec": 180,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Passengers only: be a calm flight attendant and deliver the safety briefing for this car from your seat.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "acting",
+      "flight"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Judge every snack in the car like a strict cooking-show judge, one full sentence per snack.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "EASY",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "snacks",
+      "judge"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Passengers only: calmly negotiate the next snack stop with the group like a hostage negotiator.",
+    "type": "DARE",
+    "category": "SOCIAL",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "negotiation",
+      "snacks"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Describe the view from your window as if it's a priceless painting you're trying to sell to the group.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "GROUP",
+    "minPlayers": 2,
+    "tags": [
+      "sales",
+      "view"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "For the next 10 minutes, react quietly to every road sign like it's a shocking plot twist.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "ROAD_TRIP"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "timed",
+      "signs"
+    ],
+    "dare": {
+      "durationSec": 600,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Passengers only: text the last person you shared a car with: 'I still think about that ride.' No context until the next stop.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "ROAD_TRIP",
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "text"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Explain how to make toast for 30 seconds as if it's the most dangerous mission ever attempted.",
+    "type": "DARE",
+    "category": "CREATIVE",
+    "difficulty": "EASY",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "explaining",
+      "drama"
+    ],
+    "dare": {
+      "durationSec": 30,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "Until your next turn, whisper everything and finish each sentence with 'allegedly'.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "speech-rule",
+      "whisper"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "The group picks a random object. You get 45 seconds to propose to it on one knee.",
+    "type": "DARE",
+    "category": "FUNNY",
+    "difficulty": "MEDIUM",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "proposal",
+      "acting"
+    ],
+    "dare": {
+      "durationSec": 45,
+      "physical": true,
+      "loud": false,
+      "needsPhone": false,
+      "needsProps": false
+    }
+  },
+  {
+    "content": "The group picks an emoji you must add to the end of every text you send for the next 24 hours.",
+    "type": "DARE",
+    "category": "AWKWARD",
+    "difficulty": "EXTREME",
+    "environments": [
+      "GENERAL"
+    ],
+    "rating": "GENERAL",
+    "target": "SELF",
+    "minPlayers": 2,
+    "tags": [
+      "phone",
+      "emoji"
+    ],
+    "dare": {
+      "durationSec": null,
+      "physical": false,
+      "loud": false,
+      "needsPhone": true,
+      "needsProps": false
+    }
+  }
+]
